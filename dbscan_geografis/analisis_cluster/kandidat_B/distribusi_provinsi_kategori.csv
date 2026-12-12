@@ -1,0 +1,109 @@
+cluster,jenis,nama,jumlah
+0,kategori,pantai,28
+0,kategori,wisata alam,22
+0,kategori,museum,12
+0,kategori,air terjun,9
+0,kategori,bukit,8
+0,kategori,gunung,5
+0,provinsi,Bali,43
+0,provinsi,Nusa Tenggara Barat,41
+1,kategori,wisata alam,3
+1,kategori,museum,2
+1,kategori,air terjun,1
+1,kategori,bukit,1
+1,kategori,gunung,1
+1,kategori,pantai,1
+1,provinsi,Sulawesi Selatan,9
+2,kategori,wisata alam,4
+2,kategori,air terjun,1
+2,kategori,pantai,1
+2,provinsi,Kepulauan Bangka Belitung,6
+3,kategori,candi,36
+3,kategori,pantai,31
+3,kategori,museum,25
+3,kategori,wisata alam,22
+3,kategori,bukit,16
+3,kategori,gunung,14
+3,kategori,air terjun,7
+3,provinsi,Daerah Istimewa Yogyakarta,52
+3,provinsi,Jawa Tengah,51
+3,provinsi,Jawa Timur,47
+3,provinsi,Jawa Barat,1
+4,kategori,wisata alam,38
+4,kategori,museum,28
+4,kategori,gunung,20
+4,kategori,pantai,6
+4,kategori,candi,2
+4,kategori,air terjun,1
+4,kategori,bukit,1
+4,kategori,lembah,1
+4,provinsi,Jawa Barat,52
+4,provinsi,Lampung,10
+4,provinsi,Banten,5
+5,kategori,gunung,4
+5,kategori,wisata alam,4
+5,kategori,pantai,3
+5,kategori,museum,2
+5,kategori,bukit,1
+5,provinsi,Sulawesi Utara,14
+6,kategori,bukit,5
+6,kategori,gunung,2
+6,kategori,wisata alam,2
+6,kategori,museum,1
+6,provinsi,Sumatera Utara,9
+6,provinsi,Aceh,1
+7,kategori,wisata alam,4
+7,kategori,museum,2
+7,kategori,bukit,1
+7,provinsi,Sumatera Selatan,7
+8,kategori,museum,3
+8,kategori,bukit,2
+8,kategori,wisata alam,1
+8,provinsi,Kalimantan Tengah,6
+9,kategori,wisata alam,4
+9,kategori,gunung,2
+9,kategori,pantai,2
+9,provinsi,Maluku Utara,8
+10,kategori,pantai,4
+10,kategori,gunung,2
+10,kategori,wisata alam,1
+10,provinsi,Jawa Timur,7
+11,kategori,wisata alam,4
+11,kategori,gunung,3
+11,provinsi,Nusa Tenggara Timur,7
+12,kategori,rumah adat,3
+12,kategori,gunung,2
+12,kategori,wisata alam,1
+12,provinsi,Sulawesi Selatan,6
+13,kategori,wisata alam,4
+13,kategori,museum,2
+13,kategori,pantai,2
+13,kategori,gunung,1
+13,provinsi,Kalimantan Timur,9
+14,kategori,wisata alam,3
+14,kategori,gunung,2
+14,provinsi,Kalimantan Barat,5
+15,kategori,lembah,2
+15,kategori,wisata alam,2
+15,kategori,candi,1
+15,kategori,gunung,1
+15,kategori,museum,1
+15,provinsi,Sumatera Barat,6
+15,provinsi,Riau,1
+16,kategori,museum,2
+16,kategori,pantai,2
+16,kategori,wisata alam,2
+16,provinsi,Nusa Tenggara Timur,6
+17,kategori,pantai,2
+17,kategori,wisata alam,2
+17,kategori,museum,1
+17,provinsi,Maluku,5
+18,kategori,wisata alam,5
+18,kategori,pantai,2
+18,provinsi,Nusa Tenggara Timur,6
+18,provinsi,Nusa Tenggara Barat,1
+19,kategori,wisata alam,6
+19,kategori,pantai,1
+19,provinsi,Papua Barat Daya,7
+20,kategori,wisata alam,7
+20,provinsi,Kalimantan Timur,7

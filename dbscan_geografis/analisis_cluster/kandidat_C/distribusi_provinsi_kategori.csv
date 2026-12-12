@@ -1,0 +1,63 @@
+cluster,jenis,nama,jumlah
+0,kategori,pantai,32
+0,kategori,wisata alam,20
+0,kategori,museum,12
+0,kategori,air terjun,9
+0,kategori,bukit,8
+0,kategori,gunung,6
+0,provinsi,Bali,43
+0,provinsi,Nusa Tenggara Barat,37
+0,provinsi,Jawa Timur,7
+1,kategori,wisata alam,3
+1,kategori,museum,2
+1,kategori,air terjun,1
+1,kategori,bukit,1
+1,kategori,gunung,1
+1,kategori,pantai,1
+1,provinsi,Sulawesi Selatan,9
+2,kategori,candi,36
+2,kategori,pantai,31
+2,kategori,museum,25
+2,kategori,wisata alam,22
+2,kategori,bukit,16
+2,kategori,gunung,14
+2,kategori,air terjun,7
+2,provinsi,Daerah Istimewa Yogyakarta,52
+2,provinsi,Jawa Tengah,51
+2,provinsi,Jawa Timur,47
+2,provinsi,Jawa Barat,1
+3,kategori,wisata alam,39
+3,kategori,museum,28
+3,kategori,gunung,20
+3,kategori,pantai,6
+3,kategori,candi,2
+3,kategori,air terjun,1
+3,kategori,bukit,1
+3,kategori,lembah,1
+3,provinsi,Jawa Barat,52
+3,provinsi,Lampung,11
+3,provinsi,Banten,5
+4,kategori,gunung,4
+4,kategori,wisata alam,4
+4,kategori,pantai,3
+4,kategori,museum,2
+4,kategori,bukit,1
+4,provinsi,Sulawesi Utara,14
+5,kategori,bukit,5
+5,kategori,gunung,2
+5,kategori,museum,1
+5,kategori,wisata alam,1
+5,provinsi,Sumatera Utara,9
+6,kategori,wisata alam,4
+6,kategori,gunung,2
+6,kategori,pantai,2
+6,provinsi,Maluku Utara,8
+7,kategori,wisata alam,6
+7,kategori,pantai,2
+7,provinsi,Nusa Tenggara Timur,7
+7,provinsi,Nusa Tenggara Barat,1
+8,kategori,wisata alam,4
+8,kategori,museum,2
+8,kategori,pantai,2
+8,kategori,gunung,1
+8,provinsi,Kalimantan Timur,9

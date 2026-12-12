@@ -1,0 +1,22 @@
+cluster,provinsi,jumlah_destinasi,total_cluster,persentase_cluster
+0,Bali,43,79,54.43037974683544
+0,Nusa Tenggara Barat,36,79,45.56962025316456
+1,Sulawesi Selatan,8,8,100.0
+2,Kepulauan Bangka Belitung,6,6,100.0
+3,Jawa Timur,37,37,100.0
+4,Daerah Istimewa Yogyakarta,52,102,50.98039215686274
+4,Jawa Tengah,43,102,42.15686274509804
+4,Jawa Timur,7,102,6.862745098039216
+5,Sulawesi Utara,14,14,100.0
+6,Sumatera Utara,6,6,100.0
+7,Jawa Barat,47,82,57.3170731707317
+7,Tidak diketahui,30,82,36.58536585365854
+7,Banten,4,82,4.878048780487805
+7,Lampung,1,82,1.2195121951219512
+8,Maluku Utara,7,7,100.0
+9,Kalimantan Timur,6,6,100.0
+10,Lampung,8,8,100.0
+11,Sumatera Selatan,6,6,100.0
+12,Nusa Tenggara Timur,6,7,85.71428571428571
+12,Nusa Tenggara Barat,1,7,14.285714285714285
+13,Kalimantan Timur,7,7,100.0

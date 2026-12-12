@@ -1,0 +1,70 @@
+cluster,kategori,jumlah_destinasi
+0,wisata alam,37
+0,museum,28
+0,gunung,20
+0,pantai,7
+0,candi,2
+0,air terjun,1
+0,bukit,1
+0,lembah,1
+1,pantai,8
+1,wisata alam,6
+1,gunung,4
+1,rumah adat,4
+1,museum,3
+1,air terjun,2
+1,bukit,2
+2,wisata alam,15
+2,pantai,5
+2,gunung,4
+2,lembah,1
+2,museum,1
+3,pantai,32
+3,wisata alam,23
+3,museum,12
+3,air terjun,9
+3,bukit,8
+3,gunung,7
+4,bukit,5
+4,gunung,4
+4,museum,4
+4,wisata alam,4
+4,lembah,3
+4,candi,1
+4,rumah adat,1
+5,candi,36
+5,pantai,30
+5,museum,25
+5,wisata alam,22
+5,bukit,16
+5,gunung,14
+5,air terjun,7
+6,wisata alam,15
+6,gunung,5
+6,pantai,5
+6,air terjun,2
+6,museum,2
+6,bukit,1
+7,wisata alam,11
+7,museum,6
+7,bukit,5
+7,gunung,5
+7,rumah adat,2
+7,pantai,1
+8,wisata alam,14
+8,gunung,6
+8,pantai,6
+8,museum,3
+8,bukit,1
+9,wisata alam,15
+9,bukit,8
+9,pantai,5
+9,gunung,3
+9,museum,2
+9,air terjun,1
+9,candi,1
+10,wisata alam,13
+10,pantai,5
+10,museum,4
+10,gunung,2
+10,rumah adat,1

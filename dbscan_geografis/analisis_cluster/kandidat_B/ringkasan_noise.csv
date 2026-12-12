@@ -1,0 +1,37 @@
+jenis,nama,jumlah_noise,persentase_noise,persentase_seluruh_dataset
+provinsi,Kalimantan Barat,14,14.000000000000002,2.47787610619469
+provinsi,Nusa Tenggara Timur,9,9.0,1.592920353982301
+provinsi,Sulawesi Tenggara,8,8.0,1.415929203539823
+provinsi,Kepulauan Bangka Belitung,7,7.000000000000001,1.238938053097345
+provinsi,Sumatera Selatan,5,5.0,0.8849557522123894
+provinsi,Kalimantan Timur,5,5.0,0.8849557522123894
+provinsi,Lampung,4,4.0,0.7079646017699115
+provinsi,Maluku Utara,4,4.0,0.7079646017699115
+provinsi,Papua Barat Daya,4,4.0,0.7079646017699115
+provinsi,Maluku,4,4.0,0.7079646017699115
+provinsi,Kalimantan Tengah,3,3.0,0.5309734513274336
+provinsi,Sulawesi Tengah,3,3.0,0.5309734513274336
+provinsi,Aceh,3,3.0,0.5309734513274336
+provinsi,Sulawesi Selatan,3,3.0,0.5309734513274336
+provinsi,Papua Barat,3,3.0,0.5309734513274336
+provinsi,Jambi,3,3.0,0.5309734513274336
+provinsi,Sulawesi Barat,3,3.0,0.5309734513274336
+provinsi,Kalimantan Utara,2,2.0,0.35398230088495575
+provinsi,Papua Pegunungan,2,2.0,0.35398230088495575
+provinsi,Kalimantan Selatan,2,2.0,0.35398230088495575
+provinsi,Bengkulu,2,2.0,0.35398230088495575
+provinsi,Gorontalo,2,2.0,0.35398230088495575
+provinsi,Riau,1,1.0,0.17699115044247787
+provinsi,Sumatera Barat,1,1.0,0.17699115044247787
+provinsi,Papua,1,1.0,0.17699115044247787
+provinsi,Papua Selatan,1,1.0,0.17699115044247787
+provinsi,Sulawesi Utara,1,1.0,0.17699115044247787
+kategori,wisata alam,34,34.0,6.017699115044247
+kategori,pantai,19,19.0,3.3628318584070795
+kategori,gunung,15,15.0,2.6548672566371683
+kategori,bukit,12,12.0,2.1238938053097343
+kategori,museum,9,9.0,1.592920353982301
+kategori,rumah adat,5,5.0,0.8849557522123894
+kategori,air terjun,3,3.0,0.5309734513274336
+kategori,lembah,2,2.0,0.35398230088495575
+kategori,candi,1,1.0,0.17699115044247787

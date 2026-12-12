@@ -1,0 +1,3 @@
+kandidat,eps_km,min_samples,jumlah_cluster,jumlah_noise,rata_rata_jarak_cluster_km,median_jarak_cluster_km,rata_rata_persentil_95_cluster_km,rata_rata_maksimum_cluster_km,rata_rata_seluruh_pasangan_km,median_seluruh_pasangan_km,persentil_95_seluruh_pasangan_km,maksimum_seluruh_pasangan_km
+kandidat_A,50,6,14,190,37.59709904670829,27.515650036766264,77.44461752647017,106.75984540431593,72.37555186335915,66.36857964964328,159.73642984442753,345.05766834414305
+kandidat_C,80,8,9,172,68.15323640628691,50.2901392829908,155.44184024800884,222.0286583031176,126.57879523973376,105.41589828670844,292.3800321249938,509.1598004213214
