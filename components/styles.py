@@ -286,6 +286,48 @@ def load_global_styles():
             opacity: 1 !important;
         }
 
+
+/* ALERT DAN PESAN NOTIFIKASI */
+
+[data-testid="stAlert"] {
+    border-radius: 10px !important;
+}
+
+[data-testid="stAlert"][kind="error"] {
+    background-color: #FDE8E7 !important;
+    border: 1px solid #E8B5B1 !important;
+}
+
+[data-testid="stAlert"][kind="error"] p,
+[data-testid="stAlert"][kind="error"] div,
+[data-testid="stAlert"][kind="error"] span {
+    color: #8F2525 !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stAlert"][kind="success"] {
+    background-color: #E2F3E9 !important;
+}
+
+[data-testid="stAlert"][kind="success"] p,
+[data-testid="stAlert"][kind="success"] div,
+[data-testid="stAlert"][kind="success"] span {
+    color: #17633B !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stAlert"][kind="warning"] {
+    background-color: #FFF3D9 !important;
+}
+
+[data-testid="stAlert"][kind="warning"] p,
+[data-testid="stAlert"][kind="warning"] div,
+[data-testid="stAlert"][kind="warning"] span {
+    color: #795000 !important;
+    opacity: 1 !important;
+}
+
+
         </style>
 
         </style>
