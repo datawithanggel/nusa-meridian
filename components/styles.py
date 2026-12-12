@@ -272,6 +272,22 @@ def load_global_styles():
             }
         }
 
+                /* PERBAIKAN KONTRAS LABEL LOGIN DAN REGISTER */
+
+        section.main [data-testid="stWidgetLabel"],
+        section.main [data-testid="stWidgetLabel"] *,
+        section.main [data-testid="stRadio"] label,
+        section.main [data-testid="stRadio"] label *,
+        section.main [data-testid="stRadio"] p,
+        section.main .stTextInput label,
+        section.main .stTextInput label *,
+        section.main .stTextInput p {
+            color: #123B4A !important;
+            opacity: 1 !important;
+        }
+
+        </style>
+
         </style>
         """,
         unsafe_allow_html=True
