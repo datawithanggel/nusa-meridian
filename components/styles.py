@@ -8,10 +8,6 @@ def load_global_styles():
         """
         <style>
 
-        /* =====================================
-           WARNA UTAMA NUSA MERIDIAN
-        ===================================== */
-
         :root {
             --ocean: #123B4A;
             --teal: #2A9D8F;
@@ -21,14 +17,11 @@ def load_global_styles():
             --mist: #F3F7F5;
             --white: #FFFFFF;
             --text: #173D48;
-            --muted: #70868A;
+            --muted: #647B80;
             --border: #DFE9E5;
         }
 
-
-        /* =====================================
-           BACKGROUND DAN KONTEN
-        ===================================== */
+        /* BACKGROUND */
 
         .stApp {
             background-color: var(--mist);
@@ -44,15 +37,108 @@ def load_global_styles():
             padding: 2.2rem 3rem 3rem;
         }
 
-        h1, h2, h3, h4 {
+        /* TEKS UTAMA */
+
+        h1, h2, h3, h4, h5 {
             color: var(--ocean) !important;
             font-weight: 700;
         }
 
+        p, li, span, label,
+        [data-testid="stMarkdownContainer"] p {
+            color: var(--text);
+        }
 
-        /* =====================================
-           SIDEBAR
-        ===================================== */
+        /* LABEL INPUT DAN FORM */
+
+        .stTextInput label,
+        .stTextArea label,
+        .stNumberInput label,
+        .stSelectbox label,
+        .stFileUploader label,
+        .stRadio label,
+        .stCheckbox label,
+        [data-testid="stWidgetLabel"] p {
+            color: var(--ocean) !important;
+            font-weight: 600 !important;
+        }
+
+        /* INPUT */
+
+        .stTextInput input,
+        .stTextArea textarea,
+        .stNumberInput input {
+            background-color: #FFFFFF !important;
+            color: var(--ocean) !important;
+            border: 1px solid var(--border) !important;
+            border-radius: 9px !important;
+        }
+
+        .stTextInput input::placeholder,
+        .stTextArea textarea::placeholder {
+            color: #71868A !important;
+            opacity: 1 !important;
+        }
+
+        .stTextInput input:focus,
+        .stTextArea textarea:focus {
+            border-color: var(--teal) !important;
+            box-shadow: 0 0 0 2px rgba(42,157,143,0.12);
+        }
+
+        /* RADIO BUTTON DAN REGISTER */
+
+        [data-testid="stRadio"] label,
+        [data-testid="stRadio"] label p,
+        [data-testid="stRadio"] label span {
+            color: var(--ocean) !important;
+        }
+
+        [data-testid="stRadio"] {
+            color: var(--ocean) !important;
+        }
+
+        /* PASSWORD */
+
+        [data-testid="stTextInputRootElement"] button {
+            color: var(--ocean) !important;
+            background-color: #FFFFFF !important;
+        }
+
+        /* FORM */
+
+        [data-testid="stForm"] {
+            background: #FFFFFF;
+            padding: 1.5rem;
+            border: 1px solid var(--border);
+            border-radius: 14px;
+        }
+
+        /* BUTTON */
+
+        .stButton > button,
+        .stFormSubmitButton > button {
+            background-color: var(--teal);
+            color: #FFFFFF !important;
+            border: 1px solid var(--teal);
+            border-radius: 9px;
+            font-weight: 650;
+            transition: 0.2s ease;
+        }
+
+        .stButton > button p,
+        .stFormSubmitButton > button p {
+            color: #FFFFFF !important;
+        }
+
+        .stButton > button:hover,
+        .stFormSubmitButton > button:hover {
+            background-color: var(--ocean);
+            border-color: var(--ocean);
+            color: #FFFFFF !important;
+        }
+
+        /* SIDEBAR */
 
         [data-testid="stSidebar"] {
             background-color: var(--ocean);
@@ -60,7 +146,7 @@ def load_global_styles():
         }
 
         [data-testid="stSidebar"] * {
-            color: var(--white);
+            color: #FFFFFF;
         }
 
         [data-testid="stSidebar"] hr {
@@ -76,59 +162,7 @@ def load_global_styles():
             background: rgba(42,157,143,0.25);
         }
 
-
-        /* =====================================
-           TOMBOL
-        ===================================== */
-
-        .stButton > button,
-        .stFormSubmitButton > button {
-            background-color: var(--teal);
-            color: white;
-            border: 1px solid var(--teal);
-            border-radius: 9px;
-            font-weight: 650;
-            transition: 0.2s ease;
-        }
-
-        .stButton > button:hover,
-        .stFormSubmitButton > button:hover {
-            background-color: var(--ocean);
-            border-color: var(--ocean);
-            color: white;
-        }
-
-
-        /* =====================================
-           INPUT
-        ===================================== */
-
-        .stTextInput input,
-        .stTextArea textarea,
-        .stNumberInput input {
-            background-color: white !important;
-            color: var(--ocean) !important;
-            border: 1px solid var(--border) !important;
-            border-radius: 8px !important;
-        }
-
-        .stTextInput input:focus,
-        .stTextArea textarea:focus {
-            border-color: var(--teal) !important;
-            box-shadow: 0 0 0 2px rgba(42,157,143,0.12);
-        }
-
-        [data-testid="stForm"] {
-            background: white;
-            padding: 1.5rem;
-            border: 1px solid var(--border);
-            border-radius: 14px;
-        }
-
-
-        /* =====================================
-           HERO CARD
-        ===================================== */
+        /* HERO CARD */
 
         .hero-card {
             background: linear-gradient(
@@ -139,30 +173,27 @@ def load_global_styles():
             );
             padding: 2.5rem;
             border-radius: 18px;
-            color: white;
+            color: #FFFFFF;
             margin-bottom: 2rem;
             box-shadow: 0 8px 24px rgba(18,59,74,0.12);
         }
 
         .hero-card h1,
         .hero-card p {
-            color: white !important;
+            color: #FFFFFF !important;
         }
 
         .hero-eyebrow {
-            color: #BCE7DB;
+            color: #BCE7DB !important;
             font-size: 12px;
             letter-spacing: 2px;
             font-weight: 700;
         }
 
-
-        /* =====================================
-           METRIC CARD
-        ===================================== */
+        /* METRIC CARD */
 
         .metric-card {
-            background: white;
+            background: #FFFFFF;
             border: 1px solid var(--border);
             border-radius: 13px;
             padding: 20px;
@@ -171,24 +202,21 @@ def load_global_styles():
         }
 
         .metric-label {
-            color: var(--muted);
+            color: var(--muted) !important;
             font-size: 12px;
             margin-bottom: 12px;
         }
 
         .metric-value {
-            color: var(--ocean);
+            color: var(--ocean) !important;
             font-size: 27px;
             font-weight: 750;
         }
 
-
-        /* =====================================
-           SECTION CARD
-        ===================================== */
+        /* SECTION CARD */
 
         .section-card {
-            background: white;
+            background: #FFFFFF;
             border: 1px solid var(--border);
             border-radius: 14px;
             padding: 22px;
@@ -197,43 +225,36 @@ def load_global_styles():
         }
 
         .section-card h3 {
-            color: var(--ocean);
+            color: var(--ocean) !important;
             margin-bottom: 10px;
         }
 
         .muted-text {
-            color: var(--muted);
+            color: var(--muted) !important;
             font-size: 14px;
             line-height: 1.7;
         }
 
-
-        /* =====================================
-           LANDING PAGE
-        ===================================== */
+        /* LANDING PAGE */
 
         .brand-title {
-            color: var(--ocean);
+            color: var(--ocean) !important;
             font-size: 38px;
             font-weight: 800;
             letter-spacing: 1px;
         }
 
         .brand-subtitle {
-            color: var(--teal);
+            color: var(--teal) !important;
             font-size: 15px;
             font-weight: 650;
             letter-spacing: 1px;
             margin-top: 8px;
         }
 
-
-        /* =====================================
-           RESPONSIVE
-        ===================================== */
+        /* RESPONSIVE */
 
         @media (max-width: 768px) {
-
             .block-container {
                 padding: 1.5rem 1rem;
             }
