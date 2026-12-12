@@ -1,0 +1,566 @@
+nama_wisata,kategori,provinsi,kota_kabupaten,latitude,longitude,cluster_k19
+Air Terjun Aling-Aling,air terjun,Bali,Buleleng,-8.1767917,115.1062843,4
+Air Terjun Bantimurung,air terjun,Sulawesi Selatan,Sulawesi,-5.0165199,119.6855203,15
+Air Terjun Benang Kelambu,air terjun,Nusa Tenggara Barat,Lombok Tengah,-8.5327696,116.3370113,4
+Air Terjun Benang Stokel,air terjun,Nusa Tenggara Barat,Lombok Tengah,-8.5330355,116.3413791,4
+Air Terjun Bidadari,air terjun,Kepulauan Bangka Belitung,Belitung Timur,-2.9283607,107.8390425,5
+Air Terjun Coban Rondo,air terjun,Jawa Timur,Kabupaten Malang,-7.8847333,112.4769702,17
+Air Terjun Coban Talun,air terjun,Jawa Timur,Kota Batu,-7.8020389,112.5170485,17
+Air Terjun Curug Dengdeng,air terjun,Jawa Barat,Tasikmalaya,-7.641818,108.324676,7
+Air Terjun Dolo,air terjun,Jawa Timur,Kabupaten Kediri,-7.8706373,111.8354398,17
+Air Terjun Jumog,air terjun,Jawa Tengah,Karanganyar,-7.6312129,111.1269212,0
+Air Terjun Kanto Lampo,air terjun,Bali,Gianyar,-8.5323414,115.3329825,4
+Air Terjun Kedung Kayang,air terjun,Jawa Tengah,Magelang,-7.5003922,110.3933888,0
+Air Terjun Mangku Sakti,air terjun,Nusa Tenggara Barat,Lombok Utara,-8.3180093,116.4686796,4
+Air Terjun Matayangu,air terjun,Nusa Tenggara Timur,Sumba Tengah,-9.6732857,119.5046953,9
+Air Terjun Moramo,air terjun,Sulawesi Tenggara,Konawe Selatan,-4.221149,122.7452422,3
+Air Terjun Sambangan,air terjun,Bali,Buleleng,-8.1443829,115.100412,4
+Air Terjun Sendang Gile,air terjun,Nusa Tenggara Barat,Lombok Utara,-8.3055561,116.4082776,4
+Air Terjun Sri Gethuk,air terjun,Daerah Istimewa Yogyakarta,Bantul,-7.9432134,110.4895782,0
+Air Terjun Tegenungan,air terjun,Bali,Gianyar,-8.5752294,115.2907014,4
+Air Terjun Tukad Cepung,air terjun,Bali,Bangli,-8.4423213,115.3879035,4
+Air Terjun Tumpak Sewu,air terjun,Jawa Timur,Kabupaten Malang,-8.2389311,112.9214262,17
+Air Terjun Waimarang,air terjun,Nusa Tenggara Timur,Sumba Timur,-9.9687141,120.6028048,9
+Bukit 2000 Kuningan,bukit,Jawa Barat,Kuningan,-6.7968035,108.4741153,7
+Bukit Asah Bugbug,bukit,Bali,Karangasem,-8.4947581,115.5960209,4
+Bukit Asah Karangasem,bukit,Bali,Karangasem,-8.4947581,115.5960209,4
+Bukit Baka,bukit,Kalimantan Barat,Melawi,-0.65,112.366667,13
+Bukit Barisan,bukit,Lampung,Pesisir Barat,-5.2472574,104.149891,18
+Bukit Barisan Selatan,bukit,Lampung,Pesisir Barat,-5.2472574,104.149891,18
+Bukit Batu,bukit,Kalimantan Tengah,Kapuas,-1.7494671,114.3528566,11
+Bukit Batu Layar,bukit,Nusa Tenggara Barat,Lombok Barat,-8.5303114,116.0785592,4
+Bukit Batu Sulawesi Selatan,bukit,Sulawesi Selatan,Makassar,-5.152682,119.484512,15
+Bukit Besar,bukit,Sumatera Selatan,Lubuklinggau,-3.166667,102.866667,18
+Bukit Bintang,bukit,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-7.8460828,110.4796997,0
+Bukit Bintang Yogyakarta,bukit,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-7.8460828,110.4796997,0
+Bukit Campuhan,bukit,Bali,Gianyar,-8.5044293,115.2552405,4
+Bukit Cinta,bukit,Jawa Timur,Pasuruan,-7.9145615,112.9390159,17
+Bukit Cinta Bali,bukit,Bali,Karangasem,-8.4262117,115.6086959,4
+Bukit Doa Tomohon,bukit,Sulawesi Utara,Tomohon,1.3493247,124.8503698,8
+Bukit Gajah Bobok,bukit,Sumatera Utara,Karo,2.8993456,98.5111159,16
+Bukit Holbung,bukit,Sumatera Utara,Samosir,2.5338138,98.7010689,16
+Bukit Holbung Samosir,bukit,Sumatera Utara,Samosir,2.5338138,98.7010689,16
+Bukit Jamur,bukit,Jawa Timur,Gresik,-7.0426224,112.5667217,17
+Bukit Jempol,bukit,Sumatera Selatan,Lahat,-3.8120142,103.6703499,18
+Bukit Jimbaran,bukit,Bali,Badung,-8.8125135,115.1578894,4
+Bukit Kapur Arosbaya,bukit,Jawa Timur,Bangkalan,-6.9474419,112.8593068,17
+Bukit Kelam,bukit,Kalimantan Barat,Sintang,0.078675,111.6480665,13
+Bukit Klangon,bukit,Daerah Istimewa Yogyakarta,Glagah Harjo,-7.5767676,110.454776,0
+Bukit Klangon Sleman,bukit,Daerah Istimewa Yogyakarta,Glagah Harjo,-7.5767676,110.454776,0
+Bukit Kuneer,bukit,Jawa Timur,Kabupaten Malang,-7.8133895,112.6339012,17
+Bukit Kuneer Malang,bukit,Jawa Timur,Kabupaten Malang,-7.8133895,112.6339012,17
+Bukit Lawang Sumatera Utara,bukit,Sumatera Utara,Langkat,3.5493172,98.1224445,16
+Bukit Lintang Sewu,bukit,Daerah Istimewa Yogyakarta,Bantul,-7.915055,110.4357959,0
+Bukit Mamuju,bukit,Sulawesi Barat,Mamuju Tengah,-2.0919997,119.3764094,15
+Bukit Muntai,bukit,Kepulauan Bangka Belitung,Bangka Selatan,-2.984875,106.5260778,5
+Bukit Panguk Kediwung,bukit,Daerah Istimewa Yogyakarta,Bantul,-7.9597565,110.4405654,0
+Bukit Punthuk Setumbu,bukit,Jawa Tengah,Magelang,-7.6074102,110.1778383,0
+Bukit Raya,bukit,Kalimantan Barat,Sintang,1.0354835,111.3574287,13
+Bukit Rhema,bukit,Jawa Tengah,Magelang,-7.6054797,110.1826028,0
+Bukit Rhema Magelang,bukit,Jawa Tengah,Magelang,-7.6054797,110.1826028,0
+Bukit Sekipan Tawangmangu,bukit,Jawa Tengah,Karanganyar,-7.667803,111.1442694,0
+Bukit Selong,bukit,Nusa Tenggara Barat,,-8.365312,116.5400179,4
+Bukit Selong Lombok Timur,bukit,Nusa Tenggara Barat,,-8.365312,116.5400179,4
+Bukit Serelo,bukit,Sumatera Selatan,Lahat,-3.8120142,103.6703499,18
+Bukit Sibea-bea Samosir,bukit,Sumatera Utara,Samosir,2.5504584,98.6719465,16
+Bukit Siguntang Palembang,bukit,Sumatera Selatan,Palembang,-2.9972173,104.7255544,5
+Bukit Sikunir,bukit,Jawa Tengah,Wonosobo,-7.2387021,109.9250284,0
+Bukit Tangkiling Palangkaraya,bukit,Kalimantan Tengah,Palangka Raya,-1.9881028,113.7504103,11
+Bukit Tinggi,bukit,Bengkulu,Bengkulu Utara,-3.3295279,101.8358215,2
+Bukit Wairinding,bukit,Nusa Tenggara Timur,Sumba Timur,-9.6794624,120.1000531,9
+Candi Abang,candi,Daerah Istimewa Yogyakarta,Sleman,-7.8102254,110.4687098,0
+Candi Badut,candi,Jawa Timur,Kota Malang,-7.9578365,112.5985999,17
+Candi Bajang Ratu,candi,Jawa Timur,Trowulan,-7.5677817,112.3986624,17
+Candi Belahan,candi,Jawa Timur,Pasuruan,-7.6075227,112.6513504,17
+Candi Bima,candi,Jawa Tengah,Wonosobo,-7.2143272,109.9105109,0
+Candi Brahu,candi,Jawa Timur,Kejagan,-7.5428461,112.3743975,17
+Candi Bubrah,candi,Jawa Tengah,Klaten,-7.7465115,110.4929587,0
+Candi Cangkuang,candi,Jawa Barat,Cangkuang,-7.102927,107.9188749,7
+Candi Cetho,candi,Jawa Tengah,Ngawi,-7.5957362,111.1581311,0
+Candi Dieng,candi,Jawa Barat,Bekasi,-6.2361436,107.0185426,7
+Candi Gedong Songo,candi,Jawa Tengah,Kabupaten Semarang,-7.2063743,110.340176,0
+Candi Gunung Gangsir,candi,Jawa Timur,Pasuruan,-7.5866825,112.7333068,17
+Candi Gunung Wukir,candi,Jawa Tengah,Magelang,-7.6342335,110.2968591,0
+Candi Ijo,candi,Daerah Istimewa Yogyakarta,Sleman,-7.7837641,110.5114895,0
+Candi Jago,candi,Jawa Timur,Kabupaten Malang,-8.0057895,112.7640934,17
+Candi Jawi,candi,Jawa Timur,Pasuruan,-7.6624877,112.669879,17
+Candi Kadisoka,candi,Daerah Istimewa Yogyakarta,Sleman,-7.7552364,110.4458063,0
+Candi Kalasan,candi,Daerah Istimewa Yogyakarta,Sleman,-7.7668063,110.4723996,0
+Candi Kedulan,candi,Daerah Istimewa Yogyakarta,Sleman,-7.7425947,110.4697271,0
+Candi Kidal,candi,Jawa Timur,Kabupaten Malang,-8.0258552,112.7090269,17
+Candi Kimpulan,candi,Daerah Istimewa Yogyakarta,Sleman,-7.6883659,110.4153318,0
+Candi Lumbung,candi,Jawa Tengah,Klaten,-7.7481201,110.4929439,0
+Candi Mendut,candi,Jawa Tengah,Magelang,-7.6048222,110.2301202,0
+Candi Muara Takus,candi,Riau,Kampar,0.3359614,100.6421489,2
+Candi Muaro Jambi,candi,Jambi,Muaro Jambi,-1.4795711,103.6559477,2
+Candi Pawon,candi,Jawa Tengah,Magelang,-7.6061281,110.2195602,0
+Candi Penataran,candi,Jawa Timur,Blitar,-8.0161052,112.2092511,17
+Candi Plaosan,candi,Jawa Tengah,Klaten,-7.74056,110.5045511,0
+Candi Prambanan,candi,Daerah Istimewa Yogyakarta,Sleman,-7.7522269,110.4915331,0
+Candi Ratu Boko,candi,Daerah Istimewa Yogyakarta,Sleman,-7.770512,110.4894642,0
+Candi Sambisari,candi,Daerah Istimewa Yogyakarta,Sleman,-7.7623668,110.446949,0
+Candi Sari,candi,Daerah Istimewa Yogyakarta,Sleman,-7.7615065,110.4742174,0
+Candi Sewu,candi,Jawa Tengah,Klaten,-7.7443372,110.4928925,0
+Candi Singosari,candi,Jawa Timur,Kabupaten Malang,-7.8877283,112.6638852,17
+Candi Sojiwan,candi,Jawa Tengah,Klaten,-7.7608885,110.4961263,0
+Candi Sukuh,candi,Jawa Tengah,Karanganyar,-7.6273153,111.1315373,0
+Candi Sumberawan,candi,Jawa Timur,Kabupaten Malang,-7.8553522,112.6448149,17
+Candi Tegowangi,candi,Jawa Timur,Kabupaten Kediri,-7.7349327,112.161192,17
+Candi Tikus,candi,Jawa Timur,Mojokerto,-7.5716315,112.4035216,17
+Candi Wringin Lawang,candi,Jawa Timur,Mojokerto,-7.5419685,112.3909512,17
+Gunung Agung,gunung,Bali,Karangasem,-8.3428923,115.5072076,4
+Gunung Arfak,gunung,Papua Barat,Manokwari,-1.156944,133.9788709,12
+Gunung Arjuno,gunung,Jawa Timur,Kabupaten Malang,-8.2219,112.7795,17
+Gunung Batur,gunung,Bali,Bangli,-8.2394154,115.3779603,4
+Gunung Batutara,gunung,Nusa Tenggara Timur,Lembata,-7.7906463,123.5865811,14
+Gunung Bawakaraeng,gunung,Sulawesi Selatan,Sulawesi,-4.5352463,120.3231088,15
+Gunung Betung,gunung,Kalimantan Barat,Kapuas Hulu,1.4,112.333333,13
+Gunung Binaiya,gunung,Maluku,Maluku Tengah,-3.1733546,129.4552073,1
+Gunung Bromo,gunung,Jawa Timur,Probolinggo,-7.9420691,112.9529769,17
+Gunung Burangrang,gunung,Jawa Barat,Purwakarta,-6.7740399,107.5556983,7
+Gunung Ciremai,gunung,Jawa Barat,Kuningan,-6.8800193,108.4104831,7
+Gunung Dempo,gunung,Sumatera Selatan,Tanjung Sakti Pumi,-4.0155065,103.1279874,18
+Gunung Egon,gunung,Nusa Tenggara Timur,Sikka,-8.6780954,122.4541256,14
+Gunung Galunggung,gunung,Jawa Barat,Tasikmalaya,-7.2561523,108.0760925,7
+Gunung Gamalama,gunung,Maluku Utara,Ternate,0.8098795,127.3323425,8
+Gunung Gamping,gunung,Jawa Tengah,Karanganyar,-7.669167,111.091667,0
+Gunung Gede,gunung,Jawa Barat,Cianjur,-6.7878411,106.9817166,7
+Gunung Gede Pangrango,gunung,Jawa Barat,Kab Sukabumi,-6.7752118,106.9311234,7
+Gunung Guntur,gunung,Jawa Barat,Kota Cirebon,-6.7477791,108.5598827,7
+Gunung Halimun Salak National Park,gunung,Banten,Lebak,-6.7417746,106.4540374,7
+Gunung Ijen,gunung,Jawa Timur,Banyuwangi,-8.0579332,114.2430975,4
+Gunung Ile Ape,gunung,Nusa Tenggara Timur,Lembata,-8.2727646,123.5067385,14
+Gunung Inerie,gunung,Nusa Tenggara Timur,Ngada,-8.8781,120.9543,9
+Gunung Kaba,gunung,Kalimantan Utara,Nunukan,4.133333,116.183333,6
+Gunung Karacak,gunung,Jawa Barat,Garut,-7.2692,107.9719,7
+Gunung Karang,gunung,Banten,Pandeglang,-6.2731994,106.0468065,7
+Gunung Kelimutu,gunung,Nusa Tenggara Timur,Ende,-8.7651702,121.8133427,14
+Gunung Kelud,gunung,Jawa Timur,Blitar,-7.9389217,112.3052492,17
+Gunung Kerinci,gunung,Jambi,Kerinci,-1.6971814,101.2646538,2
+Gunung Klabat,gunung,Sulawesi Utara,Minahasa Utara,1.4530396,125.0312101,8
+Gunung Krakatau,gunung,,Jakarta Timur,-6.1996194,106.9260011,7
+Gunung Latimojong,gunung,Sulawesi Selatan,Sulawesi,-3.3786177,120.3047851,15
+Gunung Lawu,gunung,Jawa Tengah,Karanganyar,-7.627382,111.1943158,0
+Gunung Leuser,gunung,Aceh,Gayo Lues,3.7414545,97.1551334,16
+Gunung Lokon,gunung,Sulawesi Utara,Tomohon,1.3641984,124.7992274,8
+Gunung Lompobattang,gunung,Sulawesi Selatan,Sulawesi,-3.5611708,119.7801217,15
+Gunung Mahawu,gunung,Sulawesi Utara,Tomohon,1.3531645,124.8628914,8
+Gunung Mandala,gunung,Jawa Tengah,Banjarnegara,-7.262743,109.6908084,0
+Gunung Manglayang,gunung,Jawa Barat,Kabupaten Bandung,-6.8810787,107.7357178,7
+Gunung Masurai,gunung,Jambi,Merangin,-2.4981564,101.9168192,2
+Gunung Merapi,gunung,Daerah Istimewa Yogyakarta,Hargobinangun,-7.5412887,110.4462006,0
+Gunung Meratus,gunung,Kalimantan Timur,Kutai Kartanegara,-0.4213539,116.9809166,6
+Gunung Merbabu,gunung,Jawa Tengah,Boyolali,-7.4524377,110.4408198,0
+Gunung Nona,gunung,Sulawesi Selatan,Makassar,-5.1443205,119.4230627,15
+Gunung Palung National Park,gunung,Kalimantan Barat,Kayong Utara,-1.2137375,110.2375269,13
+Gunung Pangrango,gunung,Jawa Barat,Kab Sukabumi,-6.7698136,106.9640294,7
+Gunung Papandayan,gunung,Jawa Barat,Indramayu,-6.3264787,108.3338984,7
+Gunung Pasi,gunung,Kalimantan Barat,Singkawang,0.85,109.0,13
+Gunung Patuha,gunung,Jawa Barat,Kabupaten Bandung,-7.1610219,107.4000215,7
+Gunung Puncak Jaya,gunung,Papua Pegunungan,Lanny Jaya,-4.2065192,138.5976675,10
+Gunung Puntang,gunung,Jawa Barat,Garut,-7.466667,107.766667,7
+Gunung Putri Lembang,gunung,Jawa Barat,Bandung Barat,-6.795556,107.635833,7
+Gunung Rajabasa,gunung,Lampung,Lampung Selatan,-5.7815291,105.6273999,18
+Gunung Raung,gunung,Jawa Timur,Bondowoso,-8.119636,114.055025,17
+Gunung Raya,gunung,Kalimantan Barat,Singkawang,0.866667,109.066667,13
+Gunung Rinjani,gunung,Nusa Tenggara Barat,,-8.4117272,116.4581059,4
+Gunung Salak,gunung,Jawa Barat,Kab Bogor,-6.7136069,106.7385402,7
+Gunung Saran,gunung,Kalimantan Barat,Sintang,-0.416667,111.3,13
+Gunung Semeru,gunung,Jawa Timur,Lumajang,-8.1078426,112.92248,17
+Gunung Sibayak,gunung,Sumatera Utara,Karo,3.2393517,98.5047584,16
+Gunung Sinabung,gunung,Sumatera Utara,Karo,3.1709534,98.3920481,16
+Gunung Sindoro,gunung,Jawa Tengah,Wonosobo,-7.3011387,109.9966992,0
+Gunung Slamet,gunung,Jawa Tengah,Pemalang,-7.2414693,109.2149699,0
+Gunung Soputan,gunung,Sulawesi Utara,Sulawesi,1.121651,124.741586,8
+Gunung Sumbing,gunung,Jawa Tengah,Temanggung,-7.3818933,110.0758185,0
+Gunung Talang,gunung,Sumatera Barat,Solok,-0.9781239,100.6820609,2
+Gunung Tambora,gunung,Nusa Tenggara Barat,,-8.2466913,117.9584724,9
+Gunung Tambrauw,gunung,Papua Barat Daya,Tambrauw,-1.0278609,132.5288679,12
+Gunung Tampomas,gunung,Jawa Barat,Sumedang,-6.7637152,107.9605847,7
+Gunung Tangkuban Perahu,gunung,Bali,Badung,-8.6724148,115.1702225,4
+Gunung Ternate,gunung,Maluku Utara,Ternate,0.8098795,127.3323425,8
+Gunung Tilu,gunung,Jawa Barat,Garut,-7.533333,107.933333,7
+Gunung Welirang,gunung,Jawa Timur,Mojokerto,-7.7326,112.5747,17
+Gunung Wilis,gunung,Jawa Timur,Ponorogo,-7.820585,111.7571632,17
+Lembah Anai Sumatera Barat,lembah,Sumatera Barat,Tanah Datar,-0.4834651,100.3381845,2
+Lembah Baliem Papua,lembah,Papua Pegunungan,Jayawijaya,-3.9874041,138.8773432,10
+Lembah Harau Sumatera Barat,lembah,Sumatera Barat,Lima Puluh Kota,-0.1006493,100.6637256,2
+Lembah Pinus Cianjur,lembah,Jawa Barat,Cianjur,-6.7161611,107.009978,7
+Lembah Sari Pekanbaru,lembah,Riau,Pekanbaru,0.5719251,101.4738236,2
+Museum Aceh,museum,Aceh,Banda Aceh,5.5488323,95.3209836,16
+Museum Agung Rai,museum,Bali,Gianyar,-8.5228684,115.2647695,4
+Museum Angkut,museum,Jawa Timur,Kota Batu,-7.878829,112.5201389,17
+Museum Angkut Batu,museum,Jawa Timur,Kota Batu,-7.878829,112.5201389,17
+Museum Bahari,museum,,Daerah Khusus ibukota Jakarta,-6.1268288,106.8083185,7
+Museum Bahari Jakarta,museum,,Daerah Khusus ibukota Jakarta,-6.1268288,106.8083185,7
+Museum Balanga,museum,Kalimantan Tengah,Palangka Raya,-2.1956114,113.9016328,11
+Museum Balaputera Dewa,museum,Sumatera Selatan,Palembang,-2.9504719,104.7302812,5
+Museum Bali,museum,Bali,Denpasar ᬤᬾᬦ᭄ᬧᬲᬃ,-8.6575395,115.2186817,4
+Museum Bank Indonesia,museum,,Daerah Khusus ibukota Jakarta,-6.1371853,106.8129483,7
+Museum Bank Mandiri,museum,,Daerah Khusus ibukota Jakarta,-6.1381577,106.8133167,7
+Museum Batik Pekalongan,museum,Jawa Tengah,Pekalongan,-6.878642,109.675579,0
+Museum Batik Yogyakarta,museum,Daerah Istimewa Yogyakarta,Kota Yogyakarta,-7.795401,110.3773503,0
+Museum Benteng Vredeburg,museum,Daerah Istimewa Yogyakarta,Kota Yogyakarta,-7.8001537,110.3663364,0
+Museum Bung Hatta Bukittinggi,museum,Sumatera Barat,Bukittinggi,-0.3062956,100.3688874,2
+Museum Danar Hadi,museum,Jawa Tengah,Surakarta,-7.5687599,110.8163702,0
+Museum Dharma Wiratama,museum,Daerah Istimewa Yogyakarta,Kota Yogyakarta,-7.782439,110.3754535,0
+Museum Dirgantara Mandala,museum,Daerah Istimewa Yogyakarta,Bantul,-7.7897642,110.4161938,0
+Museum Dirgantara Mandala Yogyakarta,museum,Daerah Istimewa Yogyakarta,Bantul,-7.7897642,110.4161938,0
+Museum Fatahillah,museum,,Daerah Khusus ibukota Jakarta,-6.1351548,106.813289,7
+Museum Geologi Bandung,museum,Jawa Barat,Kota Bandung,-6.9003424,107.620961,7
+Museum Kalimantan Barat,museum,Kalimantan Barat,Pontianak,-0.0483232,109.3425506,13
+Museum Kalimantan Tengah,museum,Kalimantan Tengah,Palangka Raya,-2.1956114,113.9016328,11
+Museum Kalimantan Utara,museum,Kalimantan Selatan,Banjarmasin,-3.3024355,114.6091698,11
+Museum Kapuas,museum,Kalimantan Barat,Sintang,0.0833669,111.4914561,13
+Museum Kartini Jepara,museum,Jawa Tengah,Jepara,-6.5887998,110.6675049,0
+Museum Keprajuritan,museum,,Jakarta Timur,-6.3056878,106.8968058,7
+Museum Keramik,museum,,Daerah Khusus ibukota Jakarta,-6.1342607,106.8144771,7
+Museum Keraton Surakarta,museum,Jawa Tengah,Surakarta,-7.5784379,110.8283543,0
+Museum Keris,museum,Jawa Tengah,Surakarta,-7.5689811,110.8109454,0
+Museum Keris Nusantara Solo,museum,Jawa Tengah,Surakarta,-7.5689811,110.8109454,0
+Museum Konferensi Asia Afrika,museum,Jawa Barat,Kota Bandung,-6.921073,107.6096452,7
+Museum Kota Makassar,museum,Sulawesi Selatan,Makassar,-5.134618,119.4086104,15
+Museum La Galigo,museum,Sulawesi Selatan,Makassar,-5.1345696,119.4057161,15
+Museum Layang-layang,museum,,Daerah Khusus ibukota Jakarta,-6.3078393,106.7906265,7
+Museum Le Mayeur,museum,Bali,Denpasar ᬤᬾᬦ᭄ᬧᬲᬃ,-8.674991,115.263716,4
+Museum Lubang Buaya,museum,,Jakarta Timur,-6.3008429,106.8914087,7
+Museum Majapahit,museum,Jawa Timur,Trowulan,-7.5600584,112.3805254,17
+Museum Maluku Utara,museum,Maluku Utara,Pulau Morotai,2.0343944,128.2956849,8
+Museum Mandala Wangsit Siliwangi,museum,Jawa Barat,Kota Bandung,-6.9173055,107.6111041,7
+Museum Mulawarman,museum,Kalimantan Timur,Kutai Kartanegara,-0.413277,116.9900654,6
+Museum Mulawarman Tenggarong,museum,Kalimantan Timur,Kutai Kartanegara,-0.413277,116.9900654,6
+Museum Multatuli,museum,,Rangkasbitung,-6.3605216,106.2472601,7
+Museum Musik Indonesia Malang,museum,Jawa Timur,Kota Malang,-7.9882707,112.6265568,17
+Museum Nasional Indonesia,museum,Jawa Barat,Bogor,-6.5987871,106.7938611,7
+Museum Negeri Banten,museum,,Serang ᮞᮦᮛᮀ,-6.116236,106.1500356,7
+Museum Negeri Mataram,museum,Nusa Tenggara Barat,Mataram,-8.585067,116.0858857,4
+Museum Negeri Nusa Tenggara Barat,museum,Nusa Tenggara Barat,Mataram,-8.585067,116.0858857,4
+Museum Negeri Sulawesi Utara,museum,Sulawesi Utara,Manado,1.4882902,124.8447485,8
+Museum Negeri Sumatera Utara,museum,Sumatera Utara,Kota Medan ᯔᯩᯑᯉ᯲,3.5680314,98.6962362,16
+Museum Neka,museum,Bali,Gianyar,-8.4918367,115.2536188,4
+Museum NTB,museum,Nusa Tenggara Barat,Mataram,-8.585067,116.0858857,4
+Museum Nusa Tenggara Barat,museum,Nusa Tenggara Timur,Kupang,-10.1589523,123.6196131,14
+Museum Nusa Tenggara Timur,museum,Nusa Tenggara Timur,Kupang,-10.1589523,123.6196131,14
+Museum Palangka Raya,museum,Kalimantan Tengah,Palangka Raya,-2.1956114,113.9016328,11
+Museum Palu,museum,Sulawesi Tengah,Palu,-0.9021152,119.8538483,15
+Museum Pasifika,museum,Bali,Badung,-8.7998998,115.2307568,4
+Museum Pendidikan Indonesia,museum,Jawa Timur,Kota Malang,-8.0344195,112.64949,17
+Museum Pendidikan Nasional,museum,Jawa Barat,Kota Bandung,-6.8597725,107.5941677,7
+Museum Prasasti,museum,,Daerah Khusus ibukota Jakarta,-6.1723713,106.8195429,7
+Museum Prasasti Jakarta,museum,,Daerah Khusus ibukota Jakarta,-6.1723713,106.8195429,7
+Museum Puri Lukisan,museum,Bali,Gianyar,-8.5050909,115.2603669,4
+Museum Puri Lukisan Bali,museum,Bali,Gianyar,-8.5050909,115.2603669,4
+Museum Purna Bhakti Pertiwi,museum,,Jakarta Timur,-6.3006024,106.8873113,7
+Museum Radya Pustaka,museum,Jawa Tengah,Surakarta,-7.5686713,110.814407,0
+Museum Ranggawarsita,museum,Jawa Tengah,Kota Semarang,-6.9860374,110.3839468,0
+Museum Rudana,museum,Bali,Gianyar,-8.5294046,115.2715408,4
+Museum Sangiran,museum,Jawa Tengah,Karanganyar,-7.4559497,110.834048,0
+Museum Satria Mandala,museum,,Daerah Khusus ibukota Jakarta,-6.2310834,106.8189045,7
+Museum Sejarah Jakarta,museum,,Daerah Khusus ibukota Jakarta,-6.1351503,106.8133668,7
+Museum Seni Rupa dan Keramik,museum,,Daerah Khusus ibukota Jakarta,-6.1342607,106.8144771,7
+Museum Setia Darma,museum,Bali,Gianyar,-8.533909,115.2795977,4
+Museum Si Pitung,museum,,Daerah Khusus ibukota Jakarta,-6.0969265,106.9588827,7
+Museum Siwalima,museum,Maluku,Ambon,-3.7123684,128.1519337,1
+Museum Sonobudoyo,museum,Daerah Istimewa Yogyakarta,Kota Yogyakarta,-7.8023442,110.3644129,0
+Museum Sulawesi Barat,museum,Sulawesi Utara,Manado,1.4882902,124.8447485,8
+Museum Sulawesi Tenggara,museum,Sulawesi Tenggara,Kendari,-3.9771924,122.5177405,3
+Museum Sultan Mahmud Badaruddin II,museum,Sumatera Selatan,Palembang,-2.99029,104.7610605,5
+Museum Sumpah Pemuda,museum,,Daerah Khusus ibukota Jakarta,-6.1838168,106.8430499,7
+Museum Taman Prasasti,museum,,Daerah Khusus ibukota Jakarta,-6.1723713,106.8195429,7
+Museum Tani Jawa Indonesia,museum,Daerah Istimewa Yogyakarta,Kebonagung,-7.9243964,110.3715199,0
+Museum Tanjung Redeb,museum,Kalimantan Timur,Berau,2.1599252,117.4918973,6
+Museum Tekstil,museum,,Daerah Khusus ibukota Jakarta,-6.1879368,106.8096058,7
+Museum Tosan Aji,museum,Jawa Tengah,Purworejo,-7.7110119,110.0097575,0
+Museum Trinil Ngawi,museum,Jawa Timur,Ngawi,-7.3743213,111.357806,0
+Museum Tsunami Aceh,museum,Aceh,Banda Aceh,5.5478201,95.3151652,16
+Museum Ullen Sentalu,museum,Daerah Istimewa Yogyakarta,Hargobinangun,-7.5976484,110.4233962,0
+Museum Wayang,museum,Jawa Tengah,Banyumas,-7.5147128,109.2942576,0
+Museum Wayang Jakarta,museum,,Daerah Khusus ibukota Jakarta,-6.1348145,106.8125091,7
+Museum Zoologi Bogor,museum,Jawa Barat,Bogor,-6.6035575,106.7969138,7
+Ancol Beach,pantai,,Daerah Khusus ibukota Jakarta,-6.117558,106.8581403,7
+Pantai Air Saga,pantai,Kepulauan Bangka Belitung,Belitung,-2.7260361,107.6298609,5
+Pantai Amed,pantai,Bali,Karangasem,-8.3305768,115.638125,4
+Pantai Balangan,pantai,Bali,Badung,-8.7923274,115.1231962,4
+Pantai Balekambang,pantai,Jawa Timur,Kabupaten Malang,-8.4030438,112.5364708,17
+Pantai Balian,pantai,Bali,Tabanan,-8.499574,114.9650184,4
+Pantai Bandealit,pantai,Jawa Timur,Jember,-8.4817059,113.7107356,17
+Pantai Bandengan,pantai,Jawa Tengah,Jepara,-6.5541815,110.6512845,0
+Pantai Baron,pantai,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-8.1289468,110.5491797,0
+Pantai Batu Bedaun,pantai,Kepulauan Bangka Belitung,Bangka,-1.8193085,106.1177357,5
+Pantai Batu Layar,pantai,Nusa Tenggara Barat,Lombok Barat,-8.4990433,116.0481663,4
+Pantai Baubau,pantai,Sulawesi Tenggara,Baubau,-5.5239244,122.5679746,3
+Pantai Bentar,pantai,Jawa Timur,Probolinggo,-7.7800155,113.2762115,17
+Pantai Bira,pantai,Sulawesi Selatan,Sulawesi,-5.6076102,120.4434226,15
+Pantai Bontang,pantai,Kalimantan Timur,Bontang,0.113411,117.4819838,6
+Pantai Boom,pantai,Jawa Timur,Banyuwangi,-8.2067756,114.3837475,4
+Pantai Bunaken,pantai,Sulawesi Utara,Manado,1.6186573,124.7662841,8
+Pantai Candidasa,pantai,Bali,Karangasem,-8.5121812,115.5766859,4
+Pantai Canggu,pantai,Bali,Badung,-8.6600724,115.1308276,4
+Pantai Carita,pantai,,Pandeglang,-6.3042114,105.8416302,7
+Pantai Cemara,pantai,Nusa Tenggara Barat,,-8.8893538,116.5070133,4
+Pantai Ciputih,pantai,Banten,Pandeglang,-6.7007006,105.5495308,7
+Pantai Depok,pantai,Daerah Istimewa Yogyakarta,Bantul,-8.0139962,110.2926462,0
+Pantai Dreamland,pantai,Bali,Badung,-8.7991734,115.1175866,4
+Pantai Drini,pantai,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-8.1380974,110.5783985,0
+Pantai Gerupuk,pantai,Nusa Tenggara Barat,Mataram,-8.6127174,116.1061556,4
+Pantai Glagah,pantai,Daerah Istimewa Yogyakarta,Kulonprogo,-7.9046994,110.0774413,0
+Pantai Gorontalo,pantai,Gorontalo,Bone Bolango,0.4483029,123.1258975,8
+Pantai Hunimua,pantai,Maluku,Maluku Tengah,-3.5161745,128.3486454,1
+Pantai Indrayanti,pantai,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-8.1498929,110.6113168,0
+Pantai Jatimalang,pantai,Jawa Tengah,Purworejo,-7.8792731,109.9832511,0
+Pantai Jimbaran,pantai,Bali,Badung,-8.7923274,115.1231962,4
+Pantai Jogan,pantai,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-8.1802349,110.67649,0
+Pantai Kartini,pantai,Jawa Tengah,Jepara,-6.5880078,110.6453129,0
+Pantai Kerandangan,pantai,Nusa Tenggara Barat,Lombok Barat,-8.4866,116.0355411,4
+Pantai Klayar,pantai,Jawa Timur,Pacitan,-8.2246926,110.9484172,0
+Pantai Krakal,pantai,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-8.1317391,110.5449125,0
+Pantai Kukup,pantai,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-8.1334793,110.5538855,0
+Pantai Kulisusu,pantai,Sulawesi Tenggara,Buton Utara,-4.7691904,123.1729134,3
+Pantai Kuta,pantai,Bali,Badung,-8.7182136,115.1687568,4
+Pantai Kuta Lombok,pantai,Nusa Tenggara Barat,Lombok Tengah,-8.893944,116.2833729,4
+Pantai Labuan Bajo,pantai,Nusa Tenggara Timur,Labuan Bajo,-8.5087436,119.877941,9
+Pantai Lasiana,pantai,Nusa Tenggara Timur,Kupang,-10.131952,123.6691231,14
+Pantai Losari,pantai,Sulawesi Selatan,Makassar,-5.14338,119.4075742,15
+Pantai Lovina,pantai,Bali,Buleleng,-8.1611877,115.0244312,4
+Pantai Malalayang,pantai,Sulawesi Utara,Manado,1.4603363,124.7923249,8
+Pantai Malimbu,pantai,Nusa Tenggara Barat,Lombok Utara,-8.4400336,116.0392101,4
+Pantai Mamuju,pantai,Sulawesi Barat,Mamuju,-2.6707339,118.8893381,15
+Pantai Mandalika,pantai,Nusa Tenggara Barat,Lombok Tengah,-8.893944,116.2833729,4
+Pantai Melawai,pantai,Kalimantan Timur,Balikpapan,-1.2787968,116.8099832,6
+Pantai Merah Muda,pantai,Nusa Tenggara Timur,Manggarai Barat,-8.6013697,119.5205211,9
+Pantai Minahasa,pantai,Sulawesi Utara,Sulawesi,1.3955103,124.5897766,8
+Pantai Murung Raya,pantai,Kalimantan Tengah,Murung Raya,-0.5888837,114.2568886,11
+Pantai Mutun,pantai,Lampung,Pesawaran,-5.5095584,105.2568023,18
+Pantai Mutun Lampung,pantai,Lampung,Pesawaran,-5.5095584,105.2568023,18
+Pantai Nambo,pantai,Sulawesi Tenggara,Kendari,-4.0006455,122.6175135,3
+Pantai Natsepa,pantai,Maluku,Maluku Tengah,-3.6215875,128.2914815,1
+Pantai Nemberala,pantai,Nusa Tenggara Timur,Rote Ndao,-10.8898977,122.8223329,14
+Pantai Nglambor,pantai,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-8.1823453,110.6792506,0
+Pantai Nipah,pantai,Nusa Tenggara Barat,Lombok Utara,-8.4400336,116.0392101,4
+Pantai Nusa Dua,pantai,Bali,Badung,-8.8064165,115.2267684,4
+Pantai Oesapa,pantai,Nusa Tenggara Timur,Kupang,-10.140084,123.6554493,14
+Pantai Padang Padang,pantai,Bali,Badung,-8.8112154,115.103637,4
+Pantai Palippis,pantai,Sulawesi Barat,Polewali Mandar,-3.5108786,119.0962293,15
+Pantai Palu,pantai,Sulawesi Tengah,Palu,-0.8644432,119.877316,15
+Pantai Pangandaran,pantai,Jawa Barat,Desa Pagandaran,-7.7003082,108.6558083,0
+Pantai Parangtritis,pantai,Daerah Istimewa Yogyakarta,Bantul,-8.0272827,110.3370078,0
+Pantai Pasir Padi,pantai,Kepulauan Bangka Belitung,Pangkalpinang,-2.1116955,106.1719255,5
+Pantai Pasir Putih,pantai,Bengkulu,Bengkulu,-3.831786,102.2827747,18
+Pantai Pelang,pantai,Jawa Timur,Trenggalek,-8.2587216,111.4248831,0
+Pantai Pink,pantai,Nusa Tenggara Barat,,-8.8595798,116.5757111,4
+Pantai Plengkung,pantai,Jawa Timur,Banyuwangi,-8.7314822,114.3494883,4
+Pantai Pok Tunggal,pantai,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-8.1554823,110.6218792,0
+Pantai Popoh,pantai,Jawa Timur,Tulungagung,-8.2494031,111.8087741,17
+Pantai Rajegwesi,pantai,Jawa Timur,Banyuwangi,-8.5594036,113.9360312,17
+Pantai Sadranan,pantai,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-8.1457925,110.6044298,0
+Pantai Samas,pantai,Daerah Istimewa Yogyakarta,Bantul,-8.0055784,110.2660484,0
+Pantai Sanur,pantai,Bali,Denpasar ᬤᬾᬦ᭄ᬧᬲᬃ,-8.6737949,115.2626771,4
+Pantai Sawarna,pantai,,Lebak,-6.9872744,106.3232487,7
+Pantai Sekotong,pantai,Nusa Tenggara Barat,Mataram,-8.6112353,116.1068754,4
+Pantai Selong Belanak,pantai,Nusa Tenggara Barat,Lombok Tengah,-8.8700693,116.1607277,4
+Pantai Sembalun,pantai,Nusa Tenggara Barat,Mataram,-8.6010084,116.0752593,4
+Pantai Seminyak,pantai,Bali,Badung,-8.6841122,115.1523646,4
+Pantai Senggigi,pantai,Nusa Tenggara Barat,Lombok Barat,-8.4982125,116.0453563,4
+Pantai Seseh,pantai,Bali,Badung,-8.645371,115.1143403,4
+Pantai Sire,pantai,Nusa Tenggara Barat,Mataram,-8.6029369,116.1300819,4
+Pantai Siung,pantai,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-8.1821587,110.6839762,0
+Pantai Soge,pantai,Jawa Timur,Pacitan,-8.2475592,111.2634287,0
+Pantai Sorong,pantai,Papua Barat Daya,Sorong,-0.7673552,131.4133775,12
+Pantai Sulamadaha,pantai,Maluku Utara,Ternate,0.8626597,127.3352817,8
+Pantai Sundak,pantai,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-8.1471841,110.6080799,0
+Pantai Tambakrejo,pantai,Jawa Timur,Blitar,-8.3159075,112.1444142,17
+Pantai Tanah Merah,pantai,Kalimantan Timur,Kutai Kartanegara,-1.0475821,117.1014597,6
+Pantai Tanjung,pantai,Papua Barat,Fakfak,-2.9327697,132.2991496,12
+Pantai Teleng Ria,pantai,Jawa Timur,Pacitan,-8.2211573,111.0788703,0
+Pantai Teluk Lombok,pantai,Kalimantan Timur,Kutai Timur,0.3774549,117.5599753,6
+Pantai Teluk Penyu,pantai,Jawa Tengah,Kelurahan Cilacap Kecamatan Cilacap,-7.7344586,109.0212913,0
+Pantai Ternate,pantai,Maluku Utara,Ternate,0.8626597,127.3352817,8
+Pantai Tikus Emas,pantai,Kepulauan Bangka Belitung,Bangka,-1.8867156,106.175657,5
+Pantai Timang,pantai,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-8.1756475,110.6632846,0
+Pantai Waisai,pantai,Papua Barat Daya,Raja Ampat,-0.4284786,130.8219783,12
+Pantai Wakatobi,pantai,Sulawesi Tenggara,Wakatobi,-5.3662198,123.4998643,3
+Pantai Watu Karung,pantai,Jawa Timur,Pacitan,-8.2402291,110.9828998,0
+Pantai Wediombo,pantai,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-8.1873165,110.7103524,0
+Rumah Adat Banjar Kalimantan Selatan,rumah adat,Kalimantan Selatan,Hulu Sungai Selatan,-2.634037,115.0957531,11
+Rumah Adat Buton Baubau,rumah adat,Sulawesi Tenggara,Buton Utara,-4.6872524,123.0221566,3
+Rumah Adat Dayak Kalimantan,rumah adat,Kalimantan Barat,Landak,0.3852633,109.9339283,13
+Rumah Adat Enrekang Sulawesi Selatan,rumah adat,Sulawesi Selatan,Sulawesi,-3.6103967,119.8797063,15
+Rumah Adat Gadang Sumatera Barat,rumah adat,Sumatera Barat,Solok Selatan,-1.4595663,101.0315028,2
+Rumah Adat Lamin Kalimantan Timur,rumah adat,Kalimantan Timur,Bontang,0.1978164,117.4729648,6
+Rumah Adat Toraja,rumah adat,Sulawesi Selatan,Toraja Utara,-3.0044673,119.9566412,15
+Rumah Adat Toraja Utara,rumah adat,Sulawesi Selatan,Toraja Utara,-2.9860708,119.9527722,15
+Campuhan Ridge Walk,wisata alam,Bali,Gianyar,-8.5037726,115.2547973,4
+Ciletuh Geopark,wisata alam,Jawa Barat,Kab Sukabumi,-7.0413411,106.546804,7
+Curug Benowo,wisata alam,Jawa Tengah,Kendal,-7.1577708,110.3572378,0
+Curug Cibereum,wisata alam,Jawa Barat,Cianjur,-6.7540556,106.9864083,7
+Curug Cikaso,wisata alam,Jawa Barat,Kab Sukabumi,-7.3605364,106.6176073,7
+Curug Cikondang,wisata alam,Jawa Barat,Cianjur,-7.0175969,107.0963162,7
+Curug Cimahi,wisata alam,Jawa Barat,Bandung Barat,-6.7992718,107.5777601,7
+Curug Cipeuteuy,wisata alam,Jawa Barat,Karawang ᮊᮛᮝᮀ,-6.5436263,107.2381787,7
+Curug Lawe,wisata alam,Jawa Tengah,Ungaran,-7.1568739,110.3542113,0
+Curug Malela,wisata alam,Jawa Barat,Bandung Barat,-7.0115742,107.2056616,7
+Curug Nangka,wisata alam,Jawa Barat,Kab Bogor,-6.6801229,106.7473054,7
+Curug Sawer,wisata alam,Jawa Barat,Kab Sukabumi,-6.8306568,106.9330492,7
+Curug Sewu,wisata alam,Jawa Tengah,Kendal,-7.0933442,110.0926959,0
+Danau Batur,wisata alam,Bali,Bangli,-8.2549584,115.412108,4
+Danau Beratan,wisata alam,Bali,Tabanan,-8.2733484,115.1753646,4
+Danau Kaolin,wisata alam,Kepulauan Bangka Belitung,Belitung,-2.7381387,107.6800194,5
+Danau Kelimutu,wisata alam,Jawa Barat,Bogor,-6.5928061,106.8102105,7
+Danau Limboto,wisata alam,Gorontalo,Gorontalo,0.5837874,122.9926691,8
+Danau Linow,wisata alam,Sulawesi Utara,Tomohon,1.2707806,124.826481,8
+Danau Maninjau,wisata alam,Sumatera Barat,Agam,-0.3274088,100.1948056,2
+Danau Matano,wisata alam,Sulawesi Selatan,Sulawesi,-2.4960014,121.3705886,15
+Danau Melintang,wisata alam,Nusa Tenggara Barat,Mataram,-8.6070748,116.1082543,4
+Danau Poso,wisata alam,Sulawesi Tengah,Poso,-1.9216194,120.614102,15
+Danau Rambutan,wisata alam,Sumatera Selatan,Palembang,-3.016797,104.7966618,5
+Danau Ranau,wisata alam,Lampung,Desa Ujung,-4.8858445,103.90331,18
+Danau Sebangau,wisata alam,Kalimantan Tengah,Palangka Raya,-2.20636,114.004882,11
+Danau Sembuluh,wisata alam,Kalimantan Tengah,Seruyan,-2.712125,112.3774792,11
+Danau Sentani,wisata alam,Papua,Jayapura,-2.6243128,140.5591859,10
+Danau Sentarum,wisata alam,Kalimantan Barat,Kapuas Hulu,0.8358796,112.1116345,13
+Danau Singkarak,wisata alam,Sumatera Barat,Tanah Datar,-0.6167842,100.5416618,2
+Danau Tamblingan,wisata alam,Bali,Buleleng,-8.2573226,115.0964432,4
+Danau Teluk Gelam,wisata alam,Sumatera Selatan,Ogan Komering Ilir,-3.5651185,104.7942738,18
+Danau Tempe,wisata alam,Sulawesi Selatan,Sulawesi,-4.1282039,119.9655936,15
+Danau Toba,wisata alam,Sumatera Utara,Sumatera,2.6108377,98.9023081,16
+Danau Tondano,wisata alam,Sulawesi Utara,Sulawesi,1.2270186,124.8890017,8
+Devoyage Bogor,wisata alam,Jawa Barat,Bogor,-6.6382298,106.7951412,7
+Dieng Plateau,wisata alam,Jawa Tengah,Banjarnegara,-7.2157925,109.9065646,0
+Gili Air,wisata alam,Nusa Tenggara Barat,Lombok Utara,-8.3577073,116.081162,4
+Gili Kedis,wisata alam,Nusa Tenggara Barat,Lombok Barat,-8.7304951,116.0256309,4
+Gili Meno,wisata alam,Nusa Tenggara Barat,Lombok Utara,-8.3505557,116.0569626,4
+Gili Nanggu,wisata alam,Nusa Tenggara Barat,Lombok Barat,-8.7177365,116.0086591,4
+Gili Petelu,wisata alam,Nusa Tenggara Barat,,-8.8543323,116.5710632,4
+Gili Sulat,wisata alam,Nusa Tenggara Barat,,-8.3284019,116.7246605,4
+Gili Trawangan,wisata alam,Nusa Tenggara Barat,Lombok Utara,-8.3503396,116.0362621,4
+Goa Batu,wisata alam,Kalimantan Timur,Paser,-1.8037667,115.9198139,11
+Goa Gajah,wisata alam,Bali,Gianyar,-8.5235369,115.2867536,4
+Goa Gong,wisata alam,Jawa Timur,Pacitan,-8.1650433,110.9800128,0
+Goa Jatijajar,wisata alam,Jawa Tengah,Kebumen,-7.66984,109.4235289,0
+Goa Jomblang,wisata alam,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-8.0286285,110.6382419,0
+Goa Lawah,wisata alam,Bali,Klungkung,-8.5515251,115.4689715,4
+Goa Pandawa,wisata alam,Jawa Timur,Kota Batu,-7.852614,112.5010005,17
+Goa Pindul,wisata alam,Daerah Istimewa Yogyakarta,Kabupaten Gunungkidul ꦏꦧꦸꦥꦠꦺꦤ꧀ꦒꦸꦤꦸꦁꦏꦶꦢꦸꦭ꧀,-7.9310483,110.6479201,0
+Goa Rang Reng,wisata alam,Bali,Gianyar,-8.5162049,115.3313046,4
+Hutan Pinus Mangunan,wisata alam,Daerah Istimewa Yogyakarta,Bantul,-7.9228665,110.4341077,0
+Jembatan Mahakam,wisata alam,Kalimantan Timur,Samarinda,-0.5197684,117.1191352,6
+Jembatan Samarinda,wisata alam,Kalimantan Timur,Samarinda,-0.585182,117.1095104,6
+Jembatan Tenggarong,wisata alam,Kalimantan Timur,Kutai Kartanegara,-0.4443046,117.0027737,6
+Kaliurang,wisata alam,Daerah Istimewa Yogyakarta,Hargobinangun,-7.6005217,110.4256299,0
+Kawah Ijen,wisata alam,Jawa Timur,Bondowoso,-8.0579203,114.2417131,4
+Kawah Kamojang,wisata alam,Jawa Barat,Kabupaten Bandung,-7.125,107.8,7
+Kawah Putih,wisata alam,Jawa Barat,Kabupaten Bandung,-7.1661181,107.4022669,7
+Kawah Ratu,wisata alam,Jawa Barat,Kab Bogor,-6.7169833,106.7128302,7
+Kawah Sikidang,wisata alam,Jawa Tengah,Banjarnegara,-7.2197193,109.904795,0
+Kebun Buah Mangunan,wisata alam,Daerah Istimewa Yogyakarta,Bantul,-7.9414871,110.4248003,0
+Kebun Kelapa Sawit,wisata alam,Kalimantan Timur,Penajam Paser Utara,-1.3106928,116.7461412,6
+Kebun Raya Baturraden,wisata alam,Jawa Tengah,Banyumas,-7.3055119,109.2314141,0
+Kepulauan Raja Ampat,wisata alam,Papua Barat Daya,Raja Ampat,0.3768088,131.0493911,12
+Labuan Bajo,wisata alam,Nusa Tenggara Timur,Labuan Bajo,-8.4944201,119.8855688,9
+Pagar Alam,wisata alam,Sumatera Selatan,Pagar Alam,-4.0209526,103.2501603,18
+Pahawang Island,wisata alam,Lampung,Pesawaran,-5.6757839,105.2212726,18
+Pulau Adonara,wisata alam,Nusa Tenggara Timur,Flores Timur,-8.318462,123.1657963,14
+Pulau Alor,wisata alam,Nusa Tenggara Timur,Alor,-8.2911448,124.7777164,14
+Pulau Ambon,wisata alam,Maluku,Maluku Tengah,-3.6422972,128.0797053,1
+Pulau Asmat,wisata alam,Papua Selatan,Asmat,-5.366667,137.733333,10
+Pulau Ayer,wisata alam,,Daerah Khusus ibukota Jakarta,-5.7630948,106.5831643,7
+Pulau Babi,wisata alam,Kepulauan Bangka Belitung,Belitung,-2.5679424,107.6258128,5
+Pulau Bacan,wisata alam,Maluku Utara,Halmahera Selatan,-0.5840664,127.4918708,8
+Pulau Bangka,wisata alam,Sulawesi Utara,Minahasa Utara,1.7907213,125.1554826,8
+Pulau Batanta,wisata alam,Papua Barat Daya,Raja Ampat,-0.8377267,130.7068469,12
+Pulau Berau,wisata alam,Kalimantan Timur,Berau,2.1399777,118.5395082,6
+Pulau Besar,wisata alam,Kepulauan Bangka Belitung,Sumatera,-2.883333,106.133333,5
+Pulau Binongko,wisata alam,Sulawesi Tenggara,Wakatobi,-5.9546218,124.0210187,3
+Pulau Buru,wisata alam,Maluku,Maluku,-3.4591432,126.6562293,1
+Pulau Cempedak,wisata alam,Kalimantan Barat,Ketapang,-2.6328869,110.1204135,13
+Pulau Derawan,wisata alam,Kalimantan Timur,Berau,2.2841235,118.2435287,6
+Pulau Flores,wisata alam,Nusa Tenggara Timur,,-8.5100369,120.5981537,9
+Pulau Gam,wisata alam,Papua Barat Daya,Raja Ampat,-0.4658697,130.6398411,12
+Pulau Gili Banta,wisata alam,Nusa Tenggara Barat,,-8.4305606,119.2853381,9
+Pulau Halmahera,wisata alam,Maluku Utara,Maluku,0.6536435,127.9319556,8
+Pulau Kakaban,wisata alam,Kalimantan Timur,Berau,2.1399777,118.5395082,6
+Pulau Kapoposang,wisata alam,Sulawesi Selatan,Sulawesi,-4.7,118.95,15
+Pulau Karimata,wisata alam,Kalimantan Barat,Kayong Utara,-1.6059608,108.9062009,13
+Pulau Katingan,wisata alam,Kalimantan Tengah,Katingan,-3.22976,113.3275273,11
+Pulau Kei Kecil,wisata alam,Maluku,Maluku Tenggara,-5.7714884,132.73776,1
+Pulau Kelapa,wisata alam,Lampung,Lampung Selatan,-5.8729463,105.7570682,7
+Pulau Kemaro,wisata alam,Sumatera Selatan,Palembang,-2.9798369,104.8199048,5
+Pulau Kenawa,wisata alam,Nusa Tenggara Barat,Sumbawa Barat,-8.4985718,116.832948,4
+Pulau Kepayang,wisata alam,Kepulauan Bangka Belitung,Belitung,-2.5486082,107.6509146,5
+Pulau Ketawai,wisata alam,Kepulauan Bangka Belitung,Bangka Tengah,-2.2657969,106.32784,5
+Pulau Kodingareng,wisata alam,Sulawesi Selatan,Makassar,-5.1490655,119.2648071,15
+Pulau Komodo,wisata alam,Nusa Tenggara Timur,Manggarai Barat,-8.5891905,119.4624119,9
+Pulau Kri,wisata alam,Papua Barat Daya,Raja Ampat,-0.5672263,130.6586583,12
+Pulau Legundi,wisata alam,Lampung,Pesawaran,-5.8142911,105.2929993,18
+Pulau Lembata,wisata alam,Nusa Tenggara Timur,Lembata,-8.3781443,123.5446266,14
+Pulau Lembeh,wisata alam,Sulawesi Utara,Bitung,1.4684975,125.2589817,8
+Pulau Lemukutan,wisata alam,Kalimantan Barat,Bengkayang,0.767172,108.7071975,13
+Pulau Lengkuas,wisata alam,Kepulauan Bangka Belitung,Sumatera,-2.5370465,107.6203231,5
+Pulau Lepar,wisata alam,Kepulauan Bangka Belitung,Bangka Selatan,-2.9632056,106.8089193,5
+Pulau Lombok Timur,wisata alam,Nusa Tenggara Barat,,-8.8172619,116.5319344,4
+Pulau Maitara,wisata alam,Maluku Utara,Tidore Kepulauan,0.7326818,127.3705295,8
+Pulau Mandioli,wisata alam,Maluku Utara,Halmahera Selatan,-0.7005541,127.2373273,8
+Pulau Maratua,wisata alam,Kalimantan Timur,Berau,2.2374937,118.5728007,6
+Pulau Mioswaar,wisata alam,Papua Barat,Western New Guinea,-2.0804969,134.3545977,12
+Pulau Misool,wisata alam,Papua Barat Daya,Raja Ampat,-1.8671494,130.070519,12
+Pulau Morotai,wisata alam,Maluku Utara,Pulau Morotai,2.3129234,128.4418556,8
+Pulau Moyo,wisata alam,Nusa Tenggara Barat,,-8.2668723,117.5553083,4
+Pulau Onrust,wisata alam,,Daerah Khusus ibukota Jakarta,-6.0335295,106.734901,7
+Pulau Padar,wisata alam,Nusa Tenggara Timur,Manggarai Barat,-8.6626997,119.5557377,9
+Pulau Pahawang,wisata alam,Lampung,Pesawaran,-5.6757839,105.2212726,18
+Pulau Panjang,wisata alam,Kalimantan Timur,Berau,2.3659907,118.2091481,6
+Pulau Pantar,wisata alam,Nusa Tenggara Timur,Alor,-8.3624551,124.1805656,14
+Pulau Pasaran,wisata alam,Lampung,Bandar Lampung,-5.4640446,105.2650567,18
+Pulau Pulau Maluku,wisata alam,Maluku,Maluku Tenggara,-5.7493049,132.6852851,1
+Pulau Randayan,wisata alam,Kalimantan Barat,Kalimantan,0.716667,108.733333,13
+Pulau Rinca,wisata alam,Nusa Tenggara Timur,Manggarai Barat,-8.7069643,119.6867114,9
+Pulau Rote,wisata alam,Nusa Tenggara Timur,Rote Ndao,-10.6870292,123.208435,14
+Pulau Samalona,wisata alam,Sulawesi Selatan,Makassar,-5.1255055,119.3435008,15
+Pulau Samama,wisata alam,Kalimantan Timur,Berau,2.1358203,118.3288038,6
+Pulau Sangalaki,wisata alam,Kalimantan Timur,Berau,2.0862854,118.3994784,6
+Pulau Saparua,wisata alam,Maluku,Maluku Tengah,-3.566667,128.666667,1
+Pulau Satonda,wisata alam,Nusa Tenggara Barat,,-8.1096652,117.7480875,9
+Pulau Semau,wisata alam,Nusa Tenggara Timur,Kupang,-10.2268265,123.3710799,14
+Pulau Seribu,wisata alam,,Daerah Khusus ibukota Jakarta,-5.6350469,106.5803541,7
+Pulau Siau,wisata alam,Sulawesi Utara,Kepulauan Siau Tagulandang Biaro,2.7223131,125.3820802,8
+Pulau Solor,wisata alam,Nusa Tenggara Timur,Flores Timur,-8.517276,122.9345454,14
+Pulau Sumba,wisata alam,Nusa Tenggara Timur,Sumba Timur,-10.3134659,120.1958373,9
+Pulau Sumbawa Besar,wisata alam,Nusa Tenggara Barat,,-8.4662963,117.4038685,4
+Pulau Tegal,wisata alam,Lampung,Pesawaran,-5.5674104,105.2739979,18
+Pulau Tempurung,wisata alam,Kalimantan Barat,Kalimantan,0.716667,108.866667,13
+Pulau Ternate,wisata alam,Maluku Utara,Ternate,0.8104023,127.3409697,8
+Pulau Tidore,wisata alam,Maluku Utara,Tidore Kepulauan,0.6901198,127.411456,8
+Pulau Tidung,wisata alam,Kalimantan Utara,Tana Tidung,3.616667,116.916667,6
+Pulau Umang,wisata alam,Banten,Pandeglang,-6.643015,105.581404,7
+Pulau Waigeo,wisata alam,Papua Barat Daya,Raja Ampat,-0.22409,131.0430825,12
+Pulau Wayag,wisata alam,Papua Barat Daya,Raja Ampat,0.1777739,130.042052,12
+Puncak Becici,wisata alam,Daerah Istimewa Yogyakarta,Bantul,-7.9012592,110.4372592,0
+Puncak Suroloyo,wisata alam,Daerah Istimewa Yogyakarta,Kulonprogo,-7.6475662,110.1813747,0
+Raja Ampat,wisata alam,Papua Barat Daya,Raja Ampat,-0.7125553,130.3034473,12
+Sungai Musi,wisata alam,Sumatera Selatan,Banyuasin,-2.5506475,104.9202715,5
+Sungai Way Seputih,wisata alam,Lampung,Sumatera,-4.8585891,105.3350899,18
+Suramadu Bridge,wisata alam,Jawa Timur,Bangkalan,-7.1842763,112.7803027,17
+Taman Nasional Danau Sentarum,wisata alam,Kalimantan Barat,Kapuas Hulu,0.8367767,112.1830307,13
+Taman Nasional Gunung Ciremai,wisata alam,Jawa Barat,Kuningan,-6.8800193,108.4104831,7
+Taman Nasional Gunung Gede Pangrango,wisata alam,Jawa Barat,Kab Sukabumi,-6.7752118,106.9311234,7
+Taman Nasional Gunung Halimun Salak,wisata alam,Banten,Lebak,-6.7417746,106.4540374,7
+Taman Nasional Gunung Leuser,wisata alam,Aceh,Sumatera,3.4925578,97.5593699,16
+Taman Nasional Gunung Merapi,wisata alam,Daerah Istimewa Yogyakarta,Hargobinangun,-7.5599048,110.4302775,0
+Taman Nasional Gunung Merbabu,wisata alam,Jawa Tengah,Kabupaten Semarang,-7.4405123,110.4370164,0
+Taman Nasional Gunung Palung,wisata alam,Kalimantan Barat,Kayong Utara,-1.2137375,110.2375269,13
+Taman Nasional Gunung Rinjani,wisata alam,Nusa Tenggara Barat,,-8.4260537,116.4763578,4
+Taman Nasional Gunung Tambora,wisata alam,Nusa Tenggara Barat,,-8.2763787,117.996753,9
+Tangkuban Perahu,wisata alam,Jawa Barat,Subang,-6.7534098,107.608264,7
+Tebing Breksi,wisata alam,Daerah Istimewa Yogyakarta,Sleman,-7.7814296,110.5049834,0
+Tebing Keraton,wisata alam,Jawa Barat,Bandung Barat,-6.8348584,107.6638952,7
+Telaga Pengilon,wisata alam,Jawa Tengah,Wonosobo,-7.215219,109.9171948,0
+Telaga Warna,wisata alam,Jawa Tengah,Wonosobo,-7.2136576,109.915434,0
+The Lodge Maribaya,wisata alam,Jawa Barat,Bandung Barat,-6.8292707,107.6878408,7
+Way Kambas National Park,wisata alam,Lampung,Lampung Timur,-4.9373689,105.7283403,18
+Setu Babakan,wisata alam,,Daerah Khusus ibukota Jakarta,-6.3419991,106.8203244,7
+Situ Bagendit,wisata alam,Jawa Barat,Kota Bandung,-6.9452606,107.6285058,7
+Situ Ciburuy,wisata alam,Jawa Barat,Bandung Barat,-6.8298711,107.4684209,7
+Situ Cileunca,wisata alam,Jawa Barat,Kabupaten Bandung,-7.2020039,107.5471421,7
+Situ Cisanti,wisata alam,Jawa Barat,Kabupaten Bandung,-7.2093913,107.6574773,7
+Situ Patenggang,wisata alam,Jawa Barat,Kabupaten Bandung,-7.1652597,107.3697821,7
+Situ Rawa Gede,wisata alam,Jawa Barat,Bekasi,-6.2929281,106.9772878,7

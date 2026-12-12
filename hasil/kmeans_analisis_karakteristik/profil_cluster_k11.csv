@@ -1,0 +1,12 @@
+cluster,jumlah_destinasi,rata_latitude,rata_longitude,provinsi_terbanyak,kategori_dominan
+0,97,-6.550070831958763,106.96694561237113,Jawa Barat,wisata alam
+1,30,0.9813121266666667,125.90889627333333,Sulawesi Utara,wisata alam
+2,91,-8.514082864835165,115.70820102527472,Bali,pantai
+3,23,1.735869547826087,99.11978706521738,Sumatera Utara,bukit
+4,25,0.639348672,117.61762505200001,Kalimantan Timur,wisata alam
+5,26,-2.3635417538461536,132.0036498076923,Papua Barat Daya,wisata alam
+6,30,-9.0246496,121.90602591666666,Nusa Tenggara Timur,wisata alam
+7,34,-3.2104104411764705,105.09996674705883,Kepulauan Bangka Belitung,wisata alam
+8,150,-7.7223593600000004,110.99920860866666,Daerah Istimewa Yogyakarta,candi
+9,30,-0.8068900066666667,111.71411644666667,Kalimantan Barat,wisata alam
+10,29,-4.198250055172414,120.49894922758621,Sulawesi Selatan,pantai

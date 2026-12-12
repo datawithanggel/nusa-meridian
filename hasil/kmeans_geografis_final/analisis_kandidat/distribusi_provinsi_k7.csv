@@ -1,0 +1,43 @@
+cluster,provinsi,jumlah_destinasi
+0,Daerah Istimewa Yogyakarta,52
+0,Jawa Tengah,51
+0,Jawa Timur,47
+0,Jawa Barat,2
+1,Bali,43
+1,Nusa Tenggara Barat,41
+1,Jawa Timur,7
+2,Sulawesi Utara,15
+2,Maluku Utara,12
+2,Papua Barat Daya,11
+2,Maluku,9
+2,Papua Barat,3
+2,Papua Pegunungan,2
+2,Gorontalo,2
+2,Papua,1
+2,Papua Selatan,1
+3,Jawa Barat,51
+3,Tidak diketahui,30
+3,Lampung,14
+3,Kepulauan Bangka Belitung,13
+3,Sumatera Selatan,12
+3,Banten,5
+3,Bengkulu,2
+3,Kalimantan Barat,2
+3,Jambi,1
+4,Kalimantan Timur,21
+4,Kalimantan Barat,17
+4,Kalimantan Tengah,9
+4,Kalimantan Utara,2
+4,Kalimantan Selatan,2
+4,Sulawesi Tengah,2
+5,Sumatera Utara,9
+5,Sumatera Barat,7
+5,Aceh,4
+5,Riau,2
+5,Jambi,2
+6,Nusa Tenggara Timur,28
+6,Sulawesi Selatan,18
+6,Sulawesi Tenggara,8
+6,Sulawesi Barat,3
+6,Sulawesi Tengah,1
+6,Nusa Tenggara Barat,1

@@ -1,0 +1,8 @@
+nama_wisata,provinsi,cluster_kmeans,jarak_centroid_kmeans_km,cluster_ward,jarak_centroid_ward_km
+Gunung Kerinci,Jambi,9,445.12289416267373,1,450.03708208581406
+Museum Palu,Sulawesi Tengah,10,301.99674515513743,9,358.64668599879803
+Pantai Palu,Sulawesi Tengah,10,301.80837691707853,9,362.17137552231634
+Pulau Binongko,Sulawesi Tenggara,6,413.8038762837917,9,437.2701505752227
+Pulau Buru,Maluku,8,500.74767423902273,0,583.2583754408678
+Sungai Way Seputih,Lampung,9,191.74072721067856,10,255.8269413020912
+Way Kambas National Park,Lampung,9,212.9919392587064,10,220.80930584936817

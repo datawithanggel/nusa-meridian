@@ -1,0 +1,44 @@
+cluster_optics,provinsi,jumlah_destinasi
+-1,Aceh,4
+-1,Banten,3
+-1,Bengkulu,2
+-1,Daerah Istimewa Yogyakarta,20
+-1,Jambi,3
+-1,Jawa Barat,34
+-1,Jawa Tengah,46
+-1,Jawa Timur,14
+-1,Kalimantan Barat,19
+-1,Kepulauan Bangka Belitung,13
+-1,Lampung,14
+-1,Nusa Tenggara Barat,5
+-1,Nusa Tenggara Timur,28
+-1,Papua,1
+-1,Papua Pegunungan,2
+-1,Riau,2
+-1,Sulawesi Barat,3
+-1,Sulawesi Selatan,18
+-1,Sulawesi Tengah,3
+-1,Sulawesi Tenggara,8
+-1,Sumatera Barat,7
+-1,Sumatera Selatan,12
+-1,Sumatera Utara,9
+-1,,5
+0,Bali,43
+1,Nusa Tenggara Barat,37
+2,Jawa Timur,40
+3,Daerah Istimewa Yogyakarta,32
+3,Jawa Tengah,5
+4,Banten,2
+4,Jawa Barat,19
+4,,25
+5,Kalimantan Selatan,2
+5,Kalimantan Tengah,9
+5,Kalimantan Timur,21
+5,Kalimantan Utara,2
+6,Gorontalo,2
+6,Maluku,9
+6,Maluku Utara,12
+6,Papua Barat,3
+6,Papua Barat Daya,11
+6,Papua Selatan,1
+6,Sulawesi Utara,15

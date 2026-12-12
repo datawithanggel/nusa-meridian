@@ -1,0 +1,2 @@
+﻿nama_model,status,eps_km,eps_radian,min_samples,metric,algorithm,random_state,jumlah_data,jumlah_cluster,jumlah_destinasi_tercluster,jumlah_noise,persentase_noise,silhouette_haversine,davies_bouldin_index
+DBSCAN Geografis,Model Final,50,0.007848050688613082,6,haversine,ball_tree,,565,14,375,190,33.6283185840708,0.7360079949881462,0.19955694702688745

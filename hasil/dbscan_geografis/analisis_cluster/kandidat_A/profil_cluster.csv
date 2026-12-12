@@ -1,0 +1,15 @@
+cluster,jumlah_destinasi,persentase_dataset,provinsi_dominan,kategori_dominan,kota_kabupaten_unik
+0,79,13.982300884955754,Bali,pantai,13
+1,8,1.415929203539823,Sulawesi Selatan,museum,2
+2,6,1.0619469026548671,Kepulauan Bangka Belitung,wisata alam,3
+3,37,6.548672566371681,Jawa Timur,candi,13
+4,102,18.053097345132745,Daerah Istimewa Yogyakarta,pantai,25
+5,14,2.47787610619469,Sulawesi Utara,gunung,5
+6,6,1.0619469026548671,Sumatera Utara,bukit,2
+7,82,14.513274336283185,Jawa Barat,wisata alam,22
+8,7,1.238938053097345,Maluku Utara,wisata alam,2
+9,6,1.0619469026548671,Kalimantan Timur,wisata alam,2
+10,8,1.415929203539823,Lampung,wisata alam,3
+11,6,1.0619469026548671,Sumatera Selatan,wisata alam,2
+12,7,1.238938053097345,Nusa Tenggara Timur,wisata alam,2
+13,7,1.238938053097345,Kalimantan Timur,wisata alam,1

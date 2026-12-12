@@ -1,0 +1,17 @@
+{
+    "nama_model": "DBSCAN Geografis",
+    "status": "Model Final",
+    "eps_km": 50,
+    "eps_radian": 0.007848050688613082,
+    "min_samples": 6,
+    "metric": "haversine",
+    "algorithm": "ball_tree",
+    "random_state": null,
+    "jumlah_data": 565,
+    "jumlah_cluster": 14,
+    "jumlah_destinasi_tercluster": 375,
+    "jumlah_noise": 190,
+    "persentase_noise": 33.6283185840708,
+    "silhouette_haversine": 0.7360079949881462,
+    "davies_bouldin_index": 0.19955694702688745
+}

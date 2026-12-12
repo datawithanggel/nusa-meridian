@@ -1,0 +1,4 @@
+model,linkage,jumlah_cluster,cluster_terkecil,cluster_terbesar,rata_rata_anggota_cluster,jumlah_cluster_berisi_kurang_dari_5_destinasi
+ward_k11,ward,11,23,150,51.36363636363637,0
+ward_k13,ward,13,4,150,43.46153846153846,1
+average_k20,average,20,2,152,28.25,3

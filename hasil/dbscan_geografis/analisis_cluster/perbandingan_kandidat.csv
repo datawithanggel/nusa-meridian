@@ -1,0 +1,4 @@
+kandidat,eps_km,min_samples,jumlah_cluster,jumlah_noise,persentase_noise
+kandidat_A,50,6,14,190,33.6283185840708
+kandidat_B,70,5,21,100,17.699115044247787
+kandidat_C,80,8,9,172,30.442477876106196

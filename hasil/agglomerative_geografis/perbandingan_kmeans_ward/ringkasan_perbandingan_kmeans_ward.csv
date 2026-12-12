@@ -1,0 +1,2 @@
+jumlah_destinasi,jumlah_cluster_kmeans,jumlah_cluster_ward,adjusted_rand_index,adjusted_mutual_info,jumlah_cocok_setelah_penyesuaian,persentase_cocok_setelah_penyesuaian
+565,11,11,0.9865323771257007,0.97494105204777,558,98.76106194690266

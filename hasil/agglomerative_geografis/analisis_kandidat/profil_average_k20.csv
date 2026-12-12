@@ -1,0 +1,21 @@
+cluster,jumlah_destinasi,persentase,latitude_rata_rata,longitude_rata_rata,jumlah_provinsi,provinsi_terbanyak,kategori_terbanyak
+0,23,4.070796460176991,0.7717510956521739,117.42215052173913,2,"{'Kalimantan Timur': 21, 'Kalimantan Utara': 2}","{'wisata alam': 13, 'pantai': 4, 'museum': 3}"
+1,14,2.47787610619469,-0.8938528571428571,131.4221914357143,2,"{'Papua Barat Daya': 11, 'Papua Barat': 3}","{'wisata alam': 9, 'pantai': 3, 'gunung': 2}"
+2,19,3.3628318584070795,0.04164763684210524,110.4180856894737,1,{'Kalimantan Barat': 19},"{'wisata alam': 8, 'gunung': 5, 'bukit': 3}"
+3,24,4.2477876106194685,-3.7904265041666663,119.75238695,3,"{'Sulawesi Selatan': 18, 'Sulawesi Barat': 3, 'Sulawesi Tengah': 3}","{'wisata alam': 6, 'pantai': 5, 'gunung': 4}"
+4,29,5.132743362831858,1.1344312758620687,125.88312616896552,3,"{'Sulawesi Utara': 15, 'Maluku Utara': 12, 'Gorontalo': 2}","{'wisata alam': 13, 'gunung': 6, 'pantai': 6}"
+5,152,26.902654867256636,-7.721684409210525,110.96619589210528,4,"{'Daerah Istimewa Yogyakarta': 52, 'Jawa Tengah': 51, 'Jawa Timur': 47}","{'candi': 36, 'pantai': 31, 'museum': 25}"
+6,91,16.10619469026549,-8.514082864835164,115.70820102527472,3,"{'Bali': 43, 'Nusa Tenggara Barat': 41, 'Jawa Timur': 7}","{'pantai': 32, 'wisata alam': 23, 'museum': 12}"
+7,4,0.7079646017699115,-4.046225775,138.9418824,3,"{'Papua Pegunungan': 2, 'Papua': 1, 'Papua Selatan': 1}","{'wisata alam': 2, 'gunung': 1, 'lembah': 1}"
+8,16,2.831858407079646,-9.23549079375,123.3706052875,1,{'Nusa Tenggara Timur': 16},"{'wisata alam': 7, 'gunung': 4, 'pantai': 3}"
+9,19,3.3628318584070795,-3.494575489473684,103.79094618947367,4,"{'Sumatera Selatan': 12, 'Lampung': 3, 'Bengkulu': 2}","{'bukit': 7, 'wisata alam': 6, 'gunung': 2}"
+10,11,1.9469026548672566,3.0809032090909088,98.35613625454545,2,"{'Sumatera Utara': 9, 'Aceh': 2}","{'bukit': 5, 'gunung': 3, 'wisata alam': 2}"
+11,2,0.35398230088495575,-5.760396650000001,132.71152254999998,1,{'Maluku': 2},{'wisata alam': 2}
+12,10,1.7699115044247788,-0.50615881,100.72014549000001,3,"{'Sumatera Barat': 7, 'Riau': 2, 'Jambi': 1}","{'lembah': 3, 'gunung': 2, 'wisata alam': 2}"
+13,11,1.9469026548672566,-2.2725459363636364,113.9527150272727,2,"{'Kalimantan Tengah': 9, 'Kalimantan Selatan': 2}","{'museum': 4, 'wisata alam': 3, 'bukit': 2}"
+14,7,1.238938053097345,-3.527370342857143,128.23569564285714,1,{'Maluku': 7},"{'wisata alam': 3, 'pantai': 2, 'gunung': 1}"
+15,97,17.168141592920357,-6.492893840206186,106.90594505463916,3,"{'Jawa Barat': 51, 'Lampung': 11, 'Banten': 5}","{'wisata alam': 39, 'museum': 28, 'gunung': 20}"
+16,2,0.35398230088495575,5.5483262,95.3180744,1,{'Aceh': 2},{'museum': 2}
+17,8,1.415929203539823,-4.812524462500001,123.020552975,1,{'Sulawesi Tenggara': 8},"{'pantai': 4, 'air terjun': 1, 'museum': 1}"
+18,13,2.3008849557522124,-9.001308730769232,119.94077493846154,2,"{'Nusa Tenggara Timur': 12, 'Nusa Tenggara Barat': 1}","{'wisata alam': 7, 'air terjun': 2, 'pantai': 2}"
+19,13,2.3008849557522124,-2.5354663615384614,106.9467278153846,1,{'Kepulauan Bangka Belitung': 13},"{'wisata alam': 7, 'pantai': 4, 'air terjun': 1}"
