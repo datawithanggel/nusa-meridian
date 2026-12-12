@@ -1,0 +1,36 @@
+destinasi,provinsi,cluster_kmeans,cluster_ward,urutan_tetangga,nama_tetangga,provinsi_tetangga,jarak_km,cluster_kmeans_tetangga,cluster_ward_tetangga
+Gunung Kerinci,Jambi,9,1,1,Rumah Adat Gadang Sumatera Barat,Sumatera Barat,37.00959236104619,4,1
+Gunung Kerinci,Jambi,9,1,2,Gunung Talang,Sumatera Barat,102.89413468594034,4,1
+Gunung Kerinci,Jambi,9,1,3,Gunung Masurai,Jambi,114.82225338528318,9,3
+Gunung Kerinci,Jambi,9,1,4,Danau Singkarak,Sumatera Barat,144.54278040867337,4,1
+Gunung Kerinci,Jambi,9,1,5,Lembah Anai Sumatera Barat,Sumatera Barat,169.77233742221298,4,1
+Museum Palu,Sulawesi Tengah,10,9,1,Pantai Palu,Sulawesi Tengah,4.9350847394527415,10,9
+Museum Palu,Sulawesi Tengah,10,9,2,Danau Poso,Sulawesi Tengah,141.3974906470469,1,9
+Museum Palu,Sulawesi Tengah,10,9,3,Bukit Mamuju,Sulawesi Barat,142.55578933765955,1,9
+Museum Palu,Sulawesi Tengah,10,9,4,Pantai Mamuju,Sulawesi Barat,223.97775073942822,1,9
+Museum Palu,Sulawesi Tengah,10,9,5,Rumah Adat Toraja Utara,Sulawesi Selatan,231.98621187231083,1,9
+Pantai Palu,Sulawesi Tengah,10,9,1,Museum Palu,Sulawesi Tengah,4.9350847394527415,10,9
+Pantai Palu,Sulawesi Tengah,10,9,2,Danau Poso,Sulawesi Tengah,143.27083177386623,1,9
+Pantai Palu,Sulawesi Tengah,10,9,3,Bukit Mamuju,Sulawesi Barat,147.41741162551105,1,9
+Pantai Palu,Sulawesi Tengah,10,9,4,Pantai Mamuju,Sulawesi Barat,228.90464586906097,1,9
+Pantai Palu,Sulawesi Tengah,10,9,5,Rumah Adat Toraja Utara,Sulawesi Selatan,236.06352124702434,1,9
+Pulau Binongko,Sulawesi Tenggara,6,9,1,Pantai Wakatobi,Sulawesi Tenggara,87.21367880217132,1,9
+Pulau Binongko,Sulawesi Tenggara,6,9,2,Pantai Kulisusu,Sulawesi Tenggara,161.8346142274801,1,9
+Pulau Binongko,Sulawesi Tenggara,6,9,3,Pantai Baubau,Sulawesi Tenggara,167.742929892623,1,9
+Pulau Binongko,Sulawesi Tenggara,6,9,4,Rumah Adat Buton Baubau,Sulawesi Tenggara,179.13554957928548,1,9
+Pulau Binongko,Sulawesi Tenggara,6,9,5,Gunung Batutara,Nusa Tenggara Timur,209.71412257225725,6,4
+Pulau Buru,Maluku,8,0,1,Pulau Ambon,Maluku,159.28691126955573,2,0
+Pulau Buru,Maluku,8,0,2,Museum Siwalima,Maluku,168.36050853552626,2,0
+Pulau Buru,Maluku,8,0,3,Pantai Natsepa,Maluku,182.38157697367083,2,0
+Pulau Buru,Maluku,8,0,4,Pantai Hunimua,Maluku,187.94678984102575,2,0
+Pulau Buru,Maluku,8,0,5,Pulau Saparua,Maluku,223.45075403248393,2,0
+Sungai Way Seputih,Lampung,9,10,1,Way Kambas National Park,Lampung,44.439754644252645,9,10
+Sungai Way Seputih,Lampung,9,10,2,Pulau Pasaran,Lampung,67.76893362822538,0,10
+Sungai Way Seputih,Lampung,9,10,3,Pantai Mutun,Lampung,72.90191258861708,0,10
+Sungai Way Seputih,Lampung,9,10,4,Pantai Mutun Lampung,Lampung,72.90191258861708,0,10
+Sungai Way Seputih,Lampung,9,10,5,Pulau Tegal,Lampung,79.10723177326125,0,10
+Way Kambas National Park,Lampung,9,10,1,Sungai Way Seputih,Lampung,44.439754644252645,9,10
+Way Kambas National Park,Lampung,9,10,2,Pulau Pasaran,Lampung,77.85672130781053,0,10
+Way Kambas National Park,Lampung,9,10,3,Pantai Mutun,Lampung,82.30720532658266,0,10
+Way Kambas National Park,Lampung,9,10,4,Pantai Mutun Lampung,Lampung,82.30720532658266,0,10
+Way Kambas National Park,Lampung,9,10,5,Pulau Tegal,Lampung,86.24949419141744,0,10

@@ -1,0 +1,1696 @@
+nama_wisata,provinsi,cluster_kmeans,cluster_ward,jumlah_tetangga,konsistensi_kmeans_persen,konsistensi_ward_persen
+Air Terjun Aling-Aling,Bali,3,6,5,100.0,100.0
+Air Terjun Bantimurung,Sulawesi Selatan,1,9,5,100.0,100.0
+Air Terjun Benang Kelambu,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Air Terjun Benang Stokel,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Air Terjun Bidadari,Kepulauan Bangka Belitung,9,3,5,100.0,100.0
+Air Terjun Coban Rondo,Jawa Timur,5,2,5,100.0,100.0
+Air Terjun Coban Talun,Jawa Timur,5,2,5,100.0,100.0
+Air Terjun Curug Dengdeng,Jawa Barat,0,10,5,100.0,100.0
+Air Terjun Dolo,Jawa Timur,5,2,5,100.0,100.0
+Air Terjun Jumog,Jawa Tengah,5,2,5,100.0,100.0
+Air Terjun Kanto Lampo,Bali,3,6,5,100.0,100.0
+Air Terjun Kedung Kayang,Jawa Tengah,5,2,5,100.0,100.0
+Air Terjun Mangku Sakti,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Air Terjun Matayangu,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Air Terjun Moramo,Sulawesi Tenggara,1,9,5,100.0,100.0
+Air Terjun Sambangan,Bali,3,6,5,100.0,100.0
+Air Terjun Sendang Gile,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Air Terjun Sri Gethuk,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Air Terjun Tegenungan,Bali,3,6,5,100.0,100.0
+Air Terjun Tukad Cepung,Bali,3,6,5,100.0,100.0
+Air Terjun Tumpak Sewu,Jawa Timur,5,2,5,100.0,100.0
+Air Terjun Waimarang,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Bukit 2000 Kuningan,Jawa Barat,0,10,5,100.0,100.0
+Bukit Asah Bugbug,Bali,3,6,5,100.0,100.0
+Bukit Asah Karangasem,Bali,3,6,5,100.0,100.0
+Bukit Baka,Kalimantan Barat,7,5,5,100.0,100.0
+Bukit Barisan,Lampung,9,3,5,40.0,40.0
+Bukit Barisan Selatan,Lampung,9,3,5,40.0,40.0
+Bukit Batu,Kalimantan Tengah,7,5,5,100.0,100.0
+Bukit Batu Layar,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Bukit Batu Sulawesi Selatan,Sulawesi Selatan,1,9,5,100.0,100.0
+Bukit Besar,Sumatera Selatan,9,3,5,100.0,100.0
+Bukit Bintang,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Bukit Bintang Yogyakarta,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Bukit Campuhan,Bali,3,6,5,100.0,100.0
+Bukit Cinta,Jawa Timur,5,2,5,100.0,100.0
+Bukit Cinta Bali,Bali,3,6,5,100.0,100.0
+Bukit Doa Tomohon,Sulawesi Utara,8,7,5,100.0,100.0
+Bukit Gajah Bobok,Sumatera Utara,4,1,5,100.0,100.0
+Bukit Holbung,Sumatera Utara,4,1,5,100.0,100.0
+Bukit Holbung Samosir,Sumatera Utara,4,1,5,100.0,100.0
+Bukit Jamur,Jawa Timur,5,2,5,100.0,100.0
+Bukit Jempol,Sumatera Selatan,9,3,5,100.0,100.0
+Bukit Jimbaran,Bali,3,6,5,100.0,100.0
+Bukit Kapur Arosbaya,Jawa Timur,5,2,5,100.0,100.0
+Bukit Kelam,Kalimantan Barat,7,5,5,100.0,100.0
+Bukit Klangon,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Bukit Klangon Sleman,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Bukit Kuneer,Jawa Timur,5,2,5,100.0,100.0
+Bukit Kuneer Malang,Jawa Timur,5,2,5,100.0,100.0
+Bukit Lawang Sumatera Utara,Sumatera Utara,4,1,5,100.0,100.0
+Bukit Lintang Sewu,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Bukit Mamuju,Sulawesi Barat,1,9,5,80.0,100.0
+Bukit Muntai,Kepulauan Bangka Belitung,9,3,5,100.0,100.0
+Bukit Panguk Kediwung,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Bukit Punthuk Setumbu,Jawa Tengah,5,2,5,100.0,100.0
+Bukit Raya,Kalimantan Barat,7,5,5,100.0,100.0
+Bukit Rhema,Jawa Tengah,5,2,5,100.0,100.0
+Bukit Rhema Magelang,Jawa Tengah,5,2,5,100.0,100.0
+Bukit Sekipan Tawangmangu,Jawa Tengah,5,2,5,100.0,100.0
+Bukit Selong,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Bukit Selong Lombok Timur,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Bukit Serelo,Sumatera Selatan,9,3,5,100.0,100.0
+Bukit Sibea-bea Samosir,Sumatera Utara,4,1,5,100.0,100.0
+Bukit Siguntang Palembang,Sumatera Selatan,9,3,5,100.0,100.0
+Bukit Sikunir,Jawa Tengah,5,2,5,100.0,100.0
+Bukit Tangkiling Palangkaraya,Kalimantan Tengah,7,5,5,100.0,100.0
+Bukit Tinggi,Bengkulu,9,3,5,100.0,100.0
+Bukit Wairinding,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Candi Abang,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Candi Badut,Jawa Timur,5,2,5,100.0,100.0
+Candi Bajang Ratu,Jawa Timur,5,2,5,100.0,100.0
+Candi Belahan,Jawa Timur,5,2,5,100.0,100.0
+Candi Bima,Jawa Tengah,5,2,5,100.0,100.0
+Candi Brahu,Jawa Timur,5,2,5,100.0,100.0
+Candi Bubrah,Jawa Tengah,5,2,5,100.0,100.0
+Candi Cangkuang,Jawa Barat,0,10,5,100.0,100.0
+Candi Cetho,Jawa Tengah,5,2,5,100.0,100.0
+Candi Dieng,Jawa Barat,0,10,5,100.0,100.0
+Candi Gedong Songo,Jawa Tengah,5,2,5,100.0,100.0
+Candi Gunung Gangsir,Jawa Timur,5,2,5,100.0,100.0
+Candi Gunung Wukir,Jawa Tengah,5,2,5,100.0,100.0
+Candi Ijo,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Candi Jago,Jawa Timur,5,2,5,100.0,100.0
+Candi Jawi,Jawa Timur,5,2,5,100.0,100.0
+Candi Kadisoka,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Candi Kalasan,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Candi Kedulan,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Candi Kidal,Jawa Timur,5,2,5,100.0,100.0
+Candi Kimpulan,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Candi Lumbung,Jawa Tengah,5,2,5,100.0,100.0
+Candi Mendut,Jawa Tengah,5,2,5,100.0,100.0
+Candi Muara Takus,Riau,4,1,5,100.0,100.0
+Candi Muaro Jambi,Jambi,9,3,5,100.0,100.0
+Candi Pawon,Jawa Tengah,5,2,5,100.0,100.0
+Candi Penataran,Jawa Timur,5,2,5,100.0,100.0
+Candi Plaosan,Jawa Tengah,5,2,5,100.0,100.0
+Candi Prambanan,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Candi Ratu Boko,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Candi Sambisari,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Candi Sari,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Candi Sewu,Jawa Tengah,5,2,5,100.0,100.0
+Candi Singosari,Jawa Timur,5,2,5,100.0,100.0
+Candi Sojiwan,Jawa Tengah,5,2,5,100.0,100.0
+Candi Sukuh,Jawa Tengah,5,2,5,100.0,100.0
+Candi Sumberawan,Jawa Timur,5,2,5,100.0,100.0
+Candi Tegowangi,Jawa Timur,5,2,5,100.0,100.0
+Candi Tikus,Jawa Timur,5,2,5,100.0,100.0
+Candi Wringin Lawang,Jawa Timur,5,2,5,100.0,100.0
+Gunung Agung,Bali,3,6,5,100.0,100.0
+Gunung Arfak,Papua Barat,2,0,5,100.0,100.0
+Gunung Arjuno,Jawa Timur,5,2,5,100.0,100.0
+Gunung Batur,Bali,3,6,5,100.0,100.0
+Gunung Batutara,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Gunung Bawakaraeng,Sulawesi Selatan,1,9,5,100.0,100.0
+Gunung Betung,Kalimantan Barat,7,5,5,100.0,100.0
+Gunung Binaiya,Maluku,2,0,5,100.0,100.0
+Gunung Bromo,Jawa Timur,5,2,5,100.0,100.0
+Gunung Burangrang,Jawa Barat,0,10,5,100.0,100.0
+Gunung Ciremai,Jawa Barat,0,10,5,100.0,100.0
+Gunung Dempo,Sumatera Selatan,9,3,5,100.0,100.0
+Gunung Egon,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Gunung Galunggung,Jawa Barat,0,10,5,100.0,100.0
+Gunung Gamalama,Maluku Utara,8,7,5,100.0,100.0
+Gunung Gamping,Jawa Tengah,5,2,5,100.0,100.0
+Gunung Gede,Jawa Barat,0,10,5,100.0,100.0
+Gunung Gede Pangrango,Jawa Barat,0,10,5,100.0,100.0
+Gunung Guntur,Jawa Barat,0,10,5,100.0,100.0
+Gunung Halimun Salak National Park,Banten,0,10,5,100.0,100.0
+Gunung Ijen,Jawa Timur,3,6,5,100.0,100.0
+Gunung Ile Ape,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Gunung Inerie,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Gunung Kaba,Kalimantan Utara,10,8,5,100.0,100.0
+Gunung Karacak,Jawa Barat,0,10,5,100.0,100.0
+Gunung Karang,Banten,0,10,5,100.0,100.0
+Gunung Kelimutu,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Gunung Kelud,Jawa Timur,5,2,5,100.0,100.0
+Gunung Kerinci,Jambi,9,1,5,20.0,80.0
+Gunung Klabat,Sulawesi Utara,8,7,5,100.0,100.0
+Gunung Krakatau,,0,10,5,100.0,100.0
+Gunung Latimojong,Sulawesi Selatan,1,9,5,100.0,100.0
+Gunung Lawu,Jawa Tengah,5,2,5,100.0,100.0
+Gunung Leuser,Aceh,4,1,5,100.0,100.0
+Gunung Lokon,Sulawesi Utara,8,7,5,100.0,100.0
+Gunung Lompobattang,Sulawesi Selatan,1,9,5,100.0,100.0
+Gunung Mahawu,Sulawesi Utara,8,7,5,100.0,100.0
+Gunung Mandala,Jawa Tengah,5,2,5,100.0,100.0
+Gunung Manglayang,Jawa Barat,0,10,5,100.0,100.0
+Gunung Masurai,Jambi,9,3,5,80.0,60.0
+Gunung Merapi,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Gunung Meratus,Kalimantan Timur,10,8,5,100.0,100.0
+Gunung Merbabu,Jawa Tengah,5,2,5,100.0,100.0
+Gunung Nona,Sulawesi Selatan,1,9,5,100.0,100.0
+Gunung Palung National Park,Kalimantan Barat,7,5,5,100.0,100.0
+Gunung Pangrango,Jawa Barat,0,10,5,100.0,100.0
+Gunung Papandayan,Jawa Barat,0,10,5,100.0,100.0
+Gunung Pasi,Kalimantan Barat,7,5,5,100.0,100.0
+Gunung Patuha,Jawa Barat,0,10,5,100.0,100.0
+Gunung Puncak Jaya,Papua Pegunungan,2,0,5,100.0,100.0
+Gunung Puntang,Jawa Barat,0,10,5,100.0,100.0
+Gunung Putri Lembang,Jawa Barat,0,10,5,100.0,100.0
+Gunung Rajabasa,Lampung,0,10,5,100.0,100.0
+Gunung Raung,Jawa Timur,3,6,5,100.0,100.0
+Gunung Raya,Kalimantan Barat,7,5,5,100.0,100.0
+Gunung Rinjani,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Gunung Salak,Jawa Barat,0,10,5,100.0,100.0
+Gunung Saran,Kalimantan Barat,7,5,5,100.0,100.0
+Gunung Semeru,Jawa Timur,5,2,5,100.0,100.0
+Gunung Sibayak,Sumatera Utara,4,1,5,100.0,100.0
+Gunung Sinabung,Sumatera Utara,4,1,5,100.0,100.0
+Gunung Sindoro,Jawa Tengah,5,2,5,100.0,100.0
+Gunung Slamet,Jawa Tengah,5,2,5,100.0,100.0
+Gunung Soputan,Sulawesi Utara,8,7,5,100.0,100.0
+Gunung Sumbing,Jawa Tengah,5,2,5,100.0,100.0
+Gunung Talang,Sumatera Barat,4,1,5,100.0,100.0
+Gunung Tambora,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Gunung Tambrauw,Papua Barat Daya,2,0,5,100.0,100.0
+Gunung Tampomas,Jawa Barat,0,10,5,100.0,100.0
+Gunung Tangkuban Perahu,Bali,3,6,5,100.0,100.0
+Gunung Ternate,Maluku Utara,8,7,5,100.0,100.0
+Gunung Tilu,Jawa Barat,0,10,5,100.0,100.0
+Gunung Welirang,Jawa Timur,5,2,5,100.0,100.0
+Gunung Wilis,Jawa Timur,5,2,5,100.0,100.0
+Lembah Anai Sumatera Barat,Sumatera Barat,4,1,5,100.0,100.0
+Lembah Baliem Papua,Papua Pegunungan,2,0,5,100.0,100.0
+Lembah Harau Sumatera Barat,Sumatera Barat,4,1,5,100.0,100.0
+Lembah Pinus Cianjur,Jawa Barat,0,10,5,100.0,100.0
+Lembah Sari Pekanbaru,Riau,4,1,5,100.0,100.0
+Museum Aceh,Aceh,4,1,5,100.0,100.0
+Museum Agung Rai,Bali,3,6,5,100.0,100.0
+Museum Angkut,Jawa Timur,5,2,5,100.0,100.0
+Museum Angkut Batu,Jawa Timur,5,2,5,100.0,100.0
+Museum Bahari,,0,10,5,100.0,100.0
+Museum Bahari Jakarta,,0,10,5,100.0,100.0
+Museum Balanga,Kalimantan Tengah,7,5,5,100.0,100.0
+Museum Balaputera Dewa,Sumatera Selatan,9,3,5,100.0,100.0
+Museum Bali,Bali,3,6,5,100.0,100.0
+Museum Bank Indonesia,,0,10,5,100.0,100.0
+Museum Bank Mandiri,,0,10,5,100.0,100.0
+Museum Batik Pekalongan,Jawa Tengah,5,2,5,100.0,100.0
+Museum Batik Yogyakarta,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Museum Benteng Vredeburg,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Museum Bung Hatta Bukittinggi,Sumatera Barat,4,1,5,100.0,100.0
+Museum Danar Hadi,Jawa Tengah,5,2,5,100.0,100.0
+Museum Dharma Wiratama,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Museum Dirgantara Mandala,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Museum Dirgantara Mandala Yogyakarta,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Museum Fatahillah,,0,10,5,100.0,100.0
+Museum Geologi Bandung,Jawa Barat,0,10,5,100.0,100.0
+Museum Kalimantan Barat,Kalimantan Barat,7,5,5,100.0,100.0
+Museum Kalimantan Tengah,Kalimantan Tengah,7,5,5,100.0,100.0
+Museum Kalimantan Utara,Kalimantan Selatan,7,5,5,100.0,100.0
+Museum Kapuas,Kalimantan Barat,7,5,5,100.0,100.0
+Museum Kartini Jepara,Jawa Tengah,5,2,5,100.0,100.0
+Museum Keprajuritan,,0,10,5,100.0,100.0
+Museum Keramik,,0,10,5,100.0,100.0
+Museum Keraton Surakarta,Jawa Tengah,5,2,5,100.0,100.0
+Museum Keris,Jawa Tengah,5,2,5,100.0,100.0
+Museum Keris Nusantara Solo,Jawa Tengah,5,2,5,100.0,100.0
+Museum Konferensi Asia Afrika,Jawa Barat,0,10,5,100.0,100.0
+Museum Kota Makassar,Sulawesi Selatan,1,9,5,100.0,100.0
+Museum La Galigo,Sulawesi Selatan,1,9,5,100.0,100.0
+Museum Layang-layang,,0,10,5,100.0,100.0
+Museum Le Mayeur,Bali,3,6,5,100.0,100.0
+Museum Lubang Buaya,,0,10,5,100.0,100.0
+Museum Majapahit,Jawa Timur,5,2,5,100.0,100.0
+Museum Maluku Utara,Maluku Utara,8,7,5,100.0,100.0
+Museum Mandala Wangsit Siliwangi,Jawa Barat,0,10,5,100.0,100.0
+Museum Mulawarman,Kalimantan Timur,10,8,5,100.0,100.0
+Museum Mulawarman Tenggarong,Kalimantan Timur,10,8,5,100.0,100.0
+Museum Multatuli,,0,10,5,100.0,100.0
+Museum Musik Indonesia Malang,Jawa Timur,5,2,5,100.0,100.0
+Museum Nasional Indonesia,Jawa Barat,0,10,5,100.0,100.0
+Museum Negeri Banten,,0,10,5,100.0,100.0
+Museum Negeri Mataram,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Museum Negeri Nusa Tenggara Barat,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Museum Negeri Sulawesi Utara,Sulawesi Utara,8,7,5,100.0,100.0
+Museum Negeri Sumatera Utara,Sumatera Utara,4,1,5,100.0,100.0
+Museum Neka,Bali,3,6,5,100.0,100.0
+Museum NTB,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Museum Nusa Tenggara Barat,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Museum Nusa Tenggara Timur,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Museum Palangka Raya,Kalimantan Tengah,7,5,5,100.0,100.0
+Museum Palu,Sulawesi Tengah,10,9,5,20.0,100.0
+Museum Pasifika,Bali,3,6,5,100.0,100.0
+Museum Pendidikan Indonesia,Jawa Timur,5,2,5,100.0,100.0
+Museum Pendidikan Nasional,Jawa Barat,0,10,5,100.0,100.0
+Museum Prasasti,,0,10,5,100.0,100.0
+Museum Prasasti Jakarta,,0,10,5,100.0,100.0
+Museum Puri Lukisan,Bali,3,6,5,100.0,100.0
+Museum Puri Lukisan Bali,Bali,3,6,5,100.0,100.0
+Museum Purna Bhakti Pertiwi,,0,10,5,100.0,100.0
+Museum Radya Pustaka,Jawa Tengah,5,2,5,100.0,100.0
+Museum Ranggawarsita,Jawa Tengah,5,2,5,100.0,100.0
+Museum Rudana,Bali,3,6,5,100.0,100.0
+Museum Sangiran,Jawa Tengah,5,2,5,100.0,100.0
+Museum Satria Mandala,,0,10,5,100.0,100.0
+Museum Sejarah Jakarta,,0,10,5,100.0,100.0
+Museum Seni Rupa dan Keramik,,0,10,5,100.0,100.0
+Museum Setia Darma,Bali,3,6,5,100.0,100.0
+Museum Si Pitung,,0,10,5,100.0,100.0
+Museum Siwalima,Maluku,2,0,5,100.0,100.0
+Museum Sonobudoyo,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Museum Sulawesi Barat,Sulawesi Utara,8,7,5,100.0,100.0
+Museum Sulawesi Tenggara,Sulawesi Tenggara,1,9,5,100.0,100.0
+Museum Sultan Mahmud Badaruddin II,Sumatera Selatan,9,3,5,100.0,100.0
+Museum Sumpah Pemuda,,0,10,5,100.0,100.0
+Museum Taman Prasasti,,0,10,5,100.0,100.0
+Museum Tani Jawa Indonesia,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Museum Tanjung Redeb,Kalimantan Timur,10,8,5,100.0,100.0
+Museum Tekstil,,0,10,5,100.0,100.0
+Museum Tosan Aji,Jawa Tengah,5,2,5,100.0,100.0
+Museum Trinil Ngawi,Jawa Timur,5,2,5,100.0,100.0
+Museum Tsunami Aceh,Aceh,4,1,5,100.0,100.0
+Museum Ullen Sentalu,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Museum Wayang,Jawa Tengah,5,2,5,100.0,100.0
+Museum Wayang Jakarta,,0,10,5,100.0,100.0
+Museum Zoologi Bogor,Jawa Barat,0,10,5,100.0,100.0
+Ancol Beach,,0,10,5,100.0,100.0
+Pantai Air Saga,Kepulauan Bangka Belitung,9,3,5,100.0,100.0
+Pantai Amed,Bali,3,6,5,100.0,100.0
+Pantai Balangan,Bali,3,6,5,100.0,100.0
+Pantai Balekambang,Jawa Timur,5,2,5,100.0,100.0
+Pantai Balian,Bali,3,6,5,100.0,100.0
+Pantai Bandealit,Jawa Timur,3,6,5,100.0,100.0
+Pantai Bandengan,Jawa Tengah,5,2,5,100.0,100.0
+Pantai Baron,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Batu Bedaun,Kepulauan Bangka Belitung,9,3,5,100.0,100.0
+Pantai Batu Layar,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pantai Baubau,Sulawesi Tenggara,1,9,5,80.0,100.0
+Pantai Bentar,Jawa Timur,5,2,5,100.0,100.0
+Pantai Bira,Sulawesi Selatan,1,9,5,100.0,100.0
+Pantai Bontang,Kalimantan Timur,10,8,5,100.0,100.0
+Pantai Boom,Jawa Timur,3,6,5,100.0,100.0
+Pantai Bunaken,Sulawesi Utara,8,7,5,100.0,100.0
+Pantai Candidasa,Bali,3,6,5,100.0,100.0
+Pantai Canggu,Bali,3,6,5,100.0,100.0
+Pantai Carita,,0,10,5,100.0,100.0
+Pantai Cemara,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pantai Ciputih,Banten,0,10,5,100.0,100.0
+Pantai Depok,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Dreamland,Bali,3,6,5,100.0,100.0
+Pantai Drini,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Gerupuk,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pantai Glagah,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Gorontalo,Gorontalo,8,7,5,100.0,100.0
+Pantai Hunimua,Maluku,2,0,5,100.0,100.0
+Pantai Indrayanti,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Jatimalang,Jawa Tengah,5,2,5,100.0,100.0
+Pantai Jimbaran,Bali,3,6,5,100.0,100.0
+Pantai Jogan,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Kartini,Jawa Tengah,5,2,5,100.0,100.0
+Pantai Kerandangan,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pantai Klayar,Jawa Timur,5,2,5,100.0,100.0
+Pantai Krakal,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Kukup,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Kulisusu,Sulawesi Tenggara,1,9,5,100.0,100.0
+Pantai Kuta,Bali,3,6,5,100.0,100.0
+Pantai Kuta Lombok,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pantai Labuan Bajo,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pantai Lasiana,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pantai Losari,Sulawesi Selatan,1,9,5,100.0,100.0
+Pantai Lovina,Bali,3,6,5,100.0,100.0
+Pantai Malalayang,Sulawesi Utara,8,7,5,100.0,100.0
+Pantai Malimbu,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pantai Mamuju,Sulawesi Barat,1,9,5,100.0,100.0
+Pantai Mandalika,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pantai Melawai,Kalimantan Timur,10,8,5,100.0,100.0
+Pantai Merah Muda,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pantai Minahasa,Sulawesi Utara,8,7,5,100.0,100.0
+Pantai Murung Raya,Kalimantan Tengah,7,5,5,100.0,100.0
+Pantai Mutun,Lampung,0,10,5,100.0,100.0
+Pantai Mutun Lampung,Lampung,0,10,5,100.0,100.0
+Pantai Nambo,Sulawesi Tenggara,1,9,5,100.0,100.0
+Pantai Natsepa,Maluku,2,0,5,100.0,100.0
+Pantai Nemberala,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pantai Nglambor,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Nipah,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pantai Nusa Dua,Bali,3,6,5,100.0,100.0
+Pantai Oesapa,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pantai Padang Padang,Bali,3,6,5,100.0,100.0
+Pantai Palippis,Sulawesi Barat,1,9,5,100.0,100.0
+Pantai Palu,Sulawesi Tengah,10,9,5,20.0,100.0
+Pantai Pangandaran,Jawa Barat,0,10,5,20.0,20.0
+Pantai Parangtritis,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Pasir Padi,Kepulauan Bangka Belitung,9,3,5,100.0,100.0
+Pantai Pasir Putih,Bengkulu,9,3,5,100.0,100.0
+Pantai Pelang,Jawa Timur,5,2,5,100.0,100.0
+Pantai Pink,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pantai Plengkung,Jawa Timur,3,6,5,100.0,100.0
+Pantai Pok Tunggal,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Popoh,Jawa Timur,5,2,5,100.0,100.0
+Pantai Rajegwesi,Jawa Timur,3,6,5,100.0,100.0
+Pantai Sadranan,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Samas,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Sanur,Bali,3,6,5,100.0,100.0
+Pantai Sawarna,,0,10,5,100.0,100.0
+Pantai Sekotong,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pantai Selong Belanak,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pantai Sembalun,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pantai Seminyak,Bali,3,6,5,100.0,100.0
+Pantai Senggigi,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pantai Seseh,Bali,3,6,5,100.0,100.0
+Pantai Sire,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pantai Siung,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Soge,Jawa Timur,5,2,5,100.0,100.0
+Pantai Sorong,Papua Barat Daya,2,0,5,100.0,100.0
+Pantai Sulamadaha,Maluku Utara,8,7,5,100.0,100.0
+Pantai Sundak,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Tambakrejo,Jawa Timur,5,2,5,100.0,100.0
+Pantai Tanah Merah,Kalimantan Timur,10,8,5,100.0,100.0
+Pantai Tanjung,Papua Barat,2,0,5,100.0,100.0
+Pantai Teleng Ria,Jawa Timur,5,2,5,100.0,100.0
+Pantai Teluk Lombok,Kalimantan Timur,10,8,5,100.0,100.0
+Pantai Teluk Penyu,Jawa Tengah,5,2,5,80.0,80.0
+Pantai Ternate,Maluku Utara,8,7,5,100.0,100.0
+Pantai Tikus Emas,Kepulauan Bangka Belitung,9,3,5,100.0,100.0
+Pantai Timang,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Pantai Waisai,Papua Barat Daya,2,0,5,100.0,100.0
+Pantai Wakatobi,Sulawesi Tenggara,1,9,5,80.0,100.0
+Pantai Watu Karung,Jawa Timur,5,2,5,100.0,100.0
+Pantai Wediombo,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Rumah Adat Banjar Kalimantan Selatan,Kalimantan Selatan,7,5,5,80.0,80.0
+Rumah Adat Buton Baubau,Sulawesi Tenggara,1,9,5,100.0,100.0
+Rumah Adat Dayak Kalimantan,Kalimantan Barat,7,5,5,100.0,100.0
+Rumah Adat Enrekang Sulawesi Selatan,Sulawesi Selatan,1,9,5,100.0,100.0
+Rumah Adat Gadang Sumatera Barat,Sumatera Barat,4,1,5,80.0,100.0
+Rumah Adat Lamin Kalimantan Timur,Kalimantan Timur,10,8,5,100.0,100.0
+Rumah Adat Toraja,Sulawesi Selatan,1,9,5,100.0,100.0
+Rumah Adat Toraja Utara,Sulawesi Selatan,1,9,5,100.0,100.0
+Campuhan Ridge Walk,Bali,3,6,5,100.0,100.0
+Ciletuh Geopark,Jawa Barat,0,10,5,100.0,100.0
+Curug Benowo,Jawa Tengah,5,2,5,100.0,100.0
+Curug Cibereum,Jawa Barat,0,10,5,100.0,100.0
+Curug Cikaso,Jawa Barat,0,10,5,100.0,100.0
+Curug Cikondang,Jawa Barat,0,10,5,100.0,100.0
+Curug Cimahi,Jawa Barat,0,10,5,100.0,100.0
+Curug Cipeuteuy,Jawa Barat,0,10,5,100.0,100.0
+Curug Lawe,Jawa Tengah,5,2,5,100.0,100.0
+Curug Malela,Jawa Barat,0,10,5,100.0,100.0
+Curug Nangka,Jawa Barat,0,10,5,100.0,100.0
+Curug Sawer,Jawa Barat,0,10,5,100.0,100.0
+Curug Sewu,Jawa Tengah,5,2,5,100.0,100.0
+Danau Batur,Bali,3,6,5,100.0,100.0
+Danau Beratan,Bali,3,6,5,100.0,100.0
+Danau Kaolin,Kepulauan Bangka Belitung,9,3,5,100.0,100.0
+Danau Kelimutu,Jawa Barat,0,10,5,100.0,100.0
+Danau Limboto,Gorontalo,8,7,5,100.0,100.0
+Danau Linow,Sulawesi Utara,8,7,5,100.0,100.0
+Danau Maninjau,Sumatera Barat,4,1,5,100.0,100.0
+Danau Matano,Sulawesi Selatan,1,9,5,100.0,100.0
+Danau Melintang,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Danau Poso,Sulawesi Tengah,1,9,5,80.0,100.0
+Danau Rambutan,Sumatera Selatan,9,3,5,100.0,100.0
+Danau Ranau,Lampung,9,3,5,100.0,100.0
+Danau Sebangau,Kalimantan Tengah,7,5,5,100.0,100.0
+Danau Sembuluh,Kalimantan Tengah,7,5,5,100.0,100.0
+Danau Sentani,Papua,2,0,5,100.0,100.0
+Danau Sentarum,Kalimantan Barat,7,5,5,100.0,100.0
+Danau Singkarak,Sumatera Barat,4,1,5,100.0,100.0
+Danau Tamblingan,Bali,3,6,5,100.0,100.0
+Danau Teluk Gelam,Sumatera Selatan,9,3,5,100.0,100.0
+Danau Tempe,Sulawesi Selatan,1,9,5,100.0,100.0
+Danau Toba,Sumatera Utara,4,1,5,100.0,100.0
+Danau Tondano,Sulawesi Utara,8,7,5,100.0,100.0
+Devoyage Bogor,Jawa Barat,0,10,5,100.0,100.0
+Dieng Plateau,Jawa Tengah,5,2,5,100.0,100.0
+Gili Air,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Gili Kedis,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Gili Meno,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Gili Nanggu,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Gili Petelu,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Gili Sulat,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Gili Trawangan,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Goa Batu,Kalimantan Timur,10,8,5,60.0,60.0
+Goa Gajah,Bali,3,6,5,100.0,100.0
+Goa Gong,Jawa Timur,5,2,5,100.0,100.0
+Goa Jatijajar,Jawa Tengah,5,2,5,100.0,100.0
+Goa Jomblang,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Goa Lawah,Bali,3,6,5,100.0,100.0
+Goa Pandawa,Jawa Timur,5,2,5,100.0,100.0
+Goa Pindul,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Goa Rang Reng,Bali,3,6,5,100.0,100.0
+Hutan Pinus Mangunan,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Jembatan Mahakam,Kalimantan Timur,10,8,5,100.0,100.0
+Jembatan Samarinda,Kalimantan Timur,10,8,5,100.0,100.0
+Jembatan Tenggarong,Kalimantan Timur,10,8,5,100.0,100.0
+Kaliurang,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Kawah Ijen,Jawa Timur,3,6,5,100.0,100.0
+Kawah Kamojang,Jawa Barat,0,10,5,100.0,100.0
+Kawah Putih,Jawa Barat,0,10,5,100.0,100.0
+Kawah Ratu,Jawa Barat,0,10,5,100.0,100.0
+Kawah Sikidang,Jawa Tengah,5,2,5,100.0,100.0
+Kebun Buah Mangunan,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Kebun Kelapa Sawit,Kalimantan Timur,10,8,5,100.0,100.0
+Kebun Raya Baturraden,Jawa Tengah,5,2,5,100.0,100.0
+Kepulauan Raja Ampat,Papua Barat Daya,2,0,5,100.0,100.0
+Labuan Bajo,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pagar Alam,Sumatera Selatan,9,3,5,100.0,100.0
+Pahawang Island,Lampung,0,10,5,100.0,100.0
+Pulau Adonara,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pulau Alor,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pulau Ambon,Maluku,2,0,5,80.0,100.0
+Pulau Asmat,Papua Selatan,2,0,5,100.0,100.0
+Pulau Ayer,,0,10,5,100.0,100.0
+Pulau Babi,Kepulauan Bangka Belitung,9,3,5,100.0,100.0
+Pulau Bacan,Maluku Utara,8,7,5,100.0,100.0
+Pulau Bangka,Sulawesi Utara,8,7,5,100.0,100.0
+Pulau Batanta,Papua Barat Daya,2,0,5,100.0,100.0
+Pulau Berau,Kalimantan Timur,10,8,5,100.0,100.0
+Pulau Besar,Kepulauan Bangka Belitung,9,3,5,100.0,100.0
+Pulau Binongko,Sulawesi Tenggara,6,9,5,20.0,80.0
+Pulau Buru,Maluku,8,0,5,0.0,100.0
+Pulau Cempedak,Kalimantan Barat,7,5,5,80.0,80.0
+Pulau Derawan,Kalimantan Timur,10,8,5,100.0,100.0
+Pulau Flores,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pulau Gam,Papua Barat Daya,2,0,5,100.0,100.0
+Pulau Gili Banta,Nusa Tenggara Barat,6,4,5,100.0,100.0
+Pulau Halmahera,Maluku Utara,8,7,5,100.0,100.0
+Pulau Kakaban,Kalimantan Timur,10,8,5,100.0,100.0
+Pulau Kapoposang,Sulawesi Selatan,1,9,5,100.0,100.0
+Pulau Karimata,Kalimantan Barat,7,5,5,60.0,60.0
+Pulau Katingan,Kalimantan Tengah,7,5,5,100.0,100.0
+Pulau Kei Kecil,Maluku,2,0,5,100.0,100.0
+Pulau Kelapa,Lampung,0,10,5,100.0,100.0
+Pulau Kemaro,Sumatera Selatan,9,3,5,100.0,100.0
+Pulau Kenawa,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pulau Kepayang,Kepulauan Bangka Belitung,9,3,5,100.0,100.0
+Pulau Ketawai,Kepulauan Bangka Belitung,9,3,5,100.0,100.0
+Pulau Kodingareng,Sulawesi Selatan,1,9,5,100.0,100.0
+Pulau Komodo,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pulau Kri,Papua Barat Daya,2,0,5,100.0,100.0
+Pulau Legundi,Lampung,0,10,5,100.0,100.0
+Pulau Lembata,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pulau Lembeh,Sulawesi Utara,8,7,5,100.0,100.0
+Pulau Lemukutan,Kalimantan Barat,7,5,5,100.0,100.0
+Pulau Lengkuas,Kepulauan Bangka Belitung,9,3,5,100.0,100.0
+Pulau Lepar,Kepulauan Bangka Belitung,9,3,5,100.0,100.0
+Pulau Lombok Timur,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pulau Maitara,Maluku Utara,8,7,5,100.0,100.0
+Pulau Mandioli,Maluku Utara,8,7,5,100.0,100.0
+Pulau Maratua,Kalimantan Timur,10,8,5,100.0,100.0
+Pulau Mioswaar,Papua Barat,2,0,5,100.0,100.0
+Pulau Misool,Papua Barat Daya,2,0,5,100.0,100.0
+Pulau Morotai,Maluku Utara,8,7,5,100.0,100.0
+Pulau Moyo,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pulau Onrust,,0,10,5,100.0,100.0
+Pulau Padar,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pulau Pahawang,Lampung,0,10,5,100.0,100.0
+Pulau Panjang,Kalimantan Timur,10,8,5,100.0,100.0
+Pulau Pantar,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pulau Pasaran,Lampung,0,10,5,100.0,100.0
+Pulau Pulau Maluku,Maluku,2,0,5,100.0,100.0
+Pulau Randayan,Kalimantan Barat,7,5,5,100.0,100.0
+Pulau Rinca,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pulau Rote,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pulau Samalona,Sulawesi Selatan,1,9,5,100.0,100.0
+Pulau Samama,Kalimantan Timur,10,8,5,100.0,100.0
+Pulau Sangalaki,Kalimantan Timur,10,8,5,100.0,100.0
+Pulau Saparua,Maluku,2,0,5,100.0,100.0
+Pulau Satonda,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pulau Semau,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pulau Seribu,,0,10,5,100.0,100.0
+Pulau Siau,Sulawesi Utara,8,7,5,100.0,100.0
+Pulau Solor,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pulau Sumba,Nusa Tenggara Timur,6,4,5,100.0,100.0
+Pulau Sumbawa Besar,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Pulau Tegal,Lampung,0,10,5,100.0,100.0
+Pulau Tempurung,Kalimantan Barat,7,5,5,100.0,100.0
+Pulau Ternate,Maluku Utara,8,7,5,100.0,100.0
+Pulau Tidore,Maluku Utara,8,7,5,100.0,100.0
+Pulau Tidung,Kalimantan Utara,10,8,5,100.0,100.0
+Pulau Umang,Banten,0,10,5,100.0,100.0
+Pulau Waigeo,Papua Barat Daya,2,0,5,100.0,100.0
+Pulau Wayag,Papua Barat Daya,2,0,5,100.0,100.0
+Puncak Becici,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Puncak Suroloyo,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Raja Ampat,Papua Barat Daya,2,0,5,100.0,100.0
+Sungai Musi,Sumatera Selatan,9,3,5,100.0,100.0
+Sungai Way Seputih,Lampung,9,10,5,20.0,100.0
+Suramadu Bridge,Jawa Timur,5,2,5,100.0,100.0
+Taman Nasional Danau Sentarum,Kalimantan Barat,7,5,5,100.0,100.0
+Taman Nasional Gunung Ciremai,Jawa Barat,0,10,5,100.0,100.0
+Taman Nasional Gunung Gede Pangrango,Jawa Barat,0,10,5,100.0,100.0
+Taman Nasional Gunung Halimun Salak,Banten,0,10,5,100.0,100.0
+Taman Nasional Gunung Leuser,Aceh,4,1,5,100.0,100.0
+Taman Nasional Gunung Merapi,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Taman Nasional Gunung Merbabu,Jawa Tengah,5,2,5,100.0,100.0
+Taman Nasional Gunung Palung,Kalimantan Barat,7,5,5,100.0,100.0
+Taman Nasional Gunung Rinjani,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Taman Nasional Gunung Tambora,Nusa Tenggara Barat,3,6,5,100.0,100.0
+Tangkuban Perahu,Jawa Barat,0,10,5,100.0,100.0
+Tebing Breksi,Daerah Istimewa Yogyakarta,5,2,5,100.0,100.0
+Tebing Keraton,Jawa Barat,0,10,5,100.0,100.0
+Telaga Pengilon,Jawa Tengah,5,2,5,100.0,100.0
+Telaga Warna,Jawa Tengah,5,2,5,100.0,100.0
+The Lodge Maribaya,Jawa Barat,0,10,5,100.0,100.0
+Way Kambas National Park,Lampung,9,10,5,20.0,100.0
+Setu Babakan,,0,10,5,100.0,100.0
+Situ Bagendit,Jawa Barat,0,10,5,100.0,100.0
+Situ Ciburuy,Jawa Barat,0,10,5,100.0,100.0
+Situ Cileunca,Jawa Barat,0,10,5,100.0,100.0
+Situ Cisanti,Jawa Barat,0,10,5,100.0,100.0
+Situ Patenggang,Jawa Barat,0,10,5,100.0,100.0
+Situ Rawa Gede,Jawa Barat,0,10,5,100.0,100.0
+Air Terjun Aling-Aling,Bali,3,6,10,100.0,100.0
+Air Terjun Bantimurung,Sulawesi Selatan,1,9,10,100.0,100.0
+Air Terjun Benang Kelambu,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Air Terjun Benang Stokel,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Air Terjun Bidadari,Kepulauan Bangka Belitung,9,3,10,90.0,90.0
+Air Terjun Coban Rondo,Jawa Timur,5,2,10,100.0,100.0
+Air Terjun Coban Talun,Jawa Timur,5,2,10,100.0,100.0
+Air Terjun Curug Dengdeng,Jawa Barat,0,10,10,90.0,90.0
+Air Terjun Dolo,Jawa Timur,5,2,10,100.0,100.0
+Air Terjun Jumog,Jawa Tengah,5,2,10,100.0,100.0
+Air Terjun Kanto Lampo,Bali,3,6,10,100.0,100.0
+Air Terjun Kedung Kayang,Jawa Tengah,5,2,10,100.0,100.0
+Air Terjun Mangku Sakti,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Air Terjun Matayangu,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Air Terjun Moramo,Sulawesi Tenggara,1,9,10,90.0,100.0
+Air Terjun Sambangan,Bali,3,6,10,100.0,100.0
+Air Terjun Sendang Gile,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Air Terjun Sri Gethuk,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Air Terjun Tegenungan,Bali,3,6,10,100.0,100.0
+Air Terjun Tukad Cepung,Bali,3,6,10,100.0,100.0
+Air Terjun Tumpak Sewu,Jawa Timur,5,2,10,100.0,100.0
+Air Terjun Waimarang,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Bukit 2000 Kuningan,Jawa Barat,0,10,10,100.0,100.0
+Bukit Asah Bugbug,Bali,3,6,10,100.0,100.0
+Bukit Asah Karangasem,Bali,3,6,10,100.0,100.0
+Bukit Baka,Kalimantan Barat,7,5,10,100.0,100.0
+Bukit Barisan,Lampung,9,3,10,30.0,20.0
+Bukit Barisan Selatan,Lampung,9,3,10,30.0,20.0
+Bukit Batu,Kalimantan Tengah,7,5,10,90.0,90.0
+Bukit Batu Layar,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Bukit Batu Sulawesi Selatan,Sulawesi Selatan,1,9,10,100.0,100.0
+Bukit Besar,Sumatera Selatan,9,3,10,100.0,100.0
+Bukit Bintang,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Bukit Bintang Yogyakarta,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Bukit Campuhan,Bali,3,6,10,100.0,100.0
+Bukit Cinta,Jawa Timur,5,2,10,100.0,100.0
+Bukit Cinta Bali,Bali,3,6,10,100.0,100.0
+Bukit Doa Tomohon,Sulawesi Utara,8,7,10,100.0,100.0
+Bukit Gajah Bobok,Sumatera Utara,4,1,10,100.0,100.0
+Bukit Holbung,Sumatera Utara,4,1,10,100.0,100.0
+Bukit Holbung Samosir,Sumatera Utara,4,1,10,100.0,100.0
+Bukit Jamur,Jawa Timur,5,2,10,100.0,100.0
+Bukit Jempol,Sumatera Selatan,9,3,10,100.0,100.0
+Bukit Jimbaran,Bali,3,6,10,100.0,100.0
+Bukit Kapur Arosbaya,Jawa Timur,5,2,10,100.0,100.0
+Bukit Kelam,Kalimantan Barat,7,5,10,100.0,100.0
+Bukit Klangon,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Bukit Klangon Sleman,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Bukit Kuneer,Jawa Timur,5,2,10,100.0,100.0
+Bukit Kuneer Malang,Jawa Timur,5,2,10,100.0,100.0
+Bukit Lawang Sumatera Utara,Sumatera Utara,4,1,10,100.0,100.0
+Bukit Lintang Sewu,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Bukit Mamuju,Sulawesi Barat,1,9,10,80.0,100.0
+Bukit Muntai,Kepulauan Bangka Belitung,9,3,10,100.0,100.0
+Bukit Panguk Kediwung,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Bukit Punthuk Setumbu,Jawa Tengah,5,2,10,100.0,100.0
+Bukit Raya,Kalimantan Barat,7,5,10,100.0,100.0
+Bukit Rhema,Jawa Tengah,5,2,10,100.0,100.0
+Bukit Rhema Magelang,Jawa Tengah,5,2,10,100.0,100.0
+Bukit Sekipan Tawangmangu,Jawa Tengah,5,2,10,100.0,100.0
+Bukit Selong,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Bukit Selong Lombok Timur,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Bukit Serelo,Sumatera Selatan,9,3,10,100.0,100.0
+Bukit Sibea-bea Samosir,Sumatera Utara,4,1,10,100.0,100.0
+Bukit Siguntang Palembang,Sumatera Selatan,9,3,10,100.0,100.0
+Bukit Sikunir,Jawa Tengah,5,2,10,100.0,100.0
+Bukit Tangkiling Palangkaraya,Kalimantan Tengah,7,5,10,100.0,100.0
+Bukit Tinggi,Bengkulu,9,3,10,90.0,80.0
+Bukit Wairinding,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Candi Abang,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Candi Badut,Jawa Timur,5,2,10,100.0,100.0
+Candi Bajang Ratu,Jawa Timur,5,2,10,100.0,100.0
+Candi Belahan,Jawa Timur,5,2,10,100.0,100.0
+Candi Bima,Jawa Tengah,5,2,10,100.0,100.0
+Candi Brahu,Jawa Timur,5,2,10,100.0,100.0
+Candi Bubrah,Jawa Tengah,5,2,10,100.0,100.0
+Candi Cangkuang,Jawa Barat,0,10,10,100.0,100.0
+Candi Cetho,Jawa Tengah,5,2,10,100.0,100.0
+Candi Dieng,Jawa Barat,0,10,10,100.0,100.0
+Candi Gedong Songo,Jawa Tengah,5,2,10,100.0,100.0
+Candi Gunung Gangsir,Jawa Timur,5,2,10,100.0,100.0
+Candi Gunung Wukir,Jawa Tengah,5,2,10,100.0,100.0
+Candi Ijo,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Candi Jago,Jawa Timur,5,2,10,100.0,100.0
+Candi Jawi,Jawa Timur,5,2,10,100.0,100.0
+Candi Kadisoka,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Candi Kalasan,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Candi Kedulan,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Candi Kidal,Jawa Timur,5,2,10,100.0,100.0
+Candi Kimpulan,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Candi Lumbung,Jawa Tengah,5,2,10,100.0,100.0
+Candi Mendut,Jawa Tengah,5,2,10,100.0,100.0
+Candi Muara Takus,Riau,4,1,10,90.0,100.0
+Candi Muaro Jambi,Jambi,9,3,10,100.0,100.0
+Candi Pawon,Jawa Tengah,5,2,10,100.0,100.0
+Candi Penataran,Jawa Timur,5,2,10,100.0,100.0
+Candi Plaosan,Jawa Tengah,5,2,10,100.0,100.0
+Candi Prambanan,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Candi Ratu Boko,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Candi Sambisari,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Candi Sari,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Candi Sewu,Jawa Tengah,5,2,10,100.0,100.0
+Candi Singosari,Jawa Timur,5,2,10,100.0,100.0
+Candi Sojiwan,Jawa Tengah,5,2,10,100.0,100.0
+Candi Sukuh,Jawa Tengah,5,2,10,100.0,100.0
+Candi Sumberawan,Jawa Timur,5,2,10,100.0,100.0
+Candi Tegowangi,Jawa Timur,5,2,10,100.0,100.0
+Candi Tikus,Jawa Timur,5,2,10,100.0,100.0
+Candi Wringin Lawang,Jawa Timur,5,2,10,100.0,100.0
+Gunung Agung,Bali,3,6,10,100.0,100.0
+Gunung Arfak,Papua Barat,2,0,10,100.0,100.0
+Gunung Arjuno,Jawa Timur,5,2,10,100.0,100.0
+Gunung Batur,Bali,3,6,10,100.0,100.0
+Gunung Batutara,Nusa Tenggara Timur,6,4,10,100.0,90.0
+Gunung Bawakaraeng,Sulawesi Selatan,1,9,10,100.0,100.0
+Gunung Betung,Kalimantan Barat,7,5,10,100.0,100.0
+Gunung Binaiya,Maluku,2,0,10,90.0,100.0
+Gunung Bromo,Jawa Timur,5,2,10,100.0,100.0
+Gunung Burangrang,Jawa Barat,0,10,10,100.0,100.0
+Gunung Ciremai,Jawa Barat,0,10,10,100.0,100.0
+Gunung Dempo,Sumatera Selatan,9,3,10,100.0,100.0
+Gunung Egon,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Gunung Galunggung,Jawa Barat,0,10,10,100.0,100.0
+Gunung Gamalama,Maluku Utara,8,7,10,100.0,100.0
+Gunung Gamping,Jawa Tengah,5,2,10,100.0,100.0
+Gunung Gede,Jawa Barat,0,10,10,100.0,100.0
+Gunung Gede Pangrango,Jawa Barat,0,10,10,100.0,100.0
+Gunung Guntur,Jawa Barat,0,10,10,90.0,90.0
+Gunung Halimun Salak National Park,Banten,0,10,10,100.0,100.0
+Gunung Ijen,Jawa Timur,3,6,10,100.0,100.0
+Gunung Ile Ape,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Gunung Inerie,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Gunung Kaba,Kalimantan Utara,10,8,10,100.0,100.0
+Gunung Karacak,Jawa Barat,0,10,10,100.0,100.0
+Gunung Karang,Banten,0,10,10,100.0,100.0
+Gunung Kelimutu,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Gunung Kelud,Jawa Timur,5,2,10,100.0,100.0
+Gunung Kerinci,Jambi,9,1,10,20.0,80.0
+Gunung Klabat,Sulawesi Utara,8,7,10,100.0,100.0
+Gunung Krakatau,,0,10,10,100.0,100.0
+Gunung Latimojong,Sulawesi Selatan,1,9,10,100.0,100.0
+Gunung Lawu,Jawa Tengah,5,2,10,100.0,100.0
+Gunung Leuser,Aceh,4,1,10,100.0,100.0
+Gunung Lokon,Sulawesi Utara,8,7,10,100.0,100.0
+Gunung Lompobattang,Sulawesi Selatan,1,9,10,100.0,100.0
+Gunung Mahawu,Sulawesi Utara,8,7,10,100.0,100.0
+Gunung Mandala,Jawa Tengah,5,2,10,100.0,100.0
+Gunung Manglayang,Jawa Barat,0,10,10,100.0,100.0
+Gunung Masurai,Jambi,9,3,10,80.0,70.0
+Gunung Merapi,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Gunung Meratus,Kalimantan Timur,10,8,10,100.0,100.0
+Gunung Merbabu,Jawa Tengah,5,2,10,100.0,100.0
+Gunung Nona,Sulawesi Selatan,1,9,10,100.0,100.0
+Gunung Palung National Park,Kalimantan Barat,7,5,10,100.0,100.0
+Gunung Pangrango,Jawa Barat,0,10,10,100.0,100.0
+Gunung Papandayan,Jawa Barat,0,10,10,100.0,100.0
+Gunung Pasi,Kalimantan Barat,7,5,10,100.0,100.0
+Gunung Patuha,Jawa Barat,0,10,10,100.0,100.0
+Gunung Puncak Jaya,Papua Pegunungan,2,0,10,100.0,100.0
+Gunung Puntang,Jawa Barat,0,10,10,100.0,100.0
+Gunung Putri Lembang,Jawa Barat,0,10,10,100.0,100.0
+Gunung Rajabasa,Lampung,0,10,10,100.0,100.0
+Gunung Raung,Jawa Timur,3,6,10,90.0,90.0
+Gunung Raya,Kalimantan Barat,7,5,10,100.0,100.0
+Gunung Rinjani,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Gunung Salak,Jawa Barat,0,10,10,100.0,100.0
+Gunung Saran,Kalimantan Barat,7,5,10,100.0,100.0
+Gunung Semeru,Jawa Timur,5,2,10,100.0,100.0
+Gunung Sibayak,Sumatera Utara,4,1,10,100.0,100.0
+Gunung Sinabung,Sumatera Utara,4,1,10,100.0,100.0
+Gunung Sindoro,Jawa Tengah,5,2,10,100.0,100.0
+Gunung Slamet,Jawa Tengah,5,2,10,100.0,100.0
+Gunung Soputan,Sulawesi Utara,8,7,10,100.0,100.0
+Gunung Sumbing,Jawa Tengah,5,2,10,100.0,100.0
+Gunung Talang,Sumatera Barat,4,1,10,80.0,90.0
+Gunung Tambora,Nusa Tenggara Barat,3,6,10,90.0,90.0
+Gunung Tambrauw,Papua Barat Daya,2,0,10,100.0,100.0
+Gunung Tampomas,Jawa Barat,0,10,10,100.0,100.0
+Gunung Tangkuban Perahu,Bali,3,6,10,100.0,100.0
+Gunung Ternate,Maluku Utara,8,7,10,100.0,100.0
+Gunung Tilu,Jawa Barat,0,10,10,100.0,100.0
+Gunung Welirang,Jawa Timur,5,2,10,100.0,100.0
+Gunung Wilis,Jawa Timur,5,2,10,100.0,100.0
+Lembah Anai Sumatera Barat,Sumatera Barat,4,1,10,80.0,90.0
+Lembah Baliem Papua,Papua Pegunungan,2,0,10,100.0,100.0
+Lembah Harau Sumatera Barat,Sumatera Barat,4,1,10,80.0,90.0
+Lembah Pinus Cianjur,Jawa Barat,0,10,10,100.0,100.0
+Lembah Sari Pekanbaru,Riau,4,1,10,80.0,90.0
+Museum Aceh,Aceh,4,1,10,100.0,100.0
+Museum Agung Rai,Bali,3,6,10,100.0,100.0
+Museum Angkut,Jawa Timur,5,2,10,100.0,100.0
+Museum Angkut Batu,Jawa Timur,5,2,10,100.0,100.0
+Museum Bahari,,0,10,10,100.0,100.0
+Museum Bahari Jakarta,,0,10,10,100.0,100.0
+Museum Balanga,Kalimantan Tengah,7,5,10,100.0,100.0
+Museum Balaputera Dewa,Sumatera Selatan,9,3,10,100.0,100.0
+Museum Bali,Bali,3,6,10,100.0,100.0
+Museum Bank Indonesia,,0,10,10,100.0,100.0
+Museum Bank Mandiri,,0,10,10,100.0,100.0
+Museum Batik Pekalongan,Jawa Tengah,5,2,10,100.0,100.0
+Museum Batik Yogyakarta,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Museum Benteng Vredeburg,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Museum Bung Hatta Bukittinggi,Sumatera Barat,4,1,10,80.0,90.0
+Museum Danar Hadi,Jawa Tengah,5,2,10,100.0,100.0
+Museum Dharma Wiratama,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Museum Dirgantara Mandala,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Museum Dirgantara Mandala Yogyakarta,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Museum Fatahillah,,0,10,10,100.0,100.0
+Museum Geologi Bandung,Jawa Barat,0,10,10,100.0,100.0
+Museum Kalimantan Barat,Kalimantan Barat,7,5,10,100.0,100.0
+Museum Kalimantan Tengah,Kalimantan Tengah,7,5,10,100.0,100.0
+Museum Kalimantan Utara,Kalimantan Selatan,7,5,10,90.0,90.0
+Museum Kapuas,Kalimantan Barat,7,5,10,100.0,100.0
+Museum Kartini Jepara,Jawa Tengah,5,2,10,100.0,100.0
+Museum Keprajuritan,,0,10,10,100.0,100.0
+Museum Keramik,,0,10,10,100.0,100.0
+Museum Keraton Surakarta,Jawa Tengah,5,2,10,100.0,100.0
+Museum Keris,Jawa Tengah,5,2,10,100.0,100.0
+Museum Keris Nusantara Solo,Jawa Tengah,5,2,10,100.0,100.0
+Museum Konferensi Asia Afrika,Jawa Barat,0,10,10,100.0,100.0
+Museum Kota Makassar,Sulawesi Selatan,1,9,10,100.0,100.0
+Museum La Galigo,Sulawesi Selatan,1,9,10,100.0,100.0
+Museum Layang-layang,,0,10,10,100.0,100.0
+Museum Le Mayeur,Bali,3,6,10,100.0,100.0
+Museum Lubang Buaya,,0,10,10,100.0,100.0
+Museum Majapahit,Jawa Timur,5,2,10,100.0,100.0
+Museum Maluku Utara,Maluku Utara,8,7,10,90.0,90.0
+Museum Mandala Wangsit Siliwangi,Jawa Barat,0,10,10,100.0,100.0
+Museum Mulawarman,Kalimantan Timur,10,8,10,100.0,100.0
+Museum Mulawarman Tenggarong,Kalimantan Timur,10,8,10,100.0,100.0
+Museum Multatuli,,0,10,10,100.0,100.0
+Museum Musik Indonesia Malang,Jawa Timur,5,2,10,100.0,100.0
+Museum Nasional Indonesia,Jawa Barat,0,10,10,100.0,100.0
+Museum Negeri Banten,,0,10,10,100.0,100.0
+Museum Negeri Mataram,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Museum Negeri Nusa Tenggara Barat,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Museum Negeri Sulawesi Utara,Sulawesi Utara,8,7,10,100.0,100.0
+Museum Negeri Sumatera Utara,Sumatera Utara,4,1,10,100.0,100.0
+Museum Neka,Bali,3,6,10,100.0,100.0
+Museum NTB,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Museum Nusa Tenggara Barat,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Museum Nusa Tenggara Timur,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Museum Palangka Raya,Kalimantan Tengah,7,5,10,100.0,100.0
+Museum Palu,Sulawesi Tengah,10,9,10,30.0,80.0
+Museum Pasifika,Bali,3,6,10,100.0,100.0
+Museum Pendidikan Indonesia,Jawa Timur,5,2,10,100.0,100.0
+Museum Pendidikan Nasional,Jawa Barat,0,10,10,100.0,100.0
+Museum Prasasti,,0,10,10,100.0,100.0
+Museum Prasasti Jakarta,,0,10,10,100.0,100.0
+Museum Puri Lukisan,Bali,3,6,10,100.0,100.0
+Museum Puri Lukisan Bali,Bali,3,6,10,100.0,100.0
+Museum Purna Bhakti Pertiwi,,0,10,10,100.0,100.0
+Museum Radya Pustaka,Jawa Tengah,5,2,10,100.0,100.0
+Museum Ranggawarsita,Jawa Tengah,5,2,10,100.0,100.0
+Museum Rudana,Bali,3,6,10,100.0,100.0
+Museum Sangiran,Jawa Tengah,5,2,10,100.0,100.0
+Museum Satria Mandala,,0,10,10,100.0,100.0
+Museum Sejarah Jakarta,,0,10,10,100.0,100.0
+Museum Seni Rupa dan Keramik,,0,10,10,100.0,100.0
+Museum Setia Darma,Bali,3,6,10,100.0,100.0
+Museum Si Pitung,,0,10,10,100.0,100.0
+Museum Siwalima,Maluku,2,0,10,70.0,80.0
+Museum Sonobudoyo,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Museum Sulawesi Barat,Sulawesi Utara,8,7,10,100.0,100.0
+Museum Sulawesi Tenggara,Sulawesi Tenggara,1,9,10,90.0,100.0
+Museum Sultan Mahmud Badaruddin II,Sumatera Selatan,9,3,10,100.0,100.0
+Museum Sumpah Pemuda,,0,10,10,100.0,100.0
+Museum Taman Prasasti,,0,10,10,100.0,100.0
+Museum Tani Jawa Indonesia,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Museum Tanjung Redeb,Kalimantan Timur,10,8,10,100.0,100.0
+Museum Tekstil,,0,10,10,100.0,100.0
+Museum Tosan Aji,Jawa Tengah,5,2,10,100.0,100.0
+Museum Trinil Ngawi,Jawa Timur,5,2,10,100.0,100.0
+Museum Tsunami Aceh,Aceh,4,1,10,100.0,100.0
+Museum Ullen Sentalu,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Museum Wayang,Jawa Tengah,5,2,10,90.0,90.0
+Museum Wayang Jakarta,,0,10,10,100.0,100.0
+Museum Zoologi Bogor,Jawa Barat,0,10,10,100.0,100.0
+Ancol Beach,,0,10,10,100.0,100.0
+Pantai Air Saga,Kepulauan Bangka Belitung,9,3,10,100.0,100.0
+Pantai Amed,Bali,3,6,10,100.0,100.0
+Pantai Balangan,Bali,3,6,10,100.0,100.0
+Pantai Balekambang,Jawa Timur,5,2,10,100.0,100.0
+Pantai Balian,Bali,3,6,10,100.0,100.0
+Pantai Bandealit,Jawa Timur,3,6,10,60.0,60.0
+Pantai Bandengan,Jawa Tengah,5,2,10,100.0,100.0
+Pantai Baron,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Batu Bedaun,Kepulauan Bangka Belitung,9,3,10,100.0,100.0
+Pantai Batu Layar,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pantai Baubau,Sulawesi Tenggara,1,9,10,80.0,90.0
+Pantai Bentar,Jawa Timur,5,2,10,100.0,100.0
+Pantai Bira,Sulawesi Selatan,1,9,10,100.0,100.0
+Pantai Bontang,Kalimantan Timur,10,8,10,100.0,100.0
+Pantai Boom,Jawa Timur,3,6,10,100.0,100.0
+Pantai Bunaken,Sulawesi Utara,8,7,10,100.0,100.0
+Pantai Candidasa,Bali,3,6,10,100.0,100.0
+Pantai Canggu,Bali,3,6,10,100.0,100.0
+Pantai Carita,,0,10,10,100.0,100.0
+Pantai Cemara,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pantai Ciputih,Banten,0,10,10,100.0,100.0
+Pantai Depok,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Dreamland,Bali,3,6,10,100.0,100.0
+Pantai Drini,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Gerupuk,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pantai Glagah,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Gorontalo,Gorontalo,8,7,10,100.0,100.0
+Pantai Hunimua,Maluku,2,0,10,70.0,80.0
+Pantai Indrayanti,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Jatimalang,Jawa Tengah,5,2,10,100.0,100.0
+Pantai Jimbaran,Bali,3,6,10,100.0,100.0
+Pantai Jogan,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Kartini,Jawa Tengah,5,2,10,100.0,100.0
+Pantai Kerandangan,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pantai Klayar,Jawa Timur,5,2,10,100.0,100.0
+Pantai Krakal,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Kukup,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Kulisusu,Sulawesi Tenggara,1,9,10,90.0,100.0
+Pantai Kuta,Bali,3,6,10,100.0,100.0
+Pantai Kuta Lombok,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pantai Labuan Bajo,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pantai Lasiana,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pantai Losari,Sulawesi Selatan,1,9,10,100.0,100.0
+Pantai Lovina,Bali,3,6,10,100.0,100.0
+Pantai Malalayang,Sulawesi Utara,8,7,10,100.0,100.0
+Pantai Malimbu,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pantai Mamuju,Sulawesi Barat,1,9,10,90.0,100.0
+Pantai Mandalika,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pantai Melawai,Kalimantan Timur,10,8,10,100.0,100.0
+Pantai Merah Muda,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pantai Minahasa,Sulawesi Utara,8,7,10,100.0,100.0
+Pantai Murung Raya,Kalimantan Tengah,7,5,10,90.0,90.0
+Pantai Mutun,Lampung,0,10,10,80.0,100.0
+Pantai Mutun Lampung,Lampung,0,10,10,80.0,100.0
+Pantai Nambo,Sulawesi Tenggara,1,9,10,90.0,100.0
+Pantai Natsepa,Maluku,2,0,10,70.0,80.0
+Pantai Nemberala,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pantai Nglambor,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Nipah,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pantai Nusa Dua,Bali,3,6,10,100.0,100.0
+Pantai Oesapa,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pantai Padang Padang,Bali,3,6,10,100.0,100.0
+Pantai Palippis,Sulawesi Barat,1,9,10,100.0,100.0
+Pantai Palu,Sulawesi Tengah,10,9,10,30.0,80.0
+Pantai Pangandaran,Jawa Barat,0,10,10,50.0,50.0
+Pantai Parangtritis,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Pasir Padi,Kepulauan Bangka Belitung,9,3,10,100.0,100.0
+Pantai Pasir Putih,Bengkulu,9,3,10,100.0,100.0
+Pantai Pelang,Jawa Timur,5,2,10,100.0,100.0
+Pantai Pink,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pantai Plengkung,Jawa Timur,3,6,10,100.0,100.0
+Pantai Pok Tunggal,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Popoh,Jawa Timur,5,2,10,100.0,100.0
+Pantai Rajegwesi,Jawa Timur,3,6,10,70.0,70.0
+Pantai Sadranan,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Samas,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Sanur,Bali,3,6,10,100.0,100.0
+Pantai Sawarna,,0,10,10,100.0,100.0
+Pantai Sekotong,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pantai Selong Belanak,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pantai Sembalun,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pantai Seminyak,Bali,3,6,10,100.0,100.0
+Pantai Senggigi,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pantai Seseh,Bali,3,6,10,100.0,100.0
+Pantai Sire,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pantai Siung,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Soge,Jawa Timur,5,2,10,100.0,100.0
+Pantai Sorong,Papua Barat Daya,2,0,10,100.0,100.0
+Pantai Sulamadaha,Maluku Utara,8,7,10,100.0,100.0
+Pantai Sundak,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Tambakrejo,Jawa Timur,5,2,10,100.0,100.0
+Pantai Tanah Merah,Kalimantan Timur,10,8,10,100.0,100.0
+Pantai Tanjung,Papua Barat,2,0,10,100.0,100.0
+Pantai Teleng Ria,Jawa Timur,5,2,10,100.0,100.0
+Pantai Teluk Lombok,Kalimantan Timur,10,8,10,100.0,100.0
+Pantai Teluk Penyu,Jawa Tengah,5,2,10,80.0,80.0
+Pantai Ternate,Maluku Utara,8,7,10,100.0,100.0
+Pantai Tikus Emas,Kepulauan Bangka Belitung,9,3,10,100.0,100.0
+Pantai Timang,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Pantai Waisai,Papua Barat Daya,2,0,10,100.0,100.0
+Pantai Wakatobi,Sulawesi Tenggara,1,9,10,60.0,70.0
+Pantai Watu Karung,Jawa Timur,5,2,10,100.0,100.0
+Pantai Wediombo,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Rumah Adat Banjar Kalimantan Selatan,Kalimantan Selatan,7,5,10,80.0,80.0
+Rumah Adat Buton Baubau,Sulawesi Tenggara,1,9,10,90.0,100.0
+Rumah Adat Dayak Kalimantan,Kalimantan Barat,7,5,10,100.0,100.0
+Rumah Adat Enrekang Sulawesi Selatan,Sulawesi Selatan,1,9,10,100.0,100.0
+Rumah Adat Gadang Sumatera Barat,Sumatera Barat,4,1,10,70.0,80.0
+Rumah Adat Lamin Kalimantan Timur,Kalimantan Timur,10,8,10,100.0,100.0
+Rumah Adat Toraja,Sulawesi Selatan,1,9,10,100.0,100.0
+Rumah Adat Toraja Utara,Sulawesi Selatan,1,9,10,100.0,100.0
+Campuhan Ridge Walk,Bali,3,6,10,100.0,100.0
+Ciletuh Geopark,Jawa Barat,0,10,10,100.0,100.0
+Curug Benowo,Jawa Tengah,5,2,10,100.0,100.0
+Curug Cibereum,Jawa Barat,0,10,10,100.0,100.0
+Curug Cikaso,Jawa Barat,0,10,10,100.0,100.0
+Curug Cikondang,Jawa Barat,0,10,10,100.0,100.0
+Curug Cimahi,Jawa Barat,0,10,10,100.0,100.0
+Curug Cipeuteuy,Jawa Barat,0,10,10,100.0,100.0
+Curug Lawe,Jawa Tengah,5,2,10,100.0,100.0
+Curug Malela,Jawa Barat,0,10,10,100.0,100.0
+Curug Nangka,Jawa Barat,0,10,10,100.0,100.0
+Curug Sawer,Jawa Barat,0,10,10,100.0,100.0
+Curug Sewu,Jawa Tengah,5,2,10,100.0,100.0
+Danau Batur,Bali,3,6,10,100.0,100.0
+Danau Beratan,Bali,3,6,10,100.0,100.0
+Danau Kaolin,Kepulauan Bangka Belitung,9,3,10,100.0,100.0
+Danau Kelimutu,Jawa Barat,0,10,10,100.0,100.0
+Danau Limboto,Gorontalo,8,7,10,100.0,100.0
+Danau Linow,Sulawesi Utara,8,7,10,100.0,100.0
+Danau Maninjau,Sumatera Barat,4,1,10,80.0,90.0
+Danau Matano,Sulawesi Selatan,1,9,10,100.0,100.0
+Danau Melintang,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Danau Poso,Sulawesi Tengah,1,9,10,80.0,100.0
+Danau Rambutan,Sumatera Selatan,9,3,10,100.0,100.0
+Danau Ranau,Lampung,9,3,10,70.0,60.0
+Danau Sebangau,Kalimantan Tengah,7,5,10,100.0,100.0
+Danau Sembuluh,Kalimantan Tengah,7,5,10,100.0,100.0
+Danau Sentani,Papua,2,0,10,100.0,100.0
+Danau Sentarum,Kalimantan Barat,7,5,10,100.0,100.0
+Danau Singkarak,Sumatera Barat,4,1,10,80.0,90.0
+Danau Tamblingan,Bali,3,6,10,100.0,100.0
+Danau Teluk Gelam,Sumatera Selatan,9,3,10,100.0,90.0
+Danau Tempe,Sulawesi Selatan,1,9,10,100.0,100.0
+Danau Toba,Sumatera Utara,4,1,10,100.0,100.0
+Danau Tondano,Sulawesi Utara,8,7,10,100.0,100.0
+Devoyage Bogor,Jawa Barat,0,10,10,100.0,100.0
+Dieng Plateau,Jawa Tengah,5,2,10,100.0,100.0
+Gili Air,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Gili Kedis,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Gili Meno,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Gili Nanggu,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Gili Petelu,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Gili Sulat,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Gili Trawangan,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Goa Batu,Kalimantan Timur,10,8,10,80.0,80.0
+Goa Gajah,Bali,3,6,10,100.0,100.0
+Goa Gong,Jawa Timur,5,2,10,100.0,100.0
+Goa Jatijajar,Jawa Tengah,5,2,10,100.0,100.0
+Goa Jomblang,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Goa Lawah,Bali,3,6,10,100.0,100.0
+Goa Pandawa,Jawa Timur,5,2,10,100.0,100.0
+Goa Pindul,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Goa Rang Reng,Bali,3,6,10,100.0,100.0
+Hutan Pinus Mangunan,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Jembatan Mahakam,Kalimantan Timur,10,8,10,100.0,100.0
+Jembatan Samarinda,Kalimantan Timur,10,8,10,100.0,100.0
+Jembatan Tenggarong,Kalimantan Timur,10,8,10,100.0,100.0
+Kaliurang,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Kawah Ijen,Jawa Timur,3,6,10,100.0,100.0
+Kawah Kamojang,Jawa Barat,0,10,10,100.0,100.0
+Kawah Putih,Jawa Barat,0,10,10,100.0,100.0
+Kawah Ratu,Jawa Barat,0,10,10,100.0,100.0
+Kawah Sikidang,Jawa Tengah,5,2,10,100.0,100.0
+Kebun Buah Mangunan,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Kebun Kelapa Sawit,Kalimantan Timur,10,8,10,100.0,100.0
+Kebun Raya Baturraden,Jawa Tengah,5,2,10,100.0,100.0
+Kepulauan Raja Ampat,Papua Barat Daya,2,0,10,100.0,100.0
+Labuan Bajo,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pagar Alam,Sumatera Selatan,9,3,10,100.0,100.0
+Pahawang Island,Lampung,0,10,10,90.0,100.0
+Pulau Adonara,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pulau Alor,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pulau Ambon,Maluku,2,0,10,70.0,80.0
+Pulau Asmat,Papua Selatan,2,0,10,100.0,100.0
+Pulau Ayer,,0,10,10,100.0,100.0
+Pulau Babi,Kepulauan Bangka Belitung,9,3,10,100.0,100.0
+Pulau Bacan,Maluku Utara,8,7,10,90.0,90.0
+Pulau Bangka,Sulawesi Utara,8,7,10,100.0,100.0
+Pulau Batanta,Papua Barat Daya,2,0,10,100.0,100.0
+Pulau Berau,Kalimantan Timur,10,8,10,100.0,100.0
+Pulau Besar,Kepulauan Bangka Belitung,9,3,10,100.0,100.0
+Pulau Binongko,Sulawesi Tenggara,6,9,10,40.0,60.0
+Pulau Buru,Maluku,8,0,10,20.0,60.0
+Pulau Cempedak,Kalimantan Barat,7,5,10,40.0,40.0
+Pulau Derawan,Kalimantan Timur,10,8,10,100.0,100.0
+Pulau Flores,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pulau Gam,Papua Barat Daya,2,0,10,100.0,100.0
+Pulau Gili Banta,Nusa Tenggara Barat,6,4,10,80.0,80.0
+Pulau Halmahera,Maluku Utara,8,7,10,100.0,100.0
+Pulau Kakaban,Kalimantan Timur,10,8,10,100.0,100.0
+Pulau Kapoposang,Sulawesi Selatan,1,9,10,100.0,100.0
+Pulau Karimata,Kalimantan Barat,7,5,10,40.0,40.0
+Pulau Katingan,Kalimantan Tengah,7,5,10,100.0,100.0
+Pulau Kei Kecil,Maluku,2,0,10,100.0,100.0
+Pulau Kelapa,Lampung,0,10,10,100.0,100.0
+Pulau Kemaro,Sumatera Selatan,9,3,10,100.0,100.0
+Pulau Kenawa,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pulau Kepayang,Kepulauan Bangka Belitung,9,3,10,100.0,100.0
+Pulau Ketawai,Kepulauan Bangka Belitung,9,3,10,100.0,100.0
+Pulau Kodingareng,Sulawesi Selatan,1,9,10,100.0,100.0
+Pulau Komodo,Nusa Tenggara Timur,6,4,10,90.0,90.0
+Pulau Kri,Papua Barat Daya,2,0,10,100.0,100.0
+Pulau Legundi,Lampung,0,10,10,100.0,100.0
+Pulau Lembata,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pulau Lembeh,Sulawesi Utara,8,7,10,100.0,100.0
+Pulau Lemukutan,Kalimantan Barat,7,5,10,100.0,100.0
+Pulau Lengkuas,Kepulauan Bangka Belitung,9,3,10,100.0,100.0
+Pulau Lepar,Kepulauan Bangka Belitung,9,3,10,100.0,100.0
+Pulau Lombok Timur,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pulau Maitara,Maluku Utara,8,7,10,100.0,100.0
+Pulau Mandioli,Maluku Utara,8,7,10,100.0,90.0
+Pulau Maratua,Kalimantan Timur,10,8,10,100.0,100.0
+Pulau Mioswaar,Papua Barat,2,0,10,100.0,100.0
+Pulau Misool,Papua Barat Daya,2,0,10,100.0,100.0
+Pulau Morotai,Maluku Utara,8,7,10,90.0,90.0
+Pulau Moyo,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pulau Onrust,,0,10,10,100.0,100.0
+Pulau Padar,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pulau Pahawang,Lampung,0,10,10,90.0,100.0
+Pulau Panjang,Kalimantan Timur,10,8,10,100.0,100.0
+Pulau Pantar,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pulau Pasaran,Lampung,0,10,10,80.0,100.0
+Pulau Pulau Maluku,Maluku,2,0,10,100.0,100.0
+Pulau Randayan,Kalimantan Barat,7,5,10,100.0,100.0
+Pulau Rinca,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pulau Rote,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pulau Samalona,Sulawesi Selatan,1,9,10,100.0,100.0
+Pulau Samama,Kalimantan Timur,10,8,10,100.0,100.0
+Pulau Sangalaki,Kalimantan Timur,10,8,10,100.0,100.0
+Pulau Saparua,Maluku,2,0,10,70.0,80.0
+Pulau Satonda,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pulau Semau,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pulau Seribu,,0,10,10,100.0,100.0
+Pulau Siau,Sulawesi Utara,8,7,10,100.0,100.0
+Pulau Solor,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pulau Sumba,Nusa Tenggara Timur,6,4,10,100.0,100.0
+Pulau Sumbawa Besar,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Pulau Tegal,Lampung,0,10,10,80.0,100.0
+Pulau Tempurung,Kalimantan Barat,7,5,10,100.0,100.0
+Pulau Ternate,Maluku Utara,8,7,10,100.0,100.0
+Pulau Tidore,Maluku Utara,8,7,10,100.0,100.0
+Pulau Tidung,Kalimantan Utara,10,8,10,100.0,100.0
+Pulau Umang,Banten,0,10,10,100.0,100.0
+Pulau Waigeo,Papua Barat Daya,2,0,10,100.0,100.0
+Pulau Wayag,Papua Barat Daya,2,0,10,90.0,90.0
+Puncak Becici,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Puncak Suroloyo,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Raja Ampat,Papua Barat Daya,2,0,10,100.0,100.0
+Sungai Musi,Sumatera Selatan,9,3,10,100.0,100.0
+Sungai Way Seputih,Lampung,9,10,10,10.0,100.0
+Suramadu Bridge,Jawa Timur,5,2,10,100.0,100.0
+Taman Nasional Danau Sentarum,Kalimantan Barat,7,5,10,100.0,100.0
+Taman Nasional Gunung Ciremai,Jawa Barat,0,10,10,100.0,100.0
+Taman Nasional Gunung Gede Pangrango,Jawa Barat,0,10,10,100.0,100.0
+Taman Nasional Gunung Halimun Salak,Banten,0,10,10,100.0,100.0
+Taman Nasional Gunung Leuser,Aceh,4,1,10,100.0,100.0
+Taman Nasional Gunung Merapi,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Taman Nasional Gunung Merbabu,Jawa Tengah,5,2,10,100.0,100.0
+Taman Nasional Gunung Palung,Kalimantan Barat,7,5,10,100.0,100.0
+Taman Nasional Gunung Rinjani,Nusa Tenggara Barat,3,6,10,100.0,100.0
+Taman Nasional Gunung Tambora,Nusa Tenggara Barat,3,6,10,80.0,80.0
+Tangkuban Perahu,Jawa Barat,0,10,10,100.0,100.0
+Tebing Breksi,Daerah Istimewa Yogyakarta,5,2,10,100.0,100.0
+Tebing Keraton,Jawa Barat,0,10,10,100.0,100.0
+Telaga Pengilon,Jawa Tengah,5,2,10,100.0,100.0
+Telaga Warna,Jawa Tengah,5,2,10,100.0,100.0
+The Lodge Maribaya,Jawa Barat,0,10,10,100.0,100.0
+Way Kambas National Park,Lampung,9,10,10,10.0,100.0
+Setu Babakan,,0,10,10,100.0,100.0
+Situ Bagendit,Jawa Barat,0,10,10,100.0,100.0
+Situ Ciburuy,Jawa Barat,0,10,10,100.0,100.0
+Situ Cileunca,Jawa Barat,0,10,10,100.0,100.0
+Situ Cisanti,Jawa Barat,0,10,10,100.0,100.0
+Situ Patenggang,Jawa Barat,0,10,10,100.0,100.0
+Situ Rawa Gede,Jawa Barat,0,10,10,100.0,100.0
+Air Terjun Aling-Aling,Bali,3,6,15,100.0,100.0
+Air Terjun Bantimurung,Sulawesi Selatan,1,9,15,100.0,100.0
+Air Terjun Benang Kelambu,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Air Terjun Benang Stokel,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Air Terjun Bidadari,Kepulauan Bangka Belitung,9,3,15,86.66666666666667,80.0
+Air Terjun Coban Rondo,Jawa Timur,5,2,15,100.0,100.0
+Air Terjun Coban Talun,Jawa Timur,5,2,15,100.0,100.0
+Air Terjun Curug Dengdeng,Jawa Barat,0,10,15,93.33333333333333,93.33333333333333
+Air Terjun Dolo,Jawa Timur,5,2,15,100.0,100.0
+Air Terjun Jumog,Jawa Tengah,5,2,15,100.0,100.0
+Air Terjun Kanto Lampo,Bali,3,6,15,100.0,100.0
+Air Terjun Kedung Kayang,Jawa Tengah,5,2,15,100.0,100.0
+Air Terjun Mangku Sakti,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Air Terjun Matayangu,Nusa Tenggara Timur,6,4,15,80.0,80.0
+Air Terjun Moramo,Sulawesi Tenggara,1,9,15,93.33333333333333,100.0
+Air Terjun Sambangan,Bali,3,6,15,100.0,100.0
+Air Terjun Sendang Gile,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Air Terjun Sri Gethuk,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Air Terjun Tegenungan,Bali,3,6,15,100.0,100.0
+Air Terjun Tukad Cepung,Bali,3,6,15,100.0,100.0
+Air Terjun Tumpak Sewu,Jawa Timur,5,2,15,100.0,100.0
+Air Terjun Waimarang,Nusa Tenggara Timur,6,4,15,100.0,100.0
+Bukit 2000 Kuningan,Jawa Barat,0,10,15,100.0,100.0
+Bukit Asah Bugbug,Bali,3,6,15,100.0,100.0
+Bukit Asah Karangasem,Bali,3,6,15,100.0,100.0
+Bukit Baka,Kalimantan Barat,7,5,15,100.0,100.0
+Bukit Barisan,Lampung,9,3,15,46.666666666666664,40.0
+Bukit Barisan Selatan,Lampung,9,3,15,46.666666666666664,40.0
+Bukit Batu,Kalimantan Tengah,7,5,15,73.33333333333333,73.33333333333333
+Bukit Batu Layar,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Bukit Batu Sulawesi Selatan,Sulawesi Selatan,1,9,15,100.0,100.0
+Bukit Besar,Sumatera Selatan,9,3,15,100.0,100.0
+Bukit Bintang,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Bukit Bintang Yogyakarta,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Bukit Campuhan,Bali,3,6,15,100.0,100.0
+Bukit Cinta,Jawa Timur,5,2,15,100.0,100.0
+Bukit Cinta Bali,Bali,3,6,15,100.0,100.0
+Bukit Doa Tomohon,Sulawesi Utara,8,7,15,100.0,100.0
+Bukit Gajah Bobok,Sumatera Utara,4,1,15,100.0,100.0
+Bukit Holbung,Sumatera Utara,4,1,15,100.0,100.0
+Bukit Holbung Samosir,Sumatera Utara,4,1,15,100.0,100.0
+Bukit Jamur,Jawa Timur,5,2,15,100.0,100.0
+Bukit Jempol,Sumatera Selatan,9,3,15,100.0,100.0
+Bukit Jimbaran,Bali,3,6,15,100.0,100.0
+Bukit Kapur Arosbaya,Jawa Timur,5,2,15,100.0,100.0
+Bukit Kelam,Kalimantan Barat,7,5,15,100.0,100.0
+Bukit Klangon,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Bukit Klangon Sleman,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Bukit Kuneer,Jawa Timur,5,2,15,100.0,100.0
+Bukit Kuneer Malang,Jawa Timur,5,2,15,100.0,100.0
+Bukit Lawang Sumatera Utara,Sumatera Utara,4,1,15,100.0,100.0
+Bukit Lintang Sewu,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Bukit Mamuju,Sulawesi Barat,1,9,15,80.0,93.33333333333333
+Bukit Muntai,Kepulauan Bangka Belitung,9,3,15,100.0,100.0
+Bukit Panguk Kediwung,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Bukit Punthuk Setumbu,Jawa Tengah,5,2,15,100.0,100.0
+Bukit Raya,Kalimantan Barat,7,5,15,100.0,100.0
+Bukit Rhema,Jawa Tengah,5,2,15,100.0,100.0
+Bukit Rhema Magelang,Jawa Tengah,5,2,15,100.0,100.0
+Bukit Sekipan Tawangmangu,Jawa Tengah,5,2,15,100.0,100.0
+Bukit Selong,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Bukit Selong Lombok Timur,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Bukit Serelo,Sumatera Selatan,9,3,15,100.0,100.0
+Bukit Sibea-bea Samosir,Sumatera Utara,4,1,15,100.0,100.0
+Bukit Siguntang Palembang,Sumatera Selatan,9,3,15,100.0,100.0
+Bukit Sikunir,Jawa Tengah,5,2,15,100.0,100.0
+Bukit Tangkiling Palangkaraya,Kalimantan Tengah,7,5,15,93.33333333333333,93.33333333333333
+Bukit Tinggi,Bengkulu,9,3,15,86.66666666666667,80.0
+Bukit Wairinding,Nusa Tenggara Timur,6,4,15,93.33333333333333,93.33333333333333
+Candi Abang,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Candi Badut,Jawa Timur,5,2,15,100.0,100.0
+Candi Bajang Ratu,Jawa Timur,5,2,15,100.0,100.0
+Candi Belahan,Jawa Timur,5,2,15,100.0,100.0
+Candi Bima,Jawa Tengah,5,2,15,100.0,100.0
+Candi Brahu,Jawa Timur,5,2,15,100.0,100.0
+Candi Bubrah,Jawa Tengah,5,2,15,100.0,100.0
+Candi Cangkuang,Jawa Barat,0,10,15,100.0,100.0
+Candi Cetho,Jawa Tengah,5,2,15,100.0,100.0
+Candi Dieng,Jawa Barat,0,10,15,100.0,100.0
+Candi Gedong Songo,Jawa Tengah,5,2,15,100.0,100.0
+Candi Gunung Gangsir,Jawa Timur,5,2,15,100.0,100.0
+Candi Gunung Wukir,Jawa Tengah,5,2,15,100.0,100.0
+Candi Ijo,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Candi Jago,Jawa Timur,5,2,15,100.0,100.0
+Candi Jawi,Jawa Timur,5,2,15,100.0,100.0
+Candi Kadisoka,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Candi Kalasan,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Candi Kedulan,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Candi Kidal,Jawa Timur,5,2,15,100.0,100.0
+Candi Kimpulan,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Candi Lumbung,Jawa Tengah,5,2,15,100.0,100.0
+Candi Mendut,Jawa Tengah,5,2,15,100.0,100.0
+Candi Muara Takus,Riau,4,1,15,86.66666666666667,93.33333333333333
+Candi Muaro Jambi,Jambi,9,3,15,100.0,93.33333333333333
+Candi Pawon,Jawa Tengah,5,2,15,100.0,100.0
+Candi Penataran,Jawa Timur,5,2,15,100.0,100.0
+Candi Plaosan,Jawa Tengah,5,2,15,100.0,100.0
+Candi Prambanan,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Candi Ratu Boko,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Candi Sambisari,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Candi Sari,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Candi Sewu,Jawa Tengah,5,2,15,100.0,100.0
+Candi Singosari,Jawa Timur,5,2,15,100.0,100.0
+Candi Sojiwan,Jawa Tengah,5,2,15,100.0,100.0
+Candi Sukuh,Jawa Tengah,5,2,15,100.0,100.0
+Candi Sumberawan,Jawa Timur,5,2,15,100.0,100.0
+Candi Tegowangi,Jawa Timur,5,2,15,100.0,100.0
+Candi Tikus,Jawa Timur,5,2,15,100.0,100.0
+Candi Wringin Lawang,Jawa Timur,5,2,15,100.0,100.0
+Gunung Agung,Bali,3,6,15,100.0,100.0
+Gunung Arfak,Papua Barat,2,0,15,100.0,100.0
+Gunung Arjuno,Jawa Timur,5,2,15,100.0,100.0
+Gunung Batur,Bali,3,6,15,100.0,100.0
+Gunung Batutara,Nusa Tenggara Timur,6,4,15,93.33333333333333,86.66666666666667
+Gunung Bawakaraeng,Sulawesi Selatan,1,9,15,100.0,100.0
+Gunung Betung,Kalimantan Barat,7,5,15,100.0,100.0
+Gunung Binaiya,Maluku,2,0,15,86.66666666666667,93.33333333333333
+Gunung Bromo,Jawa Timur,5,2,15,100.0,100.0
+Gunung Burangrang,Jawa Barat,0,10,15,100.0,100.0
+Gunung Ciremai,Jawa Barat,0,10,15,100.0,100.0
+Gunung Dempo,Sumatera Selatan,9,3,15,100.0,100.0
+Gunung Egon,Nusa Tenggara Timur,6,4,15,100.0,100.0
+Gunung Galunggung,Jawa Barat,0,10,15,100.0,100.0
+Gunung Gamalama,Maluku Utara,8,7,15,100.0,100.0
+Gunung Gamping,Jawa Tengah,5,2,15,100.0,100.0
+Gunung Gede,Jawa Barat,0,10,15,100.0,100.0
+Gunung Gede Pangrango,Jawa Barat,0,10,15,100.0,100.0
+Gunung Guntur,Jawa Barat,0,10,15,86.66666666666667,86.66666666666667
+Gunung Halimun Salak National Park,Banten,0,10,15,100.0,100.0
+Gunung Ijen,Jawa Timur,3,6,15,93.33333333333333,93.33333333333333
+Gunung Ile Ape,Nusa Tenggara Timur,6,4,15,100.0,93.33333333333333
+Gunung Inerie,Nusa Tenggara Timur,6,4,15,100.0,100.0
+Gunung Kaba,Kalimantan Utara,10,8,15,100.0,100.0
+Gunung Karacak,Jawa Barat,0,10,15,100.0,100.0
+Gunung Karang,Banten,0,10,15,100.0,100.0
+Gunung Kelimutu,Nusa Tenggara Timur,6,4,15,100.0,100.0
+Gunung Kelud,Jawa Timur,5,2,15,100.0,100.0
+Gunung Kerinci,Jambi,9,1,15,40.0,60.0
+Gunung Klabat,Sulawesi Utara,8,7,15,100.0,100.0
+Gunung Krakatau,,0,10,15,100.0,100.0
+Gunung Latimojong,Sulawesi Selatan,1,9,15,100.0,100.0
+Gunung Lawu,Jawa Tengah,5,2,15,100.0,100.0
+Gunung Leuser,Aceh,4,1,15,100.0,100.0
+Gunung Lokon,Sulawesi Utara,8,7,15,100.0,100.0
+Gunung Lompobattang,Sulawesi Selatan,1,9,15,100.0,100.0
+Gunung Mahawu,Sulawesi Utara,8,7,15,100.0,100.0
+Gunung Mandala,Jawa Tengah,5,2,15,100.0,100.0
+Gunung Manglayang,Jawa Barat,0,10,15,100.0,100.0
+Gunung Masurai,Jambi,9,3,15,60.0,53.333333333333336
+Gunung Merapi,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Gunung Meratus,Kalimantan Timur,10,8,15,93.33333333333333,93.33333333333333
+Gunung Merbabu,Jawa Tengah,5,2,15,100.0,100.0
+Gunung Nona,Sulawesi Selatan,1,9,15,100.0,100.0
+Gunung Palung National Park,Kalimantan Barat,7,5,15,100.0,100.0
+Gunung Pangrango,Jawa Barat,0,10,15,100.0,100.0
+Gunung Papandayan,Jawa Barat,0,10,15,100.0,100.0
+Gunung Pasi,Kalimantan Barat,7,5,15,100.0,100.0
+Gunung Patuha,Jawa Barat,0,10,15,100.0,100.0
+Gunung Puncak Jaya,Papua Pegunungan,2,0,15,100.0,100.0
+Gunung Puntang,Jawa Barat,0,10,15,100.0,100.0
+Gunung Putri Lembang,Jawa Barat,0,10,15,100.0,100.0
+Gunung Rajabasa,Lampung,0,10,15,93.33333333333333,100.0
+Gunung Raung,Jawa Timur,3,6,15,80.0,80.0
+Gunung Raya,Kalimantan Barat,7,5,15,100.0,100.0
+Gunung Rinjani,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Gunung Salak,Jawa Barat,0,10,15,100.0,100.0
+Gunung Saran,Kalimantan Barat,7,5,15,100.0,100.0
+Gunung Semeru,Jawa Timur,5,2,15,100.0,100.0
+Gunung Sibayak,Sumatera Utara,4,1,15,100.0,100.0
+Gunung Sinabung,Sumatera Utara,4,1,15,100.0,100.0
+Gunung Sindoro,Jawa Tengah,5,2,15,100.0,100.0
+Gunung Slamet,Jawa Tengah,5,2,15,86.66666666666667,86.66666666666667
+Gunung Soputan,Sulawesi Utara,8,7,15,100.0,100.0
+Gunung Sumbing,Jawa Tengah,5,2,15,100.0,100.0
+Gunung Talang,Sumatera Barat,4,1,15,53.333333333333336,60.0
+Gunung Tambora,Nusa Tenggara Barat,3,6,15,93.33333333333333,93.33333333333333
+Gunung Tambrauw,Papua Barat Daya,2,0,15,100.0,100.0
+Gunung Tampomas,Jawa Barat,0,10,15,100.0,100.0
+Gunung Tangkuban Perahu,Bali,3,6,15,100.0,100.0
+Gunung Ternate,Maluku Utara,8,7,15,100.0,100.0
+Gunung Tilu,Jawa Barat,0,10,15,100.0,100.0
+Gunung Welirang,Jawa Timur,5,2,15,100.0,100.0
+Gunung Wilis,Jawa Timur,5,2,15,100.0,100.0
+Lembah Anai Sumatera Barat,Sumatera Barat,4,1,15,80.0,86.66666666666667
+Lembah Baliem Papua,Papua Pegunungan,2,0,15,100.0,100.0
+Lembah Harau Sumatera Barat,Sumatera Barat,4,1,15,80.0,86.66666666666667
+Lembah Pinus Cianjur,Jawa Barat,0,10,15,100.0,100.0
+Lembah Sari Pekanbaru,Riau,4,1,15,80.0,86.66666666666667
+Museum Aceh,Aceh,4,1,15,100.0,100.0
+Museum Agung Rai,Bali,3,6,15,100.0,100.0
+Museum Angkut,Jawa Timur,5,2,15,100.0,100.0
+Museum Angkut Batu,Jawa Timur,5,2,15,100.0,100.0
+Museum Bahari,,0,10,15,100.0,100.0
+Museum Bahari Jakarta,,0,10,15,100.0,100.0
+Museum Balanga,Kalimantan Tengah,7,5,15,80.0,80.0
+Museum Balaputera Dewa,Sumatera Selatan,9,3,15,100.0,100.0
+Museum Bali,Bali,3,6,15,100.0,100.0
+Museum Bank Indonesia,,0,10,15,100.0,100.0
+Museum Bank Mandiri,,0,10,15,100.0,100.0
+Museum Batik Pekalongan,Jawa Tengah,5,2,15,100.0,100.0
+Museum Batik Yogyakarta,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Museum Benteng Vredeburg,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Museum Bung Hatta Bukittinggi,Sumatera Barat,4,1,15,80.0,86.66666666666667
+Museum Danar Hadi,Jawa Tengah,5,2,15,100.0,100.0
+Museum Dharma Wiratama,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Museum Dirgantara Mandala,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Museum Dirgantara Mandala Yogyakarta,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Museum Fatahillah,,0,10,15,100.0,100.0
+Museum Geologi Bandung,Jawa Barat,0,10,15,100.0,100.0
+Museum Kalimantan Barat,Kalimantan Barat,7,5,15,100.0,100.0
+Museum Kalimantan Tengah,Kalimantan Tengah,7,5,15,80.0,80.0
+Museum Kalimantan Utara,Kalimantan Selatan,7,5,15,73.33333333333333,73.33333333333333
+Museum Kapuas,Kalimantan Barat,7,5,15,100.0,100.0
+Museum Kartini Jepara,Jawa Tengah,5,2,15,100.0,100.0
+Museum Keprajuritan,,0,10,15,100.0,100.0
+Museum Keramik,,0,10,15,100.0,100.0
+Museum Keraton Surakarta,Jawa Tengah,5,2,15,100.0,100.0
+Museum Keris,Jawa Tengah,5,2,15,100.0,100.0
+Museum Keris Nusantara Solo,Jawa Tengah,5,2,15,100.0,100.0
+Museum Konferensi Asia Afrika,Jawa Barat,0,10,15,100.0,100.0
+Museum Kota Makassar,Sulawesi Selatan,1,9,15,100.0,100.0
+Museum La Galigo,Sulawesi Selatan,1,9,15,100.0,100.0
+Museum Layang-layang,,0,10,15,100.0,100.0
+Museum Le Mayeur,Bali,3,6,15,100.0,100.0
+Museum Lubang Buaya,,0,10,15,100.0,100.0
+Museum Majapahit,Jawa Timur,5,2,15,100.0,100.0
+Museum Maluku Utara,Maluku Utara,8,7,15,93.33333333333333,93.33333333333333
+Museum Mandala Wangsit Siliwangi,Jawa Barat,0,10,15,100.0,100.0
+Museum Mulawarman,Kalimantan Timur,10,8,15,93.33333333333333,93.33333333333333
+Museum Mulawarman Tenggarong,Kalimantan Timur,10,8,15,93.33333333333333,93.33333333333333
+Museum Multatuli,,0,10,15,100.0,100.0
+Museum Musik Indonesia Malang,Jawa Timur,5,2,15,100.0,100.0
+Museum Nasional Indonesia,Jawa Barat,0,10,15,100.0,100.0
+Museum Negeri Banten,,0,10,15,100.0,100.0
+Museum Negeri Mataram,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Museum Negeri Nusa Tenggara Barat,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Museum Negeri Sulawesi Utara,Sulawesi Utara,8,7,15,100.0,100.0
+Museum Negeri Sumatera Utara,Sumatera Utara,4,1,15,100.0,100.0
+Museum Neka,Bali,3,6,15,100.0,100.0
+Museum NTB,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Museum Nusa Tenggara Barat,Nusa Tenggara Timur,6,4,15,100.0,100.0
+Museum Nusa Tenggara Timur,Nusa Tenggara Timur,6,4,15,100.0,100.0
+Museum Palangka Raya,Kalimantan Tengah,7,5,15,80.0,80.0
+Museum Palu,Sulawesi Tengah,10,9,15,33.33333333333333,73.33333333333333
+Museum Pasifika,Bali,3,6,15,100.0,100.0
+Museum Pendidikan Indonesia,Jawa Timur,5,2,15,100.0,100.0
+Museum Pendidikan Nasional,Jawa Barat,0,10,15,100.0,100.0
+Museum Prasasti,,0,10,15,100.0,100.0
+Museum Prasasti Jakarta,,0,10,15,100.0,100.0
+Museum Puri Lukisan,Bali,3,6,15,100.0,100.0
+Museum Puri Lukisan Bali,Bali,3,6,15,100.0,100.0
+Museum Purna Bhakti Pertiwi,,0,10,15,100.0,100.0
+Museum Radya Pustaka,Jawa Tengah,5,2,15,100.0,100.0
+Museum Ranggawarsita,Jawa Tengah,5,2,15,100.0,100.0
+Museum Rudana,Bali,3,6,15,100.0,100.0
+Museum Sangiran,Jawa Tengah,5,2,15,100.0,100.0
+Museum Satria Mandala,,0,10,15,100.0,100.0
+Museum Sejarah Jakarta,,0,10,15,100.0,100.0
+Museum Seni Rupa dan Keramik,,0,10,15,100.0,100.0
+Museum Setia Darma,Bali,3,6,15,100.0,100.0
+Museum Si Pitung,,0,10,15,100.0,100.0
+Museum Siwalima,Maluku,2,0,15,80.0,86.66666666666667
+Museum Sonobudoyo,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Museum Sulawesi Barat,Sulawesi Utara,8,7,15,100.0,100.0
+Museum Sulawesi Tenggara,Sulawesi Tenggara,1,9,15,93.33333333333333,100.0
+Museum Sultan Mahmud Badaruddin II,Sumatera Selatan,9,3,15,100.0,100.0
+Museum Sumpah Pemuda,,0,10,15,100.0,100.0
+Museum Taman Prasasti,,0,10,15,100.0,100.0
+Museum Tani Jawa Indonesia,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Museum Tanjung Redeb,Kalimantan Timur,10,8,15,100.0,100.0
+Museum Tekstil,,0,10,15,100.0,100.0
+Museum Tosan Aji,Jawa Tengah,5,2,15,100.0,100.0
+Museum Trinil Ngawi,Jawa Timur,5,2,15,100.0,100.0
+Museum Tsunami Aceh,Aceh,4,1,15,100.0,100.0
+Museum Ullen Sentalu,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Museum Wayang,Jawa Tengah,5,2,15,93.33333333333333,93.33333333333333
+Museum Wayang Jakarta,,0,10,15,100.0,100.0
+Museum Zoologi Bogor,Jawa Barat,0,10,15,100.0,100.0
+Ancol Beach,,0,10,15,100.0,100.0
+Pantai Air Saga,Kepulauan Bangka Belitung,9,3,15,86.66666666666667,86.66666666666667
+Pantai Amed,Bali,3,6,15,100.0,100.0
+Pantai Balangan,Bali,3,6,15,100.0,100.0
+Pantai Balekambang,Jawa Timur,5,2,15,100.0,100.0
+Pantai Balian,Bali,3,6,15,100.0,100.0
+Pantai Bandealit,Jawa Timur,3,6,15,40.0,40.0
+Pantai Bandengan,Jawa Tengah,5,2,15,100.0,100.0
+Pantai Baron,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Batu Bedaun,Kepulauan Bangka Belitung,9,3,15,100.0,100.0
+Pantai Batu Layar,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pantai Baubau,Sulawesi Tenggara,1,9,15,66.66666666666666,73.33333333333333
+Pantai Bentar,Jawa Timur,5,2,15,100.0,100.0
+Pantai Bira,Sulawesi Selatan,1,9,15,100.0,100.0
+Pantai Bontang,Kalimantan Timur,10,8,15,100.0,100.0
+Pantai Boom,Jawa Timur,3,6,15,100.0,100.0
+Pantai Bunaken,Sulawesi Utara,8,7,15,100.0,100.0
+Pantai Candidasa,Bali,3,6,15,100.0,100.0
+Pantai Canggu,Bali,3,6,15,100.0,100.0
+Pantai Carita,,0,10,15,100.0,100.0
+Pantai Cemara,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pantai Ciputih,Banten,0,10,15,100.0,100.0
+Pantai Depok,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Dreamland,Bali,3,6,15,100.0,100.0
+Pantai Drini,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Gerupuk,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pantai Glagah,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Gorontalo,Gorontalo,8,7,15,100.0,100.0
+Pantai Hunimua,Maluku,2,0,15,80.0,86.66666666666667
+Pantai Indrayanti,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Jatimalang,Jawa Tengah,5,2,15,100.0,100.0
+Pantai Jimbaran,Bali,3,6,15,100.0,100.0
+Pantai Jogan,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Kartini,Jawa Tengah,5,2,15,100.0,100.0
+Pantai Kerandangan,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pantai Klayar,Jawa Timur,5,2,15,100.0,100.0
+Pantai Krakal,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Kukup,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Kulisusu,Sulawesi Tenggara,1,9,15,86.66666666666667,93.33333333333333
+Pantai Kuta,Bali,3,6,15,100.0,100.0
+Pantai Kuta Lombok,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pantai Labuan Bajo,Nusa Tenggara Timur,6,4,15,86.66666666666667,86.66666666666667
+Pantai Lasiana,Nusa Tenggara Timur,6,4,15,100.0,100.0
+Pantai Losari,Sulawesi Selatan,1,9,15,100.0,100.0
+Pantai Lovina,Bali,3,6,15,100.0,100.0
+Pantai Malalayang,Sulawesi Utara,8,7,15,100.0,100.0
+Pantai Malimbu,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pantai Mamuju,Sulawesi Barat,1,9,15,80.0,93.33333333333333
+Pantai Mandalika,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pantai Melawai,Kalimantan Timur,10,8,15,80.0,80.0
+Pantai Merah Muda,Nusa Tenggara Timur,6,4,15,80.0,80.0
+Pantai Minahasa,Sulawesi Utara,8,7,15,100.0,100.0
+Pantai Murung Raya,Kalimantan Tengah,7,5,15,73.33333333333333,73.33333333333333
+Pantai Mutun,Lampung,0,10,15,73.33333333333333,86.66666666666667
+Pantai Mutun Lampung,Lampung,0,10,15,73.33333333333333,86.66666666666667
+Pantai Nambo,Sulawesi Tenggara,1,9,15,93.33333333333333,100.0
+Pantai Natsepa,Maluku,2,0,15,80.0,86.66666666666667
+Pantai Nemberala,Nusa Tenggara Timur,6,4,15,100.0,100.0
+Pantai Nglambor,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Nipah,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pantai Nusa Dua,Bali,3,6,15,100.0,100.0
+Pantai Oesapa,Nusa Tenggara Timur,6,4,15,100.0,100.0
+Pantai Padang Padang,Bali,3,6,15,100.0,100.0
+Pantai Palippis,Sulawesi Barat,1,9,15,100.0,100.0
+Pantai Palu,Sulawesi Tengah,10,9,15,33.33333333333333,73.33333333333333
+Pantai Pangandaran,Jawa Barat,0,10,15,66.66666666666666,66.66666666666666
+Pantai Parangtritis,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Pasir Padi,Kepulauan Bangka Belitung,9,3,15,100.0,100.0
+Pantai Pasir Putih,Bengkulu,9,3,15,100.0,93.33333333333333
+Pantai Pelang,Jawa Timur,5,2,15,100.0,100.0
+Pantai Pink,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pantai Plengkung,Jawa Timur,3,6,15,100.0,100.0
+Pantai Pok Tunggal,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Popoh,Jawa Timur,5,2,15,100.0,100.0
+Pantai Rajegwesi,Jawa Timur,3,6,15,66.66666666666666,66.66666666666666
+Pantai Sadranan,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Samas,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Sanur,Bali,3,6,15,100.0,100.0
+Pantai Sawarna,,0,10,15,100.0,100.0
+Pantai Sekotong,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pantai Selong Belanak,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pantai Sembalun,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pantai Seminyak,Bali,3,6,15,100.0,100.0
+Pantai Senggigi,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pantai Seseh,Bali,3,6,15,100.0,100.0
+Pantai Sire,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pantai Siung,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Soge,Jawa Timur,5,2,15,100.0,100.0
+Pantai Sorong,Papua Barat Daya,2,0,15,93.33333333333333,93.33333333333333
+Pantai Sulamadaha,Maluku Utara,8,7,15,100.0,100.0
+Pantai Sundak,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Tambakrejo,Jawa Timur,5,2,15,100.0,100.0
+Pantai Tanah Merah,Kalimantan Timur,10,8,15,80.0,80.0
+Pantai Tanjung,Papua Barat,2,0,15,100.0,100.0
+Pantai Teleng Ria,Jawa Timur,5,2,15,100.0,100.0
+Pantai Teluk Lombok,Kalimantan Timur,10,8,15,100.0,100.0
+Pantai Teluk Penyu,Jawa Tengah,5,2,15,86.66666666666667,86.66666666666667
+Pantai Ternate,Maluku Utara,8,7,15,100.0,100.0
+Pantai Tikus Emas,Kepulauan Bangka Belitung,9,3,15,100.0,100.0
+Pantai Timang,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Pantai Waisai,Papua Barat Daya,2,0,15,86.66666666666667,86.66666666666667
+Pantai Wakatobi,Sulawesi Tenggara,1,9,15,46.666666666666664,53.333333333333336
+Pantai Watu Karung,Jawa Timur,5,2,15,100.0,100.0
+Pantai Wediombo,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Rumah Adat Banjar Kalimantan Selatan,Kalimantan Selatan,7,5,15,66.66666666666666,66.66666666666666
+Rumah Adat Buton Baubau,Sulawesi Tenggara,1,9,15,86.66666666666667,93.33333333333333
+Rumah Adat Dayak Kalimantan,Kalimantan Barat,7,5,15,100.0,100.0
+Rumah Adat Enrekang Sulawesi Selatan,Sulawesi Selatan,1,9,15,100.0,100.0
+Rumah Adat Gadang Sumatera Barat,Sumatera Barat,4,1,15,53.333333333333336,60.0
+Rumah Adat Lamin Kalimantan Timur,Kalimantan Timur,10,8,15,100.0,100.0
+Rumah Adat Toraja,Sulawesi Selatan,1,9,15,86.66666666666667,100.0
+Rumah Adat Toraja Utara,Sulawesi Selatan,1,9,15,86.66666666666667,100.0
+Campuhan Ridge Walk,Bali,3,6,15,100.0,100.0
+Ciletuh Geopark,Jawa Barat,0,10,15,100.0,100.0
+Curug Benowo,Jawa Tengah,5,2,15,100.0,100.0
+Curug Cibereum,Jawa Barat,0,10,15,100.0,100.0
+Curug Cikaso,Jawa Barat,0,10,15,100.0,100.0
+Curug Cikondang,Jawa Barat,0,10,15,100.0,100.0
+Curug Cimahi,Jawa Barat,0,10,15,100.0,100.0
+Curug Cipeuteuy,Jawa Barat,0,10,15,100.0,100.0
+Curug Lawe,Jawa Tengah,5,2,15,100.0,100.0
+Curug Malela,Jawa Barat,0,10,15,100.0,100.0
+Curug Nangka,Jawa Barat,0,10,15,100.0,100.0
+Curug Sawer,Jawa Barat,0,10,15,100.0,100.0
+Curug Sewu,Jawa Tengah,5,2,15,100.0,100.0
+Danau Batur,Bali,3,6,15,100.0,100.0
+Danau Beratan,Bali,3,6,15,100.0,100.0
+Danau Kaolin,Kepulauan Bangka Belitung,9,3,15,86.66666666666667,86.66666666666667
+Danau Kelimutu,Jawa Barat,0,10,15,100.0,100.0
+Danau Limboto,Gorontalo,8,7,15,100.0,100.0
+Danau Linow,Sulawesi Utara,8,7,15,100.0,100.0
+Danau Maninjau,Sumatera Barat,4,1,15,80.0,86.66666666666667
+Danau Matano,Sulawesi Selatan,1,9,15,86.66666666666667,100.0
+Danau Melintang,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Danau Poso,Sulawesi Tengah,1,9,15,86.66666666666667,100.0
+Danau Rambutan,Sumatera Selatan,9,3,15,100.0,100.0
+Danau Ranau,Lampung,9,3,15,53.333333333333336,46.666666666666664
+Danau Sebangau,Kalimantan Tengah,7,5,15,80.0,80.0
+Danau Sembuluh,Kalimantan Tengah,7,5,15,100.0,100.0
+Danau Sentani,Papua,2,0,15,100.0,100.0
+Danau Sentarum,Kalimantan Barat,7,5,15,100.0,100.0
+Danau Singkarak,Sumatera Barat,4,1,15,66.66666666666666,73.33333333333333
+Danau Tamblingan,Bali,3,6,15,100.0,100.0
+Danau Teluk Gelam,Sumatera Selatan,9,3,15,100.0,86.66666666666667
+Danau Tempe,Sulawesi Selatan,1,9,15,100.0,100.0
+Danau Toba,Sumatera Utara,4,1,15,100.0,100.0
+Danau Tondano,Sulawesi Utara,8,7,15,100.0,100.0
+Devoyage Bogor,Jawa Barat,0,10,15,100.0,100.0
+Dieng Plateau,Jawa Tengah,5,2,15,100.0,100.0
+Gili Air,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Gili Kedis,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Gili Meno,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Gili Nanggu,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Gili Petelu,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Gili Sulat,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Gili Trawangan,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Goa Batu,Kalimantan Timur,10,8,15,60.0,60.0
+Goa Gajah,Bali,3,6,15,100.0,100.0
+Goa Gong,Jawa Timur,5,2,15,100.0,100.0
+Goa Jatijajar,Jawa Tengah,5,2,15,100.0,100.0
+Goa Jomblang,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Goa Lawah,Bali,3,6,15,100.0,100.0
+Goa Pandawa,Jawa Timur,5,2,15,100.0,100.0
+Goa Pindul,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Goa Rang Reng,Bali,3,6,15,100.0,100.0
+Hutan Pinus Mangunan,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Jembatan Mahakam,Kalimantan Timur,10,8,15,93.33333333333333,86.66666666666667
+Jembatan Samarinda,Kalimantan Timur,10,8,15,86.66666666666667,80.0
+Jembatan Tenggarong,Kalimantan Timur,10,8,15,93.33333333333333,86.66666666666667
+Kaliurang,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Kawah Ijen,Jawa Timur,3,6,15,93.33333333333333,93.33333333333333
+Kawah Kamojang,Jawa Barat,0,10,15,100.0,100.0
+Kawah Putih,Jawa Barat,0,10,15,100.0,100.0
+Kawah Ratu,Jawa Barat,0,10,15,100.0,100.0
+Kawah Sikidang,Jawa Tengah,5,2,15,100.0,100.0
+Kebun Buah Mangunan,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Kebun Kelapa Sawit,Kalimantan Timur,10,8,15,80.0,80.0
+Kebun Raya Baturraden,Jawa Tengah,5,2,15,93.33333333333333,93.33333333333333
+Kepulauan Raja Ampat,Papua Barat Daya,2,0,15,80.0,80.0
+Labuan Bajo,Nusa Tenggara Timur,6,4,15,86.66666666666667,86.66666666666667
+Pagar Alam,Sumatera Selatan,9,3,15,100.0,100.0
+Pahawang Island,Lampung,0,10,15,86.66666666666667,100.0
+Pulau Adonara,Nusa Tenggara Timur,6,4,15,100.0,100.0
+Pulau Alor,Nusa Tenggara Timur,6,4,15,100.0,93.33333333333333
+Pulau Ambon,Maluku,2,0,15,80.0,86.66666666666667
+Pulau Asmat,Papua Selatan,2,0,15,100.0,100.0
+Pulau Ayer,,0,10,15,100.0,100.0
+Pulau Babi,Kepulauan Bangka Belitung,9,3,15,86.66666666666667,86.66666666666667
+Pulau Bacan,Maluku Utara,8,7,15,80.0,73.33333333333333
+Pulau Bangka,Sulawesi Utara,8,7,15,100.0,100.0
+Pulau Batanta,Papua Barat Daya,2,0,15,86.66666666666667,86.66666666666667
+Pulau Berau,Kalimantan Timur,10,8,15,100.0,100.0
+Pulau Besar,Kepulauan Bangka Belitung,9,3,15,100.0,100.0
+Pulau Binongko,Sulawesi Tenggara,6,9,15,53.333333333333336,46.666666666666664
+Pulau Buru,Maluku,8,0,15,13.333333333333334,46.666666666666664
+Pulau Cempedak,Kalimantan Barat,7,5,15,60.0,60.0
+Pulau Derawan,Kalimantan Timur,10,8,15,100.0,100.0
+Pulau Flores,Nusa Tenggara Timur,6,4,15,100.0,100.0
+Pulau Gam,Papua Barat Daya,2,0,15,86.66666666666667,86.66666666666667
+Pulau Gili Banta,Nusa Tenggara Barat,6,4,15,66.66666666666666,66.66666666666666
+Pulau Halmahera,Maluku Utara,8,7,15,80.0,80.0
+Pulau Kakaban,Kalimantan Timur,10,8,15,100.0,100.0
+Pulau Kapoposang,Sulawesi Selatan,1,9,15,100.0,100.0
+Pulau Karimata,Kalimantan Barat,7,5,15,60.0,60.0
+Pulau Katingan,Kalimantan Tengah,7,5,15,93.33333333333333,93.33333333333333
+Pulau Kei Kecil,Maluku,2,0,15,100.0,100.0
+Pulau Kelapa,Lampung,0,10,15,100.0,100.0
+Pulau Kemaro,Sumatera Selatan,9,3,15,100.0,100.0
+Pulau Kenawa,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pulau Kepayang,Kepulauan Bangka Belitung,9,3,15,86.66666666666667,86.66666666666667
+Pulau Ketawai,Kepulauan Bangka Belitung,9,3,15,100.0,100.0
+Pulau Kodingareng,Sulawesi Selatan,1,9,15,100.0,100.0
+Pulau Komodo,Nusa Tenggara Timur,6,4,15,80.0,80.0
+Pulau Kri,Papua Barat Daya,2,0,15,86.66666666666667,86.66666666666667
+Pulau Legundi,Lampung,0,10,15,86.66666666666667,100.0
+Pulau Lembata,Nusa Tenggara Timur,6,4,15,100.0,93.33333333333333
+Pulau Lembeh,Sulawesi Utara,8,7,15,100.0,100.0
+Pulau Lemukutan,Kalimantan Barat,7,5,15,100.0,100.0
+Pulau Lengkuas,Kepulauan Bangka Belitung,9,3,15,86.66666666666667,86.66666666666667
+Pulau Lepar,Kepulauan Bangka Belitung,9,3,15,100.0,100.0
+Pulau Lombok Timur,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pulau Maitara,Maluku Utara,8,7,15,100.0,100.0
+Pulau Mandioli,Maluku Utara,8,7,15,86.66666666666667,80.0
+Pulau Maratua,Kalimantan Timur,10,8,15,100.0,100.0
+Pulau Mioswaar,Papua Barat,2,0,15,100.0,100.0
+Pulau Misool,Papua Barat Daya,2,0,15,100.0,100.0
+Pulau Morotai,Maluku Utara,8,7,15,86.66666666666667,86.66666666666667
+Pulau Moyo,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pulau Onrust,,0,10,15,100.0,100.0
+Pulau Padar,Nusa Tenggara Timur,6,4,15,80.0,80.0
+Pulau Pahawang,Lampung,0,10,15,86.66666666666667,100.0
+Pulau Panjang,Kalimantan Timur,10,8,15,100.0,100.0
+Pulau Pantar,Nusa Tenggara Timur,6,4,15,100.0,93.33333333333333
+Pulau Pasaran,Lampung,0,10,15,73.33333333333333,86.66666666666667
+Pulau Pulau Maluku,Maluku,2,0,15,100.0,100.0
+Pulau Randayan,Kalimantan Barat,7,5,15,93.33333333333333,93.33333333333333
+Pulau Rinca,Nusa Tenggara Timur,6,4,15,80.0,80.0
+Pulau Rote,Nusa Tenggara Timur,6,4,15,100.0,100.0
+Pulau Samalona,Sulawesi Selatan,1,9,15,100.0,100.0
+Pulau Samama,Kalimantan Timur,10,8,15,100.0,100.0
+Pulau Sangalaki,Kalimantan Timur,10,8,15,100.0,100.0
+Pulau Saparua,Maluku,2,0,15,80.0,86.66666666666667
+Pulau Satonda,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pulau Semau,Nusa Tenggara Timur,6,4,15,100.0,100.0
+Pulau Seribu,,0,10,15,100.0,100.0
+Pulau Siau,Sulawesi Utara,8,7,15,100.0,100.0
+Pulau Solor,Nusa Tenggara Timur,6,4,15,100.0,100.0
+Pulau Sumba,Nusa Tenggara Timur,6,4,15,100.0,100.0
+Pulau Sumbawa Besar,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Pulau Tegal,Lampung,0,10,15,80.0,93.33333333333333
+Pulau Tempurung,Kalimantan Barat,7,5,15,100.0,100.0
+Pulau Ternate,Maluku Utara,8,7,15,100.0,100.0
+Pulau Tidore,Maluku Utara,8,7,15,100.0,100.0
+Pulau Tidung,Kalimantan Utara,10,8,15,100.0,100.0
+Pulau Umang,Banten,0,10,15,100.0,100.0
+Pulau Waigeo,Papua Barat Daya,2,0,15,86.66666666666667,86.66666666666667
+Pulau Wayag,Papua Barat Daya,2,0,15,60.0,60.0
+Puncak Becici,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Puncak Suroloyo,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Raja Ampat,Papua Barat Daya,2,0,15,80.0,80.0
+Sungai Musi,Sumatera Selatan,9,3,15,100.0,100.0
+Sungai Way Seputih,Lampung,9,10,15,33.33333333333333,73.33333333333333
+Suramadu Bridge,Jawa Timur,5,2,15,100.0,100.0
+Taman Nasional Danau Sentarum,Kalimantan Barat,7,5,15,100.0,100.0
+Taman Nasional Gunung Ciremai,Jawa Barat,0,10,15,100.0,100.0
+Taman Nasional Gunung Gede Pangrango,Jawa Barat,0,10,15,100.0,100.0
+Taman Nasional Gunung Halimun Salak,Banten,0,10,15,100.0,100.0
+Taman Nasional Gunung Leuser,Aceh,4,1,15,100.0,100.0
+Taman Nasional Gunung Merapi,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Taman Nasional Gunung Merbabu,Jawa Tengah,5,2,15,100.0,100.0
+Taman Nasional Gunung Palung,Kalimantan Barat,7,5,15,100.0,100.0
+Taman Nasional Gunung Rinjani,Nusa Tenggara Barat,3,6,15,100.0,100.0
+Taman Nasional Gunung Tambora,Nusa Tenggara Barat,3,6,15,86.66666666666667,86.66666666666667
+Tangkuban Perahu,Jawa Barat,0,10,15,100.0,100.0
+Tebing Breksi,Daerah Istimewa Yogyakarta,5,2,15,100.0,100.0
+Tebing Keraton,Jawa Barat,0,10,15,100.0,100.0
+Telaga Pengilon,Jawa Tengah,5,2,15,100.0,100.0
+Telaga Warna,Jawa Tengah,5,2,15,100.0,100.0
+The Lodge Maribaya,Jawa Barat,0,10,15,100.0,100.0
+Way Kambas National Park,Lampung,9,10,15,6.666666666666667,100.0
+Setu Babakan,,0,10,15,100.0,100.0
+Situ Bagendit,Jawa Barat,0,10,15,100.0,100.0
+Situ Ciburuy,Jawa Barat,0,10,15,100.0,100.0
+Situ Cileunca,Jawa Barat,0,10,15,100.0,100.0
+Situ Cisanti,Jawa Barat,0,10,15,100.0,100.0
+Situ Patenggang,Jawa Barat,0,10,15,100.0,100.0
+Situ Rawa Gede,Jawa Barat,0,10,15,100.0,100.0

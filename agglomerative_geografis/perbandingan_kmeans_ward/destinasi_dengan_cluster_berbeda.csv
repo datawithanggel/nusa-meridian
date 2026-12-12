@@ -1,0 +1,8 @@
+nama_wisata,provinsi,kota_kabupaten,kategori,cluster_kmeans,cluster_ward
+Gunung Kerinci,Jambi,Kerinci,gunung,9,1
+Museum Palu,Sulawesi Tengah,Palu,museum,10,9
+Pantai Palu,Sulawesi Tengah,Palu,pantai,10,9
+Pulau Binongko,Sulawesi Tenggara,Wakatobi,wisata alam,6,9
+Pulau Buru,Maluku,Maluku,wisata alam,8,0
+Sungai Way Seputih,Lampung,Sumatera,wisata alam,9,10
+Way Kambas National Park,Lampung,Lampung Timur,wisata alam,9,10
